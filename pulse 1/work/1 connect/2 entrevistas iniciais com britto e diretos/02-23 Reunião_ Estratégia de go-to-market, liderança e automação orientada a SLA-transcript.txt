@@ -1,0 +1,772 @@
+00:00:01 Bob
+Inclusive, foi uma matéria que ele mandou, mas a gente sabe que ninguém faz nada sozinho. Com certeza, pessoas muito competentes e a gente está num momento que a gente entende que a gente precisa de ajuda.
+00:00:23 Amin
+Ele acabou de falar ali, você está há 20 anos? 28 anos. 28. Você entrou junto com... Caio. Com... Um ano depois do Caio. É.
+00:00:33 Bob
+O Caio tem 29.
+00:00:34 Amin
+E o Brito, há quanto tempo? É porque o Brito, ele se chama de Júnior, né. 
+00:00:39 Bob
+O Brito, ele entrou um pouco depois.
+00:00:42 Amin
+Há 20 anos, mais ou menos, né. 
+00:00:44 Bob
+Ele se perde na conta, mas eu acho que o Júnior, ele entrou provavelmente em 2003. Três. É, deve ter 23 anos. Ele fala mais de 20 para não fazer conta.
+00:00:58 Amin
+Tá. Está querendo entregar também.
+00:01:01 Bob
+É. E aí, na verdade, vou contar um pouquinho, né? Sei que talvez não faz diferença, mas eu entrei na Quad muito novo, né? Tinha acabado de fazer 18 anos. Um ouvinte, uma parada, o meu vizinho, que era o tio dele, perguntou, perguntei se eu tinha uma empresa de tecnologia e tal, posso ir lá conhecer? No dia da segunda-feira que eu pedi para conhecer, a empresa devia ter 10 funcionários.
+00:01:32 Bob
+Eu falei, pô, onde é que eu sento para trabalhar? O cara ficou sem graça. O cara teve que me arrumar uma cadeira, né? Vou dar um espaço aqui.
+00:01:42 Amin
+Foi ficando meio claro que o seu espaço era o comercial, né. 
+00:01:45 Bob
+E pior que não, né? Eu comecei na operação. Eu atuei na operação até 2017, até diretor de operações. Trabalhando ali muito com o Caio, né? Nós dois nascemos na operação, a gente focou durante muitos anos, principalmente nas operações de autosóxicos. Talvez eu te contasse um pouquinho dessa história. Aí eu comecei como ouvinte, estagiário, depois fiquei seis meses como ouvinte, estagiário.
+00:02:21 Bob
+E aí a gente foi...
+00:02:22 Amin
+O que é ouvinte. 
+00:02:24 Bob
+Eu não enterrava nada. Trabalhei seis meses, não remunerado.
+00:02:28 Amin
+Entendi. Mas tinha que trazer café para alguém, não? Ou seja, é estagiário.
+00:02:32 Bob
+Eu cheguei muito cheiro, muita placa de rejeitamento. E aí, na verdade, eu nunca me coloquei nessa posição de ouvinte. Eu sempre fui numa posição de funcionário. Eu virava à noite, ia trabalhar, virava, não tinha hora para eu sair. Foi uma oportunidade que eu tinha que aprender.
+00:03:03 Bob
+Então, a empresa começando...
+00:03:06 Amin
+E o jeito de colocar o pé na porta, né. 
+00:03:08 Bob
+O jeito de arrombar a porta. Então, foi esse caminho. E aí eu fui paralisando nessa gestão operacional do Caio até um determinado momento que o Caio foi tocar a operação de fábrica de sortas, né? E eu fiquei como diretor responsável do outsourcing.
+00:03:33 Amin
+Em 2017. 
+00:03:34 Bob
+Não, não. Em 2017 eu saía da posição de operação. Tá. Não, não. Desde 2010 eu era diretor de operações.
+00:03:43 Amin
+Tá. E ele foi tocar o.... 
+00:03:46 Bob
+Ele, na verdade, assumiu como diretor da fábrica de sortas.
+00:03:50 Amin
+Tá.
+00:03:51 Bob
+Porque ali em 2010... Até 2010, por cima, a gente viveu uma gestão muito complicada, porque os irmãos que eram os fundadores brigavam o dia inteiro, não queriam matar o outro, ia fundar a empresa, os clientes do outro.
+00:04:14 Amin
+A empresa é o problema menor, se eu matar o outro, está tudo certo.
+00:04:18 Bob
+E aí ela investiu muito na época na parte da televisão digital, que a gente tinha uma joint venture com a TQ, com a TOTS, que era a TQ, TVD, TOTS, quadros de televisão digital. Aquilo fez a gente entrar em uma crise financeira gigante, que se quebrou. Tinha uma dívida de 17 milhões, faturamento ridículo, então era sete vezes o faturamento, geração de caixa negativa.
+00:04:54 Bob
+E foi quando a gente assumiu a companhia, a gente teve que tirar os fundadores e a gente vinha muito na pegada, foi onde o outsourcing foi o cavalo da companhia, receita recorrente, tinha maior previsibilidade, a gente estopou os investimentos nessa parte de televisão digital e aquilo ali estava sangrando, sangrando, sangrando a companhia.
+00:05:23 Amin
+O que é o outsourcing no dia a dia? Descreve para mim o que é.
+00:05:28 Bob
+Toda a parte de serviço gerenciado relacionado a service desk, field e terceiro nível de cloud ou data center privado.
+00:05:39 Amin
+Mas não inclui manutenção de software.
+00:05:42 Bob
+Manutenção de software, infraestrutura e serviço de atendimento.
+00:05:51 Amin
+Na parte cloud, inclui a infraestrutura também? Não, não. Ou só a operação da infraestrutura, né? Só a operação, só a sustentação da infraestrutura.
+00:06:03 Bob
+E aí a gente veio crescendo essa unidade, que era uma unidade que era de apoio e suporte, né? Quando eu entrei, ela acabou virando uma unidade de negócio e foi quem suportou todo esse processo de tornar a nossa.
+00:06:24 Amin
+E era aí que você estava até 2017. E hoje em dia representa cento e poucos milhões. Quarenta por cento da... Não, não, é mais de 48 por cento da companhia.
+00:06:46 Bob
+Foi diluindo ela, que na verdade foi o que a gente trouxe. Foi diluindo estrategicamente, porque a gente quis ambientar a nossa empatia em um disto para estar mais conectado ao negócio do nosso cliente, diminuir essa relação de comodity, de serviço comunicado, e onde a gente entende que tem a capacidade de, como o Brito colocou, de se especializar em canais digitais, estar mais conectado com a estratégia do cliente. Mas a gente precisa acelerar o crescimento aqui, não desfuralizar,
+00:07:17 Bob
+mas o crescimento aqui está mais acelerado.
+00:07:20 Amin
+A ITU continua vivendo um aumento positivo, em termos de tendência, olhando para frente? Não, não.
+00:07:26 Bob
+Tem estudos, eu contei um estudo, por exemplo, do IDC, que mostrava que você tinha uma redução na projeção de crescimento do ITU lá fora, nos Estados Unidos, por exemplo.
+00:07:42 Amin
+E para vocês? Como é que a gente está crescendo nos últimos anos. 
+00:07:47 Bob
+A gente tem crescido 7%, menos de 2 dígitos.
+00:07:51 Amin
+E com esse barulho de AI todo, de automação de tudo. 
+00:07:54 Bob
+Então, esse é o problema, a gente tem que modernizar a nossa oferta para poder... Não adianta eu modernizar o discurso e não modernizar a entrega. É se a gente vive esse problema. Então, eu vivi um ano modernizando o discurso, o modelo de AI Ops, o modelo de AI Service 10, atendimento... Menos humanizado, com agentes de IA, e a gente não conseguiu pivotar isso.
+00:08:19 Amin
+Na operação? Porque no pitch deve ser coisa do tipo, em vez de ter cinco pessoas, você vai ter um cara com quatro agentes, uma coisa do tipo, né. 
+00:08:26 Bob
+Eu vou promover um alto serviço, um zero cost solution, vou ter uma base de conhecimento onde o usuário vai poder se consultar. Mas, na verdade, isso é um... Na minha visão, depois a gente pode aprofundar o que você quiser. Eu tenho puxado essa agenda um pouco internamente. Uma coisa é eu ter agentes disponíveis para o alto serviço. Outra coisa é o usuário não perceber que eu tenho o alto serviço e ser proativo respondendo os chamados com os agentes de IA.
+00:09:00 Bob
+E com o escalation, com o ticket manager, que era feito uma vida feijão, eu estar fazendo isso com os agentes de inteligência oficial. O usuário abre um chamado, naturalmente, como ele abriria? Ele abriu no ITSM um chamado, aquele chamado bateu, eu olhei estatisticamente, porra, como que eu resolvi os últimos mil chamados daquela categoria, porque ele tem uma categoria, eu consulto minha base de conhecimento e respondo automaticamente.
+00:09:30 Bob
+Então assim, não preciso ficar esperando ele aderir a um canal de comunicação querendo consultar uma base de conhecimento ou um bot para um alto serviço. Na verdade, ele tem que ser transparente e o cliente não tem nem que saber qual o tamanho do meu size. Eu falo meu throughput são 5 mil chamados por mês, se eu faço com gente, se eu... Então assim, tem que ser... É baseado no resultado. É baseado em resultado, eu não tenho que entrar nessa discussão, eu tenho que entrar nessa discussão de produtividade, cara, eu respondo o teu chamado.
+00:10:03 Bob
+Eu respondo 5 mil chamadas com SLA de 99% com eficiência de tempo de resposta de 1 minuto, médio, 2 minutos. A média de mercado era 5, porque eu estou respondendo tudo automaticamente. Não respondia porque eu não peguei o nível de relevância de um chamado de 99%, abaixo de 95% não vou fazer o agente responder, vou cair com atendimento humanizado. Mas, pô, vai ser uma teneira, é muito ganório.
+00:10:32 Amin
+Então, por que você acha que a gente não conseguiu fazer progresso internamente. 
+00:10:39 Bob
+Tem dois fatores.
+00:10:41 Amin
+Você acha que tem gente com aptidão para... Porque esse tipo de coisa, na minha experiência, assim, você não faz num laboratório, lá dentro de casa e depois leva num cliente.
+00:10:53 Bob
+Você não faz com o time que está ordenando a máquina.
+00:10:58 Amin
+Então, na minha experiência, é assim, você manda gente muito boa... Para resolver o problema diferente em um cliente, e não dentro de casa, não no laboratório. Talvez seja até diferente do que você estava pensando, mas não necessariamente é quem já está lá, pode ser que quem já está lá não tenha esse cacuete, essa inteligência.
+00:11:18 Bob
+Na verdade a gente teve dois itens, que eu queria te colocar. A gente pegou um cara que trabalhava com a gente já há 15 anos, que era o Orlando, e a gente colocou ele numa posição de diretor da ITO. E a gente movimentou o Caio, que era o diretor da ITO, para diretor depois, em 2017 eu saí, para comercial, o Caio assumiu 100% como diretor de operação. De tudo? De tudo.
+00:11:50 Bob
+Só que ano passado a gente tirou ele dessa operação da ITO para deixar ele numa operação de e-commerce, que veio de aquisição, ou vamos falar, para e-commerce, para a gente dar... É mais conectado no disto, não vamos descolonizar o Etio, mas vamos pegar uma pessoa que está há 15 anos no mercado com a gente. E a gente teve um sucesso na nomeação do Orlando como diretor. Tanto que a gente teve um journey brutal no ano passado. Começou a esconder defunto, problema, recisão com o cliente.
+00:12:26 Bob
+E tudo que a gente vinha pensando ele não conseguia executar. Então foi péssimo. Porque a evolução que a gente queria ter, o Caio também não tinha esse perfil, porque não tem esse perfil tecnológico de pensar. O Caio é ali, trincheira, acompanhando o cliente e resolvendo o pico.
+00:12:46 Amin
+Sim, sim, sim. O cara é o tipo da operação.
+00:12:50 Bob
+O cara jogou um machado, um tiro de canhão e troca de bala. E os dois não tinham essa visão de pensar. A oferta já está obsoleta, a gente tentou modernizar a oferta na época que eu trouxe a visão, que eu falei, vamos falar de Service Desk, há um ano atrás.
+00:13:16 Amin
+Qual é a principal plataforma que vocês usam de Service Desk. 
+00:13:20 Bob
+Então, esse é um outro ponto, a gente usa bastante a Desk Manager, ela serviu, a gente migrou praticamente tudo para a Desk Manager, mas a gente usa a plataforma do cliente. Que o cliente usa. Que é a última conversa que eu trouxe, inclusive tenho uma conversa amanhã com o Filipe Pinheiro, que é quem assumiu essa posição de olhar para o futuro da área.
+00:13:48 Amin
+A ITIL.
+00:13:50 Bob
+Somente com a ITIL, Filipe Pinheiro. Se eu tenho o meu stack de tecnologia aqui. Conectando nos ITSM via API, posso ter 10, 100 ITSM, mas a minha inteligência está dentro de casa, eu vou pegar esse chamado, eu vou ler via API, vou olhar minha base de conhecimento que está aqui dentro de casa e vou responder com o meu agente de água, esse chamado, dependente da plataforma que tiver.
+00:14:26 Bob
+A minha inteligência tem que ser agnóstica, porque esse é o meu problema, isso aqui que me tira produtividade, eu vou integrar isso via API, todas têm API, vou rodar, vou até esse bolo, essa máquina aqui dentro de casa e vou responder, eu ia fazer um minuto, vou fazer um minuto e 30 segundos. Então essa inteligência tem que, isso aqui tem que sair sim ou sim, entendeu? Esse nível de produtividade, desde resposta...
+00:14:58 Bob
+Aposta automatizada. Escalation, ticket manager, eu tenho que já estar prevendo, prevendo demanda, fazendo escalation de chamadas que estão para estourar, fazendo escalation de chamadas de pessoas VIPs que não estão sendo, de repente, atendidas. Eu tenho que ter alguns agentes de IA trabalhando aqui sozinho, para ter o mínimo de gente possível para transbordar, se eu precisar transbordar 20% das chamadas. Fora o chamado de campo. Beleza, o chamado de campo, de repente eu não consigo automatizar, mas eu consigo dar.
+00:15:32 Bob
+para aumentar a assertividade dele. Então eu vou lá, vou transmitir o chamado para ele, mas falando o que ele já tem que fazer, passar passo com o chefe de lixo, para ele ser mais eficiente. Se ele ia gastar duas horas para fazer o procedimento da cabeça dele, eu vou falar para ele fazer aquele procedimento, ele vai gastar 30 minutos.
+00:15:51 Amin
+O Felipe, você acha que vocês estão com o cara certo, no lugar certo. 
+00:15:54 Bob
+O Felipe hoje, dentro de casa, é o único cara que você... Puxa a ideia pra ele e ele tem capacidade de contra-argumentar, pensar e de planejar e de botar...
+00:16:08 Amin
+Fazer a coisa acontecer? Que bom saber. Deixa eu só aproveitar... Excelente, cara. Só aproveitar e caminhar aqui. Aí a ITIL, né? Aí vamos avançando no tempo. Vamos avançar. Aí em 2017...
+00:16:25 Bob
+Aí em 2017 eu fui tocar... A gente tinha comprado a operação da TechSupply, que era de IRC. E desde a aquisição ela veio caindo. Ela foi na meta, saíram as pessoas que eram os diretores que tocaram a sua unidade. E aí o Brito pediu pra eu assumir essa empresa, pra tocar ela. Falei, beleza, se é pra eu tocar ela comercial a unidade, eu vou tocar comercial a operação dela.
+00:16:58 Bob
+Então eu assumi, teve uma queda grande desde a aquisição de 2015 e 2017. E aí eu assumi para poder fazer o internal de dar foco nessa unidade de IRC. E aí a gente foi crescendo, 30% ao ano ali.
+00:17:17 Amin
+IRC. 
+00:17:18 Bob
+GSC.
+00:17:19 Amin
+Ah, sim. Foi o nosso arrisco. Ah, faz tempo, cara. Quanto foi que vocês adquiriram. 
+00:17:24 Bob
+A aquisição, 2015.
+00:17:25 Amin
+2015.
+00:17:26 Bob
+A gente comprou a Tech Supply em 2015. Em 2017 entrou a Investec. Ali foi mais um trade, né? E a gente comprou a Tech Supply com o 3x EBITDA e a Investec, que também era do Miguel Perrot, que quem vendeu a Tech Supply, entrou na quality um múltiplo de 5,66.
+00:17:51 Amin
+Tá. Cara, eu fiquei surpreso. Falei, pô... Fiquei surpreso, você faturou uns 30 milhões com o GRC, é isso? Fiquei surpreso com o tamanho do negócio, eu fiquei surpreso de a Quality ter uma coisa que parece ser... Você acabou de me falar de ITO, e aí você foi suportar os conselhos lá da outra ponta.
+00:18:16 Bob
+Não é conselho, hoje ela deriva para um processo decisório para o conselho, mas quando nasceu...
+00:18:26 Amin
+E quem é o cliente de GRC hoje. 
+00:18:28 Bob
+Quando nasceu o ACL, que era a empresa original, ela nasceu com o Audit Command Language, que é o ACL. Era uma plataforma de analítica para o auditor, amigável para o auditor, para ele ter que ser um cientista de dados. Ela ajudava ele a fazer amostragem, aí saiu do conceito de amostragem, colher 100% dos dados, acessar os dados. É, diretamente do SAP, por exemplo.
+00:18:55 Amin
+Tá, era pensado no auditor final mesmo, ou era pensado numa coisa interna? Não, não foi o final. Então, tá vindo aqui o pessoal da PWC, por exemplo, a gente vai dar pra eles, eles têm acesso de maneira simplificada.
+00:19:09 Bob
+Ele vai ver pagamento de publicidade, toda inteligência se constrói ali de uma forma ligada, e começou aí. Então, da auditoria, e a parte que eu criei esses inscritos, eu consigo o que é. Veio o conceito dos robôs, eu consigo automatizar essas análises, ao invés de fazer insírios, criar um processo de auditoria contínua, estou ali em tempo real monitorando. A partir do momento que eu tenho uma auditoria contínua, eu consigo alimentar meus testes de controles, áreas de controles internas, alimentar indicadores de risco, impacto, probabilidade,
+00:19:42 Bob
+então você começa a impactar a área de risco também, você começa a fazer auditoria baseada em risco, e depois você consegue trazer todas essas informações para o conselho de administração. É uma tomada de decisão em tempo real, não ficar olhando um jornal velho, que seria um relatório de auditoria, que é antigo, todo ano passado, para olhar potenciais riscos e desvios e indicadores que são o futuro da tomada de decisão da companhia. Então mudou, veio pivotando um pouco o perfil dos projetos, uma visão isolada.
+00:20:19 Bob
+De auditoria com uma visão integrada de governança e risco compliance.
+00:20:23 Amin
+Me diz uma coisa, quem compra hoje em dia. 
+00:20:27 Bob
+Quem compra hoje em dia, às vezes nasce muita auditoria, risco, às vezes está todo mundo na mesa.
+00:20:36 Amin
+Mas do lado de lá é alguém suportando o CFO ou alguém suportando o conselho. 
+00:20:42 Bob
+Não, normalmente é o Head de GNC, ou o Head de Risco, ou o Head de Auditoria.
+00:20:49 Amin
+Tá, um cara independente mais ligado ao conselho.
+00:20:51 Bob
+Mais ligado a um comitê de auditoria, a um comitê de risco ou o conselho diretamente.
+00:20:56 Amin
+Para mim ainda parece meio estranho a aquisição desse business pela...
+00:21:01 Bob
+Total, total.
+00:21:03 Amin
+Por que foi feita a aquisição. 
+00:21:06 Bob
+Oportunidade. Eu comprei a 3 e paguei a 6. Rolou, tinha uma... Veio da época da Investec, que ainda depois virou a Renca, né? O Maurício Lima, que você já conheceu.
+00:21:20 Amin
+Conheci.
+00:21:21 Bob
+Conheceu o Maurício Março.
+00:21:22 Amin
+Conheci, conheci. Foi através do Março que eu...
+00:21:25 Bob
+Isso, o Maurício Março é o da Renca.
+00:21:26 Amin
+Conheci, aham.
+00:21:27 Bob
+A Renka, o Maurício era o sócio da Investec.
+00:21:30 Speaker 3
+Tá.
+00:21:31 Bob
+Que era do Miguel Perrot e do Maurício.
+00:21:33 Speaker 3
+Tá.
+00:21:33 Bob
+O Miguel Perrot que vendeu essa empresa de IRC pra gente.
+00:21:37 Speaker 3
+Tá.
+00:21:38 Bob
+Então ele queria vender, porque ele queria morar em Majorca, se desfazer de todos os negócios aqui no Brasil. Mas eu, pô, cara, vou vender isso aqui pra uma pessoa...
+00:21:46 Amin
+E ele já era investidor aqui. 
+00:21:48 Bob
+Não, ainda não.
+00:21:49 Amin
+Ainda não era.
+00:21:49 Bob
+Eu juro que não. Ele vendeu a 3 e ele comprou a participação da 4, que já seja praticamente tão forte. Tá.
+00:21:56 Amin
+Tá bom, né? Tá ótimo. É 3. Aí em 2017 você pegou...
+00:22:02 Bob
+A gente tinha a visão de que vou estar mais conectado à área de negócios, vou sair desse mundo somente de IT.
+00:22:10 Amin
+Sim, sim, sim.
+00:22:13 Bob
+Não é bem assim. Não. E as outras aquisições, ali em 2020, a gente começou a ver, cara, como que eu diminuo a fatia do IT ou eu começo a pivotar quase como um mundo...
+00:22:27 Amin
+Antes disso, aproveitando que você está me pintando a série histórica, antes disso, lá em 2010, 2012, vocês começaram a fábrica de software.
+00:22:35 Bob
+A fábrica de software já era lá de trás.
+00:22:40 Amin
+Já. 
+00:22:40 Bob
+Já era lá de trás, só que, na verdade...
+00:22:43 Amin
+A fábrica de software nasceu praticamente junto com o IT, então.
+00:22:45 Bob
+A parte nasceu com o desenvolvimento, era a parte de software.
+00:22:49 Amin
+Tá.
+00:22:49 Bob
+O nome da parte era a parte de software.
+00:22:50 Amin
+Tá. E quando você assumiu o ITIL, foi em 2000 e...
+00:22:54 Bob
+Quando eu assumi... O ITIL, na verdade, eu e o Caio, a gente sempre tocou no ITIL, desde que eu estou aqui.
+00:23:02 Amin
+Quando é que o Caio saiu do ITIL. 
+00:23:03 Bob
+O Caio saiu do ITIL, em 2000, ano passado. E passou para o Orlando.
+00:23:12 Amin
+Ah, tá. Não, achei que você tinha me falado que ali por volta de 2010, 2011...
+00:23:16 Bob
+Em 2010, a gente assumiu a diretoria dos fundadores.
+00:23:20 Amin
+Tá.
+00:23:21 Bob
+Eu, Caio e o Jô.
+00:23:22 Amin
+Tá, tá, tá.
+00:23:24 Bob
+E os fundadores, a empresa ali, a quebraram, a quebraram.
+00:23:27 Amin
+E a fábrica de software, hoje em dia, daquelas BUs, qual é a fábrica de software? É business. 
+00:23:33 Bob
+É business.
+00:23:36 Amin
+Que está, o quê, uns 40 milhões. 
+00:23:38 Bob
+Não, está uns 30.
+00:23:42 Amin
+Por que a fábrica de software é tão menor que a ITIL? Porque eu não consigo enxergar que a demanda é menor.
+00:23:48 Bob
+Também não, mas assim, a gente, durante muito tempo, não priorizou o conceito de projeto.
+00:24:05 Amin
+Aí depois com a história de ágio, mudou. E as fábricas de software viraram um negócio de esquadra alocada e tal. Mas a gente não sofreu essa onda. E hoje em dia, ainda é no esquema projeto ou é no esquema de alocação. 
+00:24:25 Bob
+É, alocação.
+00:24:26 Amin
+Alocação, tá.
+00:24:27 Bob
+Alocação, esquadra.
+00:24:29 Amin
+Mas é alocação mais esquadra ou é alocação mais tradicional. 
+00:24:36 Bob
+Tem polichope e tem alocação de esquadra.
+00:24:39 Amin
+O cara quer uma esquadra, você vai lá e tal.
+00:24:41 Bob
+Você morre. Mas é ali, todo o coração aberto mesmo. Eu não consigo diferenciar. Vou pegar sempre, vou criar um livro de produtividade, vou ter um flow. Eu não tenho como me diferenciar, porque eu boto meu recurso na rota, nem na rota eu acho que boto, eu boto meu recurso na rota, é gente.
+00:25:12 Amin
+É basicamente gente. Você não tem um pitch de metodologia, não tem um pitch de, ah, tem uns aceleradores aqui, né? Não, tem o pitch e também tem a realidade, né? Você precisa ter as duas coisas.
+00:25:21 Bob
+Tem as duas, mas eu tenho que ter capacidade de pelo menos cantar.
+00:25:29 Amin
+Sim, você não precisa bater sem ter, mas se você parecer que você é uma alternativa mais eficiente economicamente e que o cara não está perdendo muito, já...
+00:25:40 Bob
+É, mas a gente perdeu o time, o foco nesse mundo, porque eu não ganhei autoridade. Pela produtividade, e eu não ganhei autoridade na fábrica, na questão de fábrica, no digital business, pelo conhecimento do segmento. Então, assim, a BRQ, os caras vieram do segmento financeiro, eles conhecem isso aqui, vão botar...
+00:26:16 Amin
+Posso te dar a real? Não conheço a BRQ lá em detalhes, posso te dar a real? Eu não acredito que ninguém de professional services tem profundidade no conhecimento dos negócios. Não acredito. Assim, acredito que o fato de você já ter trabalhado com o outro ajuda no próximo. É, você vai chegar e o cara vai falar assim, ah, tesouraria, você não vai se surpreender com o termo tesouraria. Ah, lá tem isso, você não vai se surpreender. Mas você vai ter uma sacada melhor do que o cara que está lá?
+00:26:53 Amin
+Só que o cara não precisa ficar te ensinando e o cara sabe que, porra, você...
+00:26:57 Bob
+Como que eu consigo explorar o conhecimento porque de repente ele não tem clareza pra onde ele quer ir. 
+00:27:01 Amin
+Isso é uma outra coisa.
+00:27:03 Bob
+Eu gostei muito dele.
+00:27:04 Amin
+Essa é uma outra coisa. O que você leva de valor de verdade é que as ideias o cara já tem. Ele só não sabe o que fazer com aquela porra.
+00:27:11 Bob
+Eu só vou lapidar essa porra.
+00:27:12 Amin
+Eu sou o escudo do cara.
+00:27:13 Bob
+O cara tá lá todo nebuloso.
+00:27:15 Amin
+É isso. O cara tá com uma puta de uma ideia mas ele não tem clareza de caminho. Você fala, peraí, bicho. Essa clareza de caminho é o que eu vivo.
+00:27:24 Bob
+Ele tem acesso porque já trabalhou.
+00:27:26 Amin
+Não, e acesso, obviamente, faz diferença brutal. Só pra você ter uma ideia. A gente levou uma eternidade pra entrar no mercado financeiro mas uma vida inteira. Levou 20 anos pra entrar no mercado financeiro. Entrou no Itaú, entrou pela cabeça com guerra, com guerra pedindo mil pessoas. Aqueles que... Mas, daí para o Bradesco, Foi assim e não é porque a gente conseguiu falar nada de negócio. É simplesmente porque assim, se o Paulo compra você e se o Guerra fala bem de você,
+00:27:59 Amin
+não tem muita pergunta pra te fazer. Você acha que eu preciso saber muito de que par do seu negócio? Nenhuma. Você sabe fazer muita bagaça na Andar. 
+00:28:10 Bob
+Eu vou te dar um exemplo. Acho que a gente vai ter que trocar muito nisso, né? A gente montou uma unidade, né? Na época o Fred veio de uma aquisição, ele tava trocando a build de dados, e eu consegui uma agenda com o Adriano Chen do Itaú, ele era, saiu lá da Alelo, acabei desenvolvendo um relacionamento com ele. Ele falou assim, eu faço uma cara a cara.
+00:28:46 Bob
+Porra, é a primeira reunião com ele. E aí, o que você já fez? O Itaú comprou aqui a Azul, o que você faz diferente dele? Comecei a tropeçar para trás.
+00:29:09 Amin
+É isso. Os caras fazem isso para desestabilizar. É assim, eu quero acabar logo essa porra da reunião com o vendedor porque eu tenho coisa para fazer.
+00:29:18 Bob
+E aí, foi assim, que case eu tenho. 
+00:29:22 Amin
+Sim, sim.
+00:29:25 Bob
+Se eu trago um case relevante, aí eu mando o jogo. Não, cara, eu criei um motor de recomendação aqui, que é um esporte de risco. Mas, cara, a gente não tem o que exigir.
+00:29:42 Amin
+Mas talvez tenha a possibilidade de tudo muito, assim, estou acabando de chegar na rodoviária, então estou vindo ainda para... Mas a sensação que dá é que se você chega, vou dar um exemplo aqui, se você chega em um cliente, muita gente tem uma porta de entrada, mas aquela é a minha porta de entrada, eu sou muito bom de automação.
+00:30:14 Amin
+Então é assim que você entra. E aí você chega, cara, com autoridade a automação, mas aí quando você faz a porra da automação, você mostra que você usou a automação fazendo AI, e que você faz a automação usando alguma coisa de ágil. Você planta sementes para o cara lembrar que você é muito bom de método e tecnologia. E aparece uma outra coisa em fábrica de software, você fala, cara, você está ligado que a metodologia que a gente usa é a mesma e a gente tem... Então, às vezes, o jeito de vender, mas faça uma nova competência, não é chegando num cara que vai fazer pergunta para te destabilizar,
+00:30:52 Amin
+mas é onde você já está, você já construiu a reputação e fazer a local. Só que para fazer isto, você precisa de muita intencionalidade, você precisa saber que você não entrou lá na caixa só para vender esse negócio de automação. Você entrou para conquistar, então você precisa aproveitar isso para mostrar coisas, para poder vender. E a sensação que eu fiquei, é tudo, eu te falei, tudo com... Estou querendo finjir modéstia e e humildade, não é que a gente acaba de desembarcar, a gente ouve umas coisas e forma uma opinião,
+00:31:25 Amin
+às vezes, acelerada demais. É que o jeito que vocês tocam, ele parece ser dividido. A ponto de o cliente não tá no centro e você pensar o cliente, assim, do tipo, como é que eu conquisto a caixa? Então, parece que tem alguém querendo vender, e aí eu vou pedir pra você me trocar de volta e falar que não é bem assim, tá? Ó, tem alguém querendo vender aqui a automação, tem alguém aqui querendo vender IA e tem alguém aqui querendo vender uma outra coisa.
+00:31:57 Amin
+Mas o jeito, na minha cabeça, é assim, do tipo, cara, na minha cabeça, pro volume que vocês estão, pro patamar que vocês vão, é assim, vocês vão precisar de clientes de 50 milhões. Vocês precisam escolher com antecedência e saber que, tipo, o fato que esse cara vendeu aqui um milhão, beleza, preencheu um buraco de dente, a gente só preencheu mesmo um buraco de dente. Mas isso não era o gol. Isso não é o gol. Não, isso aqui é só avançar pro campo de ataque só, né. 
+00:32:28 Bob
+Mas isso é fato, não tem que trocar, pelo contrário, a gente tá... Repensando nossa estratégia, e acho que esses movimentos são importantes para poder acelerar, porque a gente, de repente, já sabe o que a gente tem que fazer, mas talvez esteja com dificuldade de execução ou de qual o caminho mais curto. Porque você falou, o consultor, o cara já sabe o que vai fazer, o que quer fazer, mas de repente ele não sabe qual é o melhor caminho.
+00:33:01 Bob
+A gente sempre brigou pelo curto prazo e não pelo longo prazo. Então, assim, eu sempre briguei pelo faturamento do mês e não pelo contrário de 50 milhões.
+00:33:14 Amin
+Complexidade da vida real também, né. 
+00:33:15 Bob
+Então, assim, a gente nunca pensou nessa visão clara de expense. E a gente tem um lende, pô, muito interessante.
+00:33:27 Amin
+A impressão que eu fiquei também, é tudo muito rápido, eu fiquei pensando assim, por que vocês chegaram onde vocês chegaram? Porque ninguém chega à toa nos lugares que chegam.
+00:33:35 Bob
+Pela confiança, a gente tem credibilidade no mercado, as pessoas, porque, pô, quem que era a parte? Porra nenhuma.
+00:33:42 Amin
+Mas se for resumir em dois, três pontos, o que é assim, vocês chegaram onde chegaram, por quê? O que é que vocês mandam realmente bem? Ninguém...
+00:33:50 Bob
+Acho que a gente é muito bom de entrega.
+00:33:53 Amin
+De entrega.
+00:33:54 Bob
+A gente entrega o que a gente se compromete.
+00:33:56 Amin
+Tá.
+00:33:57 Bob
+E se estiver dando merda, a gente vai fazer o que tiver que fazer para entregar.
+00:34:00 Amin
+Me dá outro ponto agora.
+00:34:02 Bob
+Não vou ficar mandando desculpa, porta a faixa do rango e vai para dentro. E esse é o boca a boca, os caras são ponta fina. O cara que me vendeu está lá amanhã, está lá depois de amanhã.
+00:34:16 Amin
+E que quando deu merda, ele não veio jogar contrato, não é querer fazer merda, é que ele resolveu a porra do problema.
+00:34:22 Bob
+A gente tem que ter uma certa humildade, isso pode ser bom, pode ser ruim, mas isso traz uma relação de longo prazo, a gente vai construindo relações de longo prazo, de mercado. Porque a gente nunca foi bom de marketing, a gente nunca foi bom de vender fumaça.
+00:34:44 Amin
+Na ponta de negócios, o que é que vocês são bons. 
+00:34:49 Bob
+Na ponta de negócios, acho que a gente sempre foi uma autoridade, a gente está obsoleto, mas sempre fomos uma autoridade. Porque a operação, a missão crítica, você precisa de gente séria, então isso forjou a gente, até na forma da gente, nossa cultura, a seriedade. Deu uma pica, está aqui, estou ligando, estou aqui, estou junto, não estou aí, então o cara está me interessando, faz parte do nosso perfil.
+00:35:22 Bob
+E as aquisições. A gente veio comprando autoridade. A CCT foi uma aquisição que os caras deram referência em, implantação de bônus.
+00:35:34 Amin
+Já com o VTEC, se eles sabem.
+00:35:37 Bob
+Então hoje a parte é reconhecida.
+00:35:40 Amin
+Aí você compra, um cara que já tem autoridade, como você aponta firme na entrega, aquilo lá cresce.
+00:35:48 Bob
+E o cara era muito bom, mas às vezes era tido como um maluco. Um cara é tipo assim, autoridade, mas é um cara, tempestivo, um cara temperamental.
+00:36:03 Amin
+Um pouco diva.
+00:36:06 Bob
+Aí fica, porra, quando você chega, você aproveita esse hype, porra, transfere a autoridade. E os caras vêm aqui. O time de engenharia está na empresa. Ficou. E os caras que estão na fronte são sérios, então foi mais fácil a transferência. Mas foi uma dor. E a máquina? Não sei se o Júnior te falou, uma das coisas que mais atrasam a gente foi a nossa incapacidade, talvez eu chame isso de incapacidade, hoje, de fazer o onboarding e a continuidade dessas.
+00:36:43 Bob
+pessoas que poderiam estar ajudando, ter ajudado a gente, e na verdade saíram e a pica sempre ficou com a gente.
+00:36:54 Amin
+Você está falando de todas as aquisições, o pessoal bateu as alas em algum momento. 
+00:36:58 Bob
+Bateu as alas ou trouxe um puta desgaste com a gente, que faz a gente gastar uma energia no caralho, mexendo na trincheira.
+00:37:08 Amin
+Não, eu te entendo perfeitamente.
+00:37:10 Bob
+E o conselho não vê essa porra. O conselho não vê essa porra. E assim, é até foda. Eu não tenho essa conversa, às vezes, transparente com os caras. Primeiro, eu acho que eles acham que eu sou merda. Minha primeira impressão. Então, assim... Dois, que... Quando chega um cara... O cara é sempre colocado em um pedestal.
+00:37:42 Bob
+Depois é tido como um maluco. Depois é tido como um odiado, sabe? Aqui, filho da puta. E você que era um bosta, você que tem que remendar uma porra na vida.
+00:37:56 Amin
+Porque, pô... O conselho... O conselho tem reunião de quanto tempo. 
+00:38:01 Bob
+Tudo bem.
+00:38:03 Amin
+O conselho é mais presente, né, cara? Não? É...
+00:38:16 Bob
+Você vê, eu acho, você vê, um papo que a gente pode ter franco, eu me sinto aberto aqui de falar o que eu penso, cara, como que isso vai desdobrar, que seja produtivo para a gente.
+00:38:31 Amin
+É isso aí.
+00:38:31 Bob
+É a minha expectativa.
+00:38:32 Amin
+Confiança.
+00:38:33 Bob
+Confiança, assim, eu vou sempre dar o meu voto de confiança nas relações que eu crio, foi assim que eu vi, dizia a minha vida inteira. E às vezes eu sempre consegui entender, mas uma coisa você acha assim, cara, eu não nasci pronto, eu não me vendi pronto, eu não era nem na época, mas eu acho que eu faço um bom trabalho, posso melhorar, acho que eu posso melhorar pra caralho, posso ser um cara muito foda, porra, de fazer bilhão, comercialmente, como VP, ou com a qualidade de achar que eu tô, eu falo pro bruxinho, meu irmão, tem cara comercial, VP, quer trazer o meu negócio pra trás, eu faço pela companhia.
+00:39:16 Bob
+Se eu servir para algum outro lugar, ótimo. Se eu não servir, foda-se, levando morto. Eu quero que a companhia vá com o público no espaço. Eu quero fazer parte desse foguete. Eu vou para o 20 anos, então eu não é filho. Eu já tive a oportunidade de ir para tudo quanto é lugar.
+00:39:33 Amin
+Eu tinha ido perfeitamente, mas sim.
+00:39:35 Bob
+Mas até quando a empresa estava fodida, eu fui dos únicos. Eu não era o mais inteligente, não era o melhor tecnicamente. Eu era o cara que acreditou e que ficou aqui. E é isso, é a resiliência, persistência, acreditar. São outros, é uma combinação. Você é bom porque você tem uma combinação de disciplinas. Eu tinha uns caras muito mais fodas que eu mesmo.
+00:40:06 Bob
+Aí eu... Caralho, vai dar merda. Tchau. Antes de sair do meu país. Você deve ter visto isso.
+00:40:14 Amin
+Todo lugar, né? Todo lugar, cara.
+00:40:17 Bob
+E eu acredito muito. Arrebente, eu quero que o Júnior a gente consiga fazer uma empresa de um bi, que a gente fala, né? Quer fazer uma empresa de faturamento? Um bi. Mas a gente tem todos esses percalços. E às vezes esses percalços não são tão claros. Porra, saiu um diretor. Saíram dois diretores da CCB. Aí a gente comprou a Driven e vieram duas bostas. Você vai conversar. Um veio pra mim,
+00:40:48 Bob
+que é o Pablo, comercial. Eu, porra, quero matar.
+00:40:52 Amin
+A Driven, qual que é a linha de negócio hoje em dia. 
+00:40:54 Bob
+Na verdade, eles também eram uma agência, igual a CCT. Só que eles foram muito mais pra estratégia.
+00:40:59 Speaker 3
+Tá.
+00:41:00 Bob
+Então, o Pablo... Só que eles estavam no raro e a empresa virou uma dívida pura. Só que a gente fez a aquisição deles no intuito de comprar as pessoas. O Topper, perfil de estratégia, vai conhecer ele. Acho que é um cara inteligente, um cara que você vai ter um puta papo.
+00:41:27 Amin
+Essa é uma linha de negócio, né. 
+00:41:29 Bob
+Essa é uma linha de negócio. Ele toca estratégia dele. Ele é um cara que você tem uma troca. Você vê que ele tem um perfil mais construtivo, uma experiência. Mas a realidade é diferente da prática. Ele gosta de pensar muito aqui em cima. E eu acho que ele gosta de pouco. Fica desconectado.
+00:42:01 Bob
+Teoria da prática. E a gente não consegue escavar. Não consigo educar. Não consigo fazer a coisa gerar ali também. Então, assim, como que eu faço esse... Primeiro, como que eu redefino as minhas ofertas de estratégia? Porque elas não são claras. As estratégias de dele não são claras. Eu falo de tudo e pra mim tá muito fofo ainda.
+00:42:33 Bob
+No campo das ideias.
+00:42:37 Amin
+Sim.
+00:42:37 Bob
+Então, eu vou falar de AI e data mesh. Ou eu vou falar de desenho de jogada, de estratégia. Eu digo, caralho, vai pular.
+00:42:47 Amin
+Na prática. E você falou...
+00:42:50 Bob
+A gente tá desenhando essa prática com o Gartner.
+00:42:54 Amin
+Mas é que o Gartner, pra prática...
+00:42:59 Bob
+Não é o que está me dando o melhor insight.
+00:43:01 Amin
+Tá.
+00:43:02 Bob
+Caralho.
+00:43:03 Amin
+Porque, em geral, o que me dá tranquilidade para a prática é do tipo que você falou do Felipe Pinheiro, na hora que eu perguntei. Ah, sim. O que me dá tranquilidade é assim. Mas tem alguém aqui que sabe fazer essa porra? É, tem alguém com quem você conversa, o papo é bom, o cara te inspira e depois o cara volta e te mostra alguma coisa. O Pinheiro tem, né. 
+00:43:23 Bob
+Não, o Pinheiro é um pouco... Na minha conta, tem que entregar para eu carimbar ele, entendeu? Tá. Mas tudo que ele se propôs a fazer, ele fez, não sabe, o histórico, o que está querendo fazer, tudo que ele se propôs a fazer, ele fez, o cara é metódico. Não tem tato com o cliente, não pode estar, ele tem que estar... É igual aquele cara do Batman lá no subsolo, que você deixa ele lá, joga comida, não tem muito tato com o cliente.
+00:43:52 Amin
+Acontece, nem todo mundo tem todos os superpoderes.
+00:43:55 Bob
+Por isso, é, eu carei. Tudo bem. Por isso que eu acho que ele tem que estar com a tecnologia e eu tenho que ter um front de customer service focado em cliente. Teoricamente, é a posição do Caio.
+00:44:11 Amin
+Você falou o que a gente manda bem de entrega, que o fato de que a gente constrói autoridades sobre o assunto e sabe navegar bem a autoridade que a gente constrói.
+00:44:24 Bob
+Eu te falei do problema, Caio, você não parece que eu falo de tudo, não falo de nada. A gente sempre priorizou o prazo do que a colheita no médio e longo prazo. Então, eu sempre busquei vender o que o cliente queria comprar, e nunca tivemos uma estratégia de vender o que eu queria que o cliente comprasse. Hoje eu tive um cliente Energisa, um cliente que eu vendi um pontual de 20 reais.
+00:44:54 Bob
+e hoje virou um cliente de 1 milhão e 200. Assim, a gente conseguiu fazer esse observo, o processo, mas quando a gente está envolvido, não é uma coisa orgânica da companhia. Eu não tenho essa inteligência hoje dentro da companhia. Estou começando a desenhá-la agora, porque toda hora vem uma ideia nova e você se perde. É uma parceria nova, então eu estou montando um painel,
+00:45:27 Bob
+eu estou montando um painel que eu vou definir toda a minha estratégia. A estratégia de Lend, a estratégia de Expand. Antigamente eu falava, o comercial fala assim, de um avião. Você tem que trazer tantos milhões de faturamento lá, o volume de vento, roda-se o que você vai trazer. E eu acho que a gente tem que diminuir a carteira, estou fazendo um trabalho agora de resize. Diminuir a carteira de algumas pessoas, quebrei as contas por tier 1 estratégico, tier 1 potencial, tier 2 estratégico, tier 2 potencial, tier 2 estándar, que vai ser um cara que não vejo potencial, nem é estratégico, vou deixar ele ali, e tier 3 SMB.
+00:46:12 Bob
+Vou criar estratégia de NAND, de Xpand, vou ter estratégia de Ethernet, estratégia WS, estratégia caralho. E vou começar a cadenciar essa porra pra ter uma deficiência minha, capacidade de organização. E aí eu tenho um cara bom, que é o Tom, que é um cara de boa cadência, eu sou bom de acionamento, de ideia, de construção, de conectar, de olhar a empresa de uma forma também mais ampla.
+00:46:43 Bob
+Eu sou um bosta porra de, talvez, de estruturação, de disciplina, tô cara de burro, né? Eu preciso, talvez, me cercar, se fizer sentido, de pessoas que me ajudem.
+00:46:58 Amin
+Total, né? Sempre.
+00:46:59 Bob
+O marketing está me ajudando para cacete. A gente está tendo várias trocas positivas. O Elton, o Júnior está me ajudando por a gente criar essa cadência da estratégia, de dar um resize no perfil das contas por gênero.
+00:47:19 Amin
+Você não me perguntou onde é que vai o tempo do Júnior. 
+00:47:23 Bob
+No último ano? No último ano, o Júnior nunca foi um cara de se envolver na operação. Ele era um cara mais away, até uns cinco anos atrás, acho. Alguns anos atrás. Como a coisa foi apertando, ele era um cara mais financeiro, mais comercial, pouco conhecido, não olhava tanto a operação do cliente ou tanto de ele. Cara, ele evoluiu muito, eu admirava a cabeça dele e o problema é que, da mesma forma que ele foi para dentro,
+00:48:10 Bob
+eu acho que ele sabia que essa era uma deficiência, que ele venceu a engrenagem, ele acabou se envolvendo em problemas demais operacionais, principalmente, pegava-se o último ano, porra, problema aí, porra, com essa nomeação do Itch. Então, ele está descascando muito a perda.
+00:48:37 Amin
+E na frente de que há de relacionamento e de abertura de negócios. 
+00:48:41 Bob
+O Júnior é um cara que transmite muita coisa, ele não é de falar com todo mundo. Você vai num evento com o Júnior, eu sou a puta velha. Ele faz um excelente relacionamento, mas ele tem capacidade de criar relações mais profundas. Ele vai falar com todo mundo, mas ele não é aquele...
+00:49:04 Amin
+O cara que sai fazendo... traçando o caminho no meio da multidão, né. 
+00:49:10 Bob
+Mas ele cria relações profundas. Eu só admiro... Tem um mês que eu falei pra ele, a gente tava jantando, aí ele falou assim... Eu não sou esse cara global, mas você não enxerga, talvez você não tá enxergando uma coisa que eu admiro, que é quando você... Vou pegar um exemplo da Fast Shop, que era o Rogério, que era o VP lá. Aí ele foi e conheceu. Ele cria...
+00:49:53 Bob
+Eu entendi que ele se dedicou a construir, e acho que o IPO ajudou muito ele nesse sentido. Você tem trocas confidenciais mais profundas, você aprende, tem metodologia, tem conversas, de alto nível, e aprendeu a aprofundar esse nível de relacionamento.
+00:50:24 Bob
+Eu acho que o Junior pensa muito estranho. Ele é um cara que estava muito focado na estratégia da companhia, no crescimento, em resolver as picas da companhia, fazer o terminal da empresa. Depois ele ficou focado na parte de DNA, de conselho, e acho que agora ele está muito em operação. Todas as picas, margem, desses movimentos ruins, das saídas de alguns diretores que, porra,
+00:51:01 Bob
+a gente teve que fazer a saída, ele está sendo muito consumido pela operação.
+00:51:10 Amin
+Você acha que ele...
+00:51:12 Bob
+Mas isso trouxe uma bagagem foda para ele.
+00:51:16 Amin
+Você acha que ele tem construído uma equipe em volta dele? Você acha que ele tem cido inspirado na equipe que ele está construindo em volta dele, no sentido de pensar com ele, de remar com ele, não só de ser cobrado por ele. 
+00:51:33 Bob
+Foi fácil, foi assim mesmo.
+00:51:45 Amin
+E mais do que isso, se ele está montando uma equipe que respira as mesmas ambições que ele. Porque, assim, às vezes, você monta uma equipe... As ambições do Júnior são financeiras. É, mas, tipo...
+00:51:59 Bob
+Então, ele vai ter... Saca aí. Saca aí o seu ponto. É, é...
+00:52:08 Amin
+Saca aí o seu ponto.
+00:52:09 Bob
+Ele transmuta isso.
+00:52:10 Amin
+E você está falando que falta uma, vou chamar assim, uma ambição de posicionamento da companhia, no sentido de que, como ele não vai conseguir comprar, a ambição financeira não é um negócio que você consegue compartilhar com os outros, porque cada um captura um negócio diferente desse negócio. A nossa ambição é financeira. Mas a ambição da onde é que a companhia deveRia estar sem financeiro não tem.
+00:52:29 Bob
+Lógico, sem saúde.
+00:52:31 Amin
+Não, mas eu estou falando assim, não tem a narrativa do tipo, que companhia a gente gostaRia de ser além do bilhão. A gente gostaRia de ser reconhecida pelo quê. 
+00:52:39 Bob
+A gente é péssimo, né. 
+00:52:44 Speaker 3
+Tá.
+00:52:45 Bob
+O nosso dRive é ser todo financeiro. A gente fala ali, porra, eu quero ser, porra, estratégico, comente, mas no dia a dia isso é pouco explorado.
+00:53:05 Speaker 3
+É.
+00:53:08 Bob
+Porque toda a reunião que a gente fizer, seja de bom dia, boa tarde, boa noite, é interessante.
+00:53:17 Amin
+Uhum, uhum, uhum. Nenhum problema com isso, não, mas dá pra notar você falando que está, faltando uma coisa...
+00:53:25 Bob
+Não sei se está faltando, mas é uma característica. Também não adianta ter, só o propósito e você morrer. A gente fala muito isso.
+00:53:37 Amin
+Total, total.
+00:53:38 Bob
+A gente já viveu isso.
+00:53:39 Amin
+Total. Paredes coloRidas, sofá, sofá vermelho.
+00:53:50 Bob
+Se você fizer videogame, a empresa está arrumada. Se a gente não fosse tornar áudio, o tio e o pai dele iam morar em Barra da Ponte. Então ele nasceu, ele ficou para aí na Espartana. A gente cresceu, a gente criou essa cultura que ele é.
+00:54:10 Amin
+Sim, você já vem com o DNA e aí para sobreviver no mundo aquele DNA é reforçado. É, sobrevivência. Deixa eu te falar uma coisa. Eu quero voltar naqueles três pontos lá do que a gente manda muito bem por aqui. E aí você falou entrega. E aí você falou o segundo... Colocou o cara errado.
+00:54:43 Bob
+Por que? Perdeu a identidade. 
+00:54:52 Amin
+E foi só por causa desse cara? Ou foi pior do que ele? E continua assim? E essas pessoas que substituíram no meio do caminho. 
+00:55:25 Bob
+Essa estrutura sabe disso. Porque a gente perdeu um pouco dessa característica, principalmente no Antônio.
+00:55:36 Amin
+É o segundo ponto.
+00:55:43 Bob
+Mas o Rogério, que está lá hoje, que é o diretor de operações, ele não é um cara de campo. Então, ele não é um cara de ir para dentro do cliente.
+00:55:56 Amin
+O que é o Digital. 
+00:55:57 Bob
+O Digital é a fábrica de software e commerce. É o business e o commerce.
+00:56:02 Amin
+O business e o commerce.
+00:56:03 Bob
+O Caio saiu dali, que era um cara que estava amando o cliente, e ele voltou para o Itiú, certo? Quando ele voltou para o Itiú, o Rogério assumiu aqui. Na verdade, o Rogério já era igual ao Caio. O Rogério não tem esse perfil de ir no cliente. Então, 100% desse relacionamento pode ser 100% contábil ou comercial. E acho bonito a referência, ou esse desafio.
+00:56:49 Amin
+Mas o que eu estava querendo sacar é o que que... Porque a gente fala tanto dos problemas que corre o risco de a gente...
+00:56:57 Bob
+É, e aí.
+00:57:00 Amin
+você parar de fazer o que você faz bem. Então, entrega... Aí você fala, pô, em alguns assuntos a gente tem muita autoridade. Eu tenho a suspeita que tem alguma coisa que vocês fazem bem comercialmente. Não sei se é volume, o que que é, mas... Eu fico com a impressão de que, assim, tem alguma coisa que vocês fazem muito bem nesse assunto comercial. O que que... Relacionamento. Aquela galera que estava ali é boa de relacionamento?
+00:57:31 Amin
+É isso. 
+00:57:36 Bob
+Eu, o Brito... E o time comercial, o Caio não é bom de relacionamento, nem o Rodrigo.
+00:57:42 Amin
+Aquela galera que estava online.
+00:57:45 Bob
+O Wellington, tem uma galera boa de relacionamento. Tá bom.
+00:57:52 Amin
+O time é...
+00:57:53 Bob
+Tem outras pessoas ali, que não estão ali naquela reunião. Os GNs não estão ali na reunião. Ali não tinha GN. Mas tem um time, no ponto de vista, que é bom de relacionamento. Assim, na verdade, eu acho que pela confiança em relacionamento meu, do Brito, do próprio Wellington, por ter algumas pessoas como o Carlão, que depois tinha apresentado, eles construíram um relacionamento junto com autoridades e capacidade de entrevistar.
+00:58:27 Bob
+De alguma forma, o mercado reconhece. Isso.
+00:58:30 Amin
+Quando a gente vende, em geral, o cara lembra da gente, vai atrás da gente, ou a gente está lá e puxa o cara para conversar e ele fala porra, verdade. Ou seja, a gente, é mais o cara que compra ou a gente que está o tempo inteiro ali na fronteira ali empurrando, né. 
+00:58:49 Bob
+Pelo contrário, é uma característica minha, eu sou o cara, menos de importunar o cara, criar uma relação. E aí ele fala assim, porra, estou com uma oportunidade aqui, quem do teu time eu falo? Então, eu queria essa relação de não ser o cara, não me ver como um vendedor. com aquele cara que quer empurrar. Então assim, eu não estou ali empurrando, metendo a mão no bolso do cara.
+00:59:20 Bob
+Mas ele lembra de mim pela constância de relação que a gente tem. Ele fala, estou com um projeto aqui, quem quiser do time pode falar com alguém do meu. Aí a gente faz esse match.
+00:59:29 Amin
+E como é que funciona com a equipe que está lá entregando as coisas? Ela vende também? O líder que está lá? A história do Xpand. 
+00:59:39 Bob
+O Xpand, que é o cara que vai para lá, o cara que está melhorando. Eu tenho que melhorar meu time, eu tenho que aumentar meu time, eu tenho que criar mais estratégias para o meu time, isso aí está uma merda.
+00:59:50 Amin
+Mas olha, escuta a minha provocação aqui, ela vai em uma direção diferente do que você está falando. A minha experiência é assim.
+00:59:57 Bob
+Eu esperava que a operação ajudasse o Xpand, mas eu não vou, não esquece.
+01:00:02 Amin
+Não, concordo, você não pode esperar, não pode ficar sentado esperando, mas a minha experiência é assim. Você precisa organizar a companhia. Para que a maior parte dela é gente que trabalha em delivery. E tem gente muito sênior fazendo isso. E o cara pode não ter o cacoete de navegar, tomar um monte de café, etc. Mas, em geral, é gente com muita profundidade. E não é gente boba, em geral. Então, assim, gente com profundidade é gente boba. E é gente que o cliente passa a confiar.
+01:00:34 Amin
+Porque o cara confia naquele cara que está aqui o tempo inteiro, que me entregou a bucha, etc.
+01:00:38 Bob
+Eu já acreditei nisso. Eu fazia isso. O cara da operação. O Kayo também. E a gente cresceu por conta dessas estratégias.
+01:00:46 Amin
+O cara vem falar contigo, porque ele confia em você.
+01:00:48 Bob
+Se teve um ano que a gente precisava melhorar a margem, eu abri mão, praticamente, da metade do meu time comercial. Porque a gente ia seguir nessa estratégia do gerente de operações, me ajudar a fazer esse trabalho de delivery e de expense. Criei programas como All Star.
+01:01:27 Bob
+Não funcionou.
+01:01:47 Amin
+É uma coisa que tem um potencial gigante.
+01:02:09 Bob
+Mas assim, ou eu tô com a pessoa errada lá, ou eu tô com o sentido errado, ou eu tô com a metodologia errada, tá bom. 
+01:02:18 Amin
+Tá. Você não precisa fazer isso pra dúvida também, né? Você pode pensar, cara, vamos pegar cinco contas onde eu acho que eu tenho o cara certo pra fazer isso. Vamos testar essa porra em cinco contas.
+01:02:28 Bob
+O cara nem entrava na reunião, fizia, pô, tem que fazer uma metodologia do próximo mercado.
+01:02:34 Amin
+Não, mas aí, se o cara não entra na reunião, não é o cara certo e ponto.
+01:02:38 Bob
+Tipo assim, não tô tirando o meu, mas eu já tentei, tirei um programa aos tardes, que é a Compensa Anual, o DELTA. Tive, tentava adotar a metodologia, o cara disse, mas como vai, o cara vai sentar e entender, pô, mapa político, propósito, principais projetos, eu acho que, então sim.
+01:03:09 Bob
+Ou a gente está com a pessoa errada lá na conta, ou eu estou com o incentivo errado. O que a gente está fazendo? Cara, vou voltar 100% e começar.
+01:03:29 Amin
+Não é um movimento trivial mesmo de fazer nada. Não é um movimento trivial não.
+01:03:33 Bob
+Eu estou entrando na porrada do concílio da conta do Expo Indigo. Então...
+01:03:41 Amin
+Que concílio? Quais são as teses do concílio? Que concílio. 
+01:03:48 Bob
+Conselho? Crescer 30% e ter um EBITDA...
+01:03:53 Amin
+De 18% para 100%. Tá, não tem tese não. Não quer ver o mil debulhado.
+01:04:06 Bob
+A gente apresentou um crescimento projetado no ano passado de 19%. Porque não saiu uma venda, mas a gente já fez mais de 10. E 10 eu tiro como merda. Eu não sei se eu sou melhor. Se a gente olhar, de repente, a companhia tem potencial, não tem nada a ver com isso.
+01:04:41 Bob
+A gente pode crescer, não tem nada a ver com tudo. Mas a gente precisa de ajuda.
+01:04:49 Amin
+É isso. Peguei, sim. Deixa eu... Me fala um pouco sobre a sua estrutura comercial e como é que é a pegada.
+01:05:06 Bob
+Realmente ela tem essa segregação por algumas unidades, o GRC vem de sua geração, é outro pai, é outro conhecimento, é outra estratégia, então tem um time que vem da sua GRC. Eu tenho duas torres comerciais principais aqui, que é o Wellington, que é o meu cara de confiança, que é o batedor de pulmão, e ele tem os principais genes aqui debaixo dele.
+01:05:38 Bob
+E tem o Pablo, se você quiser eu tenho esse desenhado, deixa eu te mandar depois, e eu tenho o Pablo que vem da aquisição da GRC.
+01:05:47 Amin
+Que é o estratégia. 
+01:05:50 Bob
+Não.
+01:05:50 Amin
+Não, o que ficou estratégia é o outro.
+01:05:54 Bob
+O Pablo foi o sócio, vão vir esses sócios aqui, onde é que eu posso ficar? É bom comercial, tá bom bateria aqui de Baduba, mas o que esses caras venderam no passado? Venderam porra nenhuma. A empresa caiu, fombou de favor. Eu tô... Ó, e aí você... Eu quero que eu não posso matar. Eu acho que ele... Você trabalha nessa porra desse mercado há 15, 20 anos.
+01:06:32 Bob
+Não é possível que você não tenha um filho da puta pra você almoçar, jantar, porra, todo dia. Eu quero uma lista. Olha pra mim, o cara é diretor. Eu quero uma lista de cem contato foda. E eu quero você marcando. E eu vou cobrar você toda cemana.
+01:06:52 Amin
+Eles foram adquiridos quando. 
+01:06:56 Bob
+Final de...
+01:07:06 Amin
+E aí, GRC você tem uma estrutura, depois você tem o Wellington e o Pablo, que eles cobrem o quê. 
+01:07:14 Bob
+Eles cobrem o Wellington, o Wellington cobre a ITO, o automation, e-commerce.
+01:07:20 Amin
+Cobre tudo, exceto o GRC.
+01:07:24 Bob
+Exceto o GRC e IA.
+01:07:26 Amin
+Tá, exceto o GRC e IA.
+01:07:31 Bob
+Eu tenho isso desenhado.
+01:07:32 Amin
+Tá, e IA é o Cássio, né. 
+01:07:36 Bob
+Cássio, que tem o Andrei, que é o comercial debaixo dele.
+01:07:44 Amin
+A equipe comercial da qual está aqui, tamanho. 
+01:07:51 Bob
+Da Cássio Conexão. Eu que estou revendo esses sites agora. Por quê. 
+01:08:29 Amin
+Comercial, além dos primeiros nomes que tem aqui, você falou que depois tem os gênios, né? E aí gênios, tem gênios sênior e gênios o quê? São esses caras que também fazem as propostas? Tem a mochadura de prega. Os 30, né? E na linha de relacionamento com clientes são esses caras.
+01:08:59 Amin
+Pleno, sênior e júnior. E aqui tem quantas pessoas? Não, gente só de um relacionamento.
+01:09:17 Speaker 4
+Acho que é isso. Foi bacana.
+01:09:32 Amin
+Devo ter um monte de perguntas. O que você tem, curiosidade de me perguntar. 
+01:09:53 Bob
+Algumas coisas eu estou endereçando até. que é o que estava me tirando do sono, realmente. Uma clareza melhor, eu preciso de ajuda para poder montar essa estratégia léxica índia. Então, sim, eu já estou com ela mais desenhada na cabeça, pela reflexão das trocas que a gente teve, nas últimas semanas, eu preciso botar isso em marcha.
+01:10:24 Bob
+E saber se eu tenho um time adequado para poder seguir nossa estratégia. Então, é uma pergunta.
+01:10:34 Amin
+Mas eu gosto de estar apontando o seu instinto. O que está apontando? O meu, o meu, fala o seu 2.
+01:10:48 Bob
+O meu ponto 2, quando eu peguei o meu lugar, que eu apresentei a Palit, a gente sempre falou, como tem uma abordagem, mas sempre eu sou, não é falar que eu sou. E o Gartner não fala de forma clara o objetivo do que você tem que fazer, mas eu consegui ter um insight que foi o seguinte, se eu entender a metafora da pessoa que eu estava no processo,
+01:11:25 Bob
+a mim, cara, qual que é o teu momento, teus objetivos para esse ano, a tua prioridade é crescer em receita, curto prazo, em cima do que você já tem, você quer criar novas linhas de negócio, novas receitas, pivotar, inovar, vão focar em projetos de experiência do cliente ou vão focar em eficiência operacional de grande escala? Se eu não tiver, se eu não começar essa conversa com você, estou falando agora o.
+01:11:59 Bob
+que eu acredito, estou fazendo para ver, que dimensão a gente vai posicionar na nossa conversa? Eu não consigo descer para a minha oferta. Ou eu vou querer te empurrar uma coisa que você não quer, que você não precisa agora. Então essa porra está muito clara para mim no seguinte, cara. É igual a porta da esperança, nossa irmã. Eu tenho que botar você na porta certa, senão vai ficar papo de maluco. Eu vou querer falar, pô, eu sou muito bom aqui de automático.
+01:12:31 Bob
+Tá, porra, foda-se, eu já faço, eu já tenho a plataforma. Mas eu falo assim, tipo, o cara vai ganhar na escala. Eu falo assim, cara, os meus clientes, eu estou com o maior projeto de automação lá na caixa. 80% de processos automatizados. Aí eu falo assim, por mais que ele já tenha, ele vai querer isso. Ele vai querer esse track record que eu, de repente, vou falar do case para ele. Aí ele vai abrir o coração para mim. Porque quando eu chego da oferta, eu já tenho, eu já estou fazendo.
+01:13:06 Bob
+É sempre uma resposta reativa.
+01:13:11 Amin
+Alguém me mandou o material de vocês, o material de marketing, uns 70 slides. Ele faz isso aí que você falou, é uma lista de coisas que ninguém tem paciência de ver. Ninguém tem paciência de ver. Ninguém tem paciência de ver. Não, e depois que a gente faz isso também, que bom para você, que bom para você mesmo.
+01:13:31 Bob
+Eu não vim lá para conversar, eu me esforço todo dia para fazer melhor, mas se você sabe como vender de forma ativa, me ajuda para poder fazer melhor essa porra. Isso é uma boa, porque a gente está fazendo do jeito que a gente acha que é certo. Agora, eu tive esse insight e pensei, cara, eu vou focar em business outcome, posicionar.
+01:14:05 Bob
+o cara numa dessas quatro dimensões, fazer as melhores perguntas que eu puder, estratégicas, pegar os processos, eu fiz um diagrama, cara, da minha cabeça, fui construir, fazer as melhores perguntas, entender quais são os processos core dele, pra poder demonstrar um pouquinho de conhecimento de negócio da indústria dele e conectar dinamicamente a minha oferta a essa dor, mostrando minha autoridade nos países.
+01:14:37 Amin
+Cara, acho que você partiu de um ponto excelente. Na minha cabeça, assim, do tipo... Mas estratégia, estratégia é um músculo, que assim, do tipo, você não desenha um plano de corrida e sai correndo bem. Então, assim, você só consegue correr bem... Depois que você segue aquele plano por um bom tempo. Então, assim... É músculo, né? Deixa eu desenvolver. Porque a estratégia no... Então, a estratégia no fim das contas, cara...
+01:15:09 Amin
+O jeito que eu resumo é assim. Você tem uma conversa com o cara e ele quer continuar essa conversa porque a cabeça dele está mais clara agora. Primeiro, você ganha isso antes de você começar a encher o saco dele que você é capaz de fazer aquilo. Porque senão é uma conversa de vendedor. Então, é assim do tipo... Você começou o seu jeito, você começou o jeito que eu gosto de começar. É assim do tipo... E aí? Eu gosto da expressão, what success looks like? Em português, qual é a cara do sucesso pra esse ano?
+01:15:41 Amin
+A cara do sucesso é isso. Por onde, onde é que vocês estão agora? Por onde, tá aqui, aqui, aqui. Isso é pra pôr prioridade mais em quê? Por onde, de tudo que eu tenho que fazer, eu tô pôndo prioridade nesses 20%. Por onde, nesses 20%, mas isso aqui é pro ano, mas nesse primeiro semestre tá apertando o quê? Por onde, tá apertando de verdade neste. Por onde, você tá fazendo como? Conversa inteira que você tá tendo com o cara, tá ajudando ele. Caralho, é verdade, eu tô pondo a minha agenda onde mesmo, então assim...
+01:16:13 Bob
+Onde é que o Brito tá baixando o tempo dele? Ele precisa botar o tempo dele de qualidade no melhor lugar. E eu tenho que ser esse cara com esse cara.
+01:16:22 Amin
+É isso.
+01:16:24 Bob
+Eu tenho certeza que eu sou um cara que ele enxerga confiança, que ele enxerga, porra, seriedade. Mas muitas das vezes, quando eu trazer alguém de baixo braço pra me ajudar a vender a garrafa, que seriam os diretores, das unidades de negócio, a gente se perde, a gente se perde. Porque o cara quer falar de data mesh, o outro quer falar de... Por onde, LLM na casa do cara. Por onde, bicho, vamos falar de negócio.
+01:16:58 Bob
+E o cara não quer falar disso. Isso pode ser o que vai fazer ele chegar no sucesso. Mas as pessoas não conseguem ter essa conversa de negócio. Isso, porra.
+01:17:13 Amin
+Sim. Aí você vira o cara querendo dar uma aula pro cara no meio da tarde, né? Ele ainda tem que matar cinco leões e tem que esperar a sua aulinha. Ah, as apresentações aqui, gente, parecem muito maluco.
+01:17:26 Bob
+Muito maluco. Porque isso, tipo assim, esse caminho tá ficando cada vez mais claro pra mim. Eu quero mudar, eu quero fazer isso acontecer. E não é todo mundo que tá enxergando essa porra. Vou obter na ordem de almoçar, tá? E aqui, eu preciso... Como é que a gente manda esse mindset urgente. 
+01:17:58 Amin
+Deixa eu voltar um negócio pra você pensar. Na parte do... Do expand. Pensa um número de contas, aonde tá mais favorável pra fazer isso acontecer. Não pega onde é mais complicado, não. Onde é mais dinheiro, não. Pega onde é mais favorável. Não, vou fazer isso. Se a gente fosse escolher três lugares pra experimentar uns negócios diferentes, aonde é que a gente achava que a gente marcaria o gol mais rápido. 
+01:18:33 Speaker 4
+É verdade, é verdade. Onde é que a gente vai fazer isso acontecer. 
+01:18:48 Bob
+E no tempo. Legal? Complexidade e no tempo.
+01:18:57 Amin
+Mais na linha do... Então ao invés da gente fazer, nesse período agora inicial, ao invés de fazer uma grande reflexão pra tudo, a gente separar um monte de coisa... Vamos tentar fazer algumas coisas na prática, porque dá clareza ao conversar. É sempre escolher duas, três contas, falar, essas contas aqui, é um conversado delas, porque elas tem mais chance.
+01:19:21 Bob
+Eu vou pegar meu ponto de vista e vou deixar os meus caras venderem. Só que o Fernando, quando ele dá uma sacudida no livro, ele só quer vender e-commerce. Porque ele vê isso muito igual. E ele cria uma excelente relação com as contas dele. É americana, é de shopping. É uma forma de eu mostrar pra ele que ele é um excelente vendedor. O potencial que ele tem de expandir nas contas dele. São contas de potencial gigante.
+01:19:51 Bob
+E ele é um cara bom. Só que eu preciso abrir a cabeça dele também.
+01:20:01 Amin
+Ele cuida de que contas hoje em dia. 
+01:20:04 Bob
+As contas mais estratégicas que a gente tem. Americanas, Fash, Obramar. Eu vou pegar. Eu acho que a gente pode fazer um MVP ali com isso.
+01:20:15 Amin
+Com digital em todos esses lugares.
+01:20:17 Bob
+Ali é 100% digital. A gente pode fazer um MVP ali. E posso fazer um MVP de contas nativas a TI. Por que eu não expando para o digital? Sim. Entendeu? Sim. Fazer um digital, mais digital. Vai sair de um digital com ticket médio e baixo para relevante. E conta de show para... Eu prefiro seguir essa estratégia.
+01:20:40 Amin
+Ao escolher as contas, pense também assim, onde é que tem maior chance da operação me ajudar? Sei que você já apanhou com esse assunto, né. 
+01:20:47 Bob
+Tá bom.
+01:20:48 Amin
+Onde é que tem maior chance de... Você consome, BB de luz hoje. Hoje só absorver do universo? É energia reutilizável. Cristais.
+01:22:56 Speaker 4
+Obrigado.

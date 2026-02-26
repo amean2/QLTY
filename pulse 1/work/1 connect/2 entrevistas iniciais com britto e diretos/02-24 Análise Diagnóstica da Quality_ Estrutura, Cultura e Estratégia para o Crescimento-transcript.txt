@@ -1,0 +1,424 @@
+00:00:23 Speaker 1
+Fala, meu querido. Tudo bem, Amin. 
+00:00:25 Amin
+Opa, tudo bom, Fabrício. 
+00:00:27 Speaker 3
+Opa, eu vi agora que você estava no lobby. Eu estou aqui.
+00:00:32 Amin
+Não estava, não, cara. Fica sossegado. Eu estava atrasado, preocupado. Eu estava te ferrando. Aí eu falei pro pessoal, eles falaram assim, quanto tempo você precisa pra esse bate-papo? Falei, ah, cara, acho que uma hora e tal, mas é sempre meio imprevisível, né? Aí eles marcaram, sei lá, tem oito papos assim, mas não tem, 15 minutos entre um papo e outro. Nem pra tomar um café no banheiro, nada. Às vezes eu começo pedindo desculpa,
+00:01:03 Amin
+tô precisando aqui pegar uma coisa, deixa eu voltar aqui. E eu vou começar assim contigo, meu ar-condicionado desligou aqui, eu vou ligar ele de novo, porque eu tô no Rio e ar-condicionado desligado aqui, perigo de vida, né? Aguenta um minutinho, é só um minuto mesmo.
+00:01:57 Speaker 1
+E aí, Fabrício. 
+00:01:59 Speaker 4
+Opa, tá no modo.
+00:02:00 Speaker 1
+Peraí.
+00:02:04 Speaker 4
+Ué, o que que sumiu o áudio. 
+00:02:05 Speaker 1
+Peraí. Opa, voltou. 
+00:02:23 Speaker 5
+Pronto, voltou.
+00:02:24 Amin
+Voltou. Pessoal, diz aí o que o pessoal te contou do briefing que você recebeu.
+00:02:33 Speaker 5
+Absolutamente, né? Você viu um áudio do Brito dizendo que tinha essa interação contigo, falou um pouco do... Ele fala que você é um cara que veio da C&T, viveu todo o ciclo de fora a fora e que, então você tá no momento de apoiar a empresa. nesse entendimento do momento e tal, do contexto, ou seja, vai trabalhar, apoiando esse processo de replanejamento, de redesign eventualmente.
+00:03:04 Speaker 5
+para o momento da quality, pelo que eu entendi. Até porque a gente está em paralelo com o projeto da Artisan ali, então, foi o que eu vi. Por outro lado, ontem eu estive com um outro executivo que trabalhou aqui, que eu estou dando uma força lá para alguns, desenvolvimentos de produto, que é o Fábio, que cuidava da parte de e-commerce, e aí eu comentei com ele que ia ter uma reunião com você, e ele falou, pô, o cara é incrível, brother, já conheci ele, o cara é incrível, então já me deu um... Quem é? É o Fábio,
+00:03:34 Speaker 5
+o cara que era responsável, era o CTO da quality, que na verdade teve uma saída agora, no meio desse rolê aí, nessa confusão de, turnouts e tudo mais, houve um desentendimento ali com o Brito. Bom, depois eu preciso mapear.
+00:03:47 Amin
+o Fábio direitinho aí para...
+00:03:49 Speaker 5
+É, mas é um cara, o Fábio era o cara que veio da CCT, qual é que te comprou? Antes de comprar a minha empresa, ela comprou a CCT. E a CCT era, junto comigo, nós tínhamos três, quatro empresas que eram os principais players de VTEX, mas a CCT só a VTEX. A gente nasceu de consultoria, fazer consultoria de transformação digital. Era outro, bicho, mas a gente sempre teve se namorando ali, somos amigos de mercado. Tanto que eu vim para a Quality porque o Fred e o Fábio, que eram só, me convenceram.
+00:04:21 Speaker 5
+de que o projeto na Quality fazia sentido. Eles já me conheciam, já sabiam o que eu imaginava e tal. E logo que eu entrei, o Fred foi saído. Mas o Fred, de fato, é uma pessoa muito complexa de relacionamento. E o Fábio era a grande aposta de ficar, já estava como CTO cuidando do time de e-commerce, o núcleo de e-commerce. Então, ele era o líder da BU, mas ele era sempre apresentado como o CTO da Quality, um jovem brilhante. E aí, por causa de um movimento de tentativa.
+00:04:55 Speaker 5
+de comprar dos fundos de volta e tal, que aconteceu na empresa, depois o BIT atualiza, eles acabaram tendo que postergar o pagamento do Arnaut. Isso caiu muito quadrado para o Fábio, que foi avisado, sei lá, uma semana antes de receber o Arnaut, que ele não ia mais receber dinheiro, ele ia receber participação, mas que ele tinha que tentar ficar feliz com isso.
+00:05:14 Speaker 3
+Só que o moleque, imagina, jovem, cara, já querendo pagar a casa, comprando com a mulher, o cacete, três anos esperando. Uma semana antes, olha, lamento muito, mas não vai poder ser muito quadrado.
+00:05:28 Amin
+Veja muito bem, não vai ter grana, mas as. perspectivas são fantásticas.
+00:05:36 Speaker 3
+Exato, são as melhores. Mas aí, como isso foi feito sem uma acordada, ainda teve um agravante.
+00:05:42 Speaker 5
+que quando ele saiu da reunião, ele chegou em casa, tinha uma carta, daquelas oficial, a R, comunicando ele juridicamente que a Qualis estava executando o seu direito de não... De pagar as cotas, de pagar o earn out com cotas. E aí, então, tipo, foi aquele lance assim, olha, eu conversei com você pra meio que te contar, pra te dar espaço pra entender, mas olha...
+00:06:08 Amin
+O juridiquês chegou lá na sua casa.
+00:06:12 Speaker 5
+E aí, cara, eu tentei de todo jeito apaziguar a situação, porque o Pabllo é brilhante, é um dos caras mais, influentes, assim, desse mercadinho, né, que é mestre do e-commerce, especialmente no mundo de VTEX, e mas não deu, cara, a coisa ficou, você andou no nível dos dois ali. Foi muito ruim, muito.
+00:06:33 Amin
+ruim. E aí, cara, nessa hora é melhor separar mesmo, porque assim...
+00:06:38 Speaker 5
+É, fica um... É, vai ficar uma energia ruim dentro.
+00:06:41 Amin
+de casa, né? Fica, fica, fica. E ela tem potencial de... É foda, porque é foda... Destrói pessoalmente, destrói... É, destrói mais também. Cara, deixa eu me apresentar, te contar um pouquinho da história, eu vou encurtar, em algum outro momento aí a gente deve se cruzar num café, a gente pode se conhecer um pouquinho mais de tempo, mas eu vou encurtar um pouquinho, porque eu acabei de, eu conversei umas vezes com o Brito, vou te contar um pouquinho, mas assim, queria aproveitar essa primeira para respirar um pouquinho mais de perspectivas,
+00:07:16 Amin
+que aí a perspectiva da gente fica mais, mais, mais clara, a gente é capaz de formar uma só, né, não só da uma ou duas pessoas que a gente conversou.
+00:07:25 Speaker 4
+Tá bom.
+00:07:26 Amin
+A minha história, essa história, na verdade, eu fiz minha carreira na C&T, acabei um mestrado em computação e fui fazer, fiz a carreira inteira na C&T, um cara que eu comecei, as primeiras responsabilidades, entrei num som dos fundadores da C&T, sou colaborador número 13, aí foi o primeiro cara que me tornou sócio, não sendo fundador. Aí eu assumi a operação da organização, depois eu assumi a operação e assumi tecnologia também, tecnologia e inovação.
+00:07:57 Amin
+Aí move um pouco para frente, eu assumi RH também, assumi estratégia. Mais recentemente eu tocava o business do Brasil, que a gente chama de business de LATAM, mas tem pouca coisa em Latinoamérica, até tem uma operação em Latinoamérica, mas é mais focado para o mercado americano. Era um business, então eram umas experiências super interessantes, da C&T mudando de posicionamento de uma empresa de engenharia, de repente era engenharia, era design de produtos também, de repente não era só design de produtos também,
+00:08:28 Amin
+mas era estratégia também. Isso ocorreu em doze, você sabe como é que as coisas funcionam, em doze por saber ler as oportunidades que se apresentam mais do que... Por decidir estrategicamente, que é necessariamente isso que vai acontecer. Alguém abre uma oportunidade, um cliente acha que a gente é capaz de fazer um negócio que a gente não tinha feito ainda. Você vai e ocupa aquele espaço e você percebe, peraí, se eu conseguir fazer aqui, eu precisava escalar isso. Então foi mais ou menos isso. Virou essa empresa aí de...
+00:08:59 Amin
+Gigantesca. Gigantesca e com essa abrangência, talvez a parte abrangente do tipo, você quer ter uma conversa. mais estratégica, se você consegue, ela vai sempre desdobrar a conversa estratégica pro que é que a gente pode fazer mesmo, porque é fazendo coisas que... Que dá grana, né? Exatamente. E cara, e aí tive uma crise da meia-idade há três anos atrás, eu tive há três anos.
+00:09:30 Amin
+antes de eu sair, eu comuniquei eu vou ter que sair porque eu já percebi que eu tô numa crise da meia-idade aqui, tô querendo viver outras coisas. Fiz um ano, de gardening leave para perceber que é bom, mas que tem seus perrengues também, que dá uma vontadezinha de um pouco de guerra de volta.
+00:09:53 Speaker 3
+A gente sempre cria essas fantasias que, na verdade, é um romantismo que a gente fica na cabeça. A gente vai ali, vai ser legal, vai ser super... Vai te suprir de todos os jeitos.
+00:10:08 Amin
+A gente não consegue evitar, a não ser pensar que paraíso existe em algum lugar. Mas o legal da experiência agora, no lado bem pessoal, é que eu saquei. Foi animal. Depois eu te conto detalhes. Eu gosto de falar sobre esse ano. Mas foi animal. No começo eu fazia agenda, porque eu tinha, ataques de ansiedade porque eu estava parado. Aí eu precisava olhar na agenda e não, mas está na hora de vagabundar. Então está tudo certo. Aí eu me acalmava. Mas, no fim das contas, cara, foi ótimo.
+00:10:40 Amin
+Mas é um aprendizado, né? Cara, é um ano de, desaprendizado até, assim, sabe? É um ano de, cara... Desconstruir, né? Exatamente. Tem um monte de sistemas que você pôs pra rodar, assim, deixa eles, irem perdendo um pouco de força e tal, e vai construindo outros aí, né? Mas aí faz um ano e pouco que eu voltei focado em estratégia, que era uma coisa que não aceitei. Eu tive a oportunidade na última década de começar fazendo, vindo de tecnologia, mas vai entrando em estratégia,
+00:11:11 Amin
+vai até um ponto lá em que toca, McKinsey, mas você sabe que eles têm um ponto forte, que é melhor não entrar lá, mas você começa a perceber que eles têm vários pontos que...
+00:11:20 Speaker 3
+É uma festa entre estratégia e execução, né? Tem um middle aqui, né? Muito duro pra, McKinsey, especialmente.
+00:11:29 Amin
+Exatamente isso, cara. Exatamente nesse espaço. E que na minha visão, assim, fala, pô... Na realidade, as estratégias não estão dando errado, nem na parte que eles fazem. A estratégia que elas estão dando errado é aqui. E a parte que eles fazem, inclusive com inteligência artificial, criar um design bom o suficiente de estratégia, assim, está na mão de todo mundo, se você souber fazer alguns prompts. E também executar e produzir software, está na mão de todo mundo também. Agora, aqui no meio do caminho, como é que eu desdobro isso em escala?
+00:12:00 Amin
+Como é que eu ponho gente com comportamento de empreendedor, etc? Aqui tem uma mágica. Como é que eu uso o meu faro também para descobrir onde é que é melhor gastar meu tempo agora, etc? E é bem isso que a gente vem fazendo. Mas meu foco nem era empresa de tecnologia, então, só para você entender o tipo de gente que está trabalhando, a gente começou a fazer um ano, então é Ri Happy, e aparece, cara, no começo aparecendo de tudo, eu achava que não se encaixava, mas depois eu percebi que se encaixou e foi desenvolvendo uma narrativa.
+00:12:32 Amin
+Então é Rodonaves, é a Zamp, que é o pessoal lá do fundo Mudabala que tem o Burger King, a Starbucks, etc. É a Ache, Farma. Mas pra mim, começou pra mim em particular, faço isso com uma sócia minha. Super divertido. E era uma das coisas que eu queria fazer mais depois daquele meu período lá. Eu queria fazer coisas que me divertem. A proporção diversão, carregar, diversão, carregar piano. Eu queria que ela mudasse. Eu queria que tivesse muito mais diversão que piano.
+00:13:02 Amin
+Mas uma coisa que apareceu pra mim foi gente falando, pô, mas eu tenho uma empresa aqui, eu tenho uma tech consulting. E essa sua experiência de C&T aí, vamos conversar, quem sabe, se não dá liga. Apareceram outras. Tô com o pessoal da Radix, tô com o pessoal do Anume em São Paulo, não sei se você conhece. E aqui foi através do Márcio. Então o Márcio, da Renka, me conheceu na C&T há uns 10 anos atrás. Ele participou por um ano do conselho. Márcio da Renka, Me pingou, a gente teve um papo, o papo foi bom, eles contaram a perspectiva deles, né?
+00:13:35 Amin
+Depois eu conheci o Maurício também, contaram a perspectiva deles, todo mundo super transparente. Perguntaram o que eu achava, falei, cara, sei lá, deixa eu conversar com o Brito, né? Precisa ver se dá liga isso. Você não dá pitaco pra quem não desenvolveu a confiança e quer ouvir pitaco seu, né? Vamos ver se dá liga nessa conversa. Falei com o Brito, acho que o papo foi bom. Eu conhecia a Qualy de nome, mas não conhecia a companhia, não sabia. Tinha nascido quando, que tamanho que tava.
+00:14:05 Speaker 5
+Muito low profile, né? Muito low profile.
+00:14:07 Amin
+É, eu conhecia de nome, assim, tem uma companhia Qualy que é do Rio e tal, uma coisa assim.
+00:14:13 Speaker 5
+Eu também confesso que essa coisa é uma dos desafios da Quality, ter sido essa empresa que não construiu esse entendimento, amplo, porque você vê, você é um cara do mercado, óbvio, de um nível muito maior, mas não tinha essa percepção, ou seja, você está dentro do mercado, é um cara relevante dentro do mercado e sequer, conseguia conceber o que era a Quality em termos de entendimento.
+00:14:35 Amin
+E vai chegar no, vai falar com um dos meus, findings iniciais. Eu queria conversar contigo, eu queria pegar a sua, perspectiva, mas eu queria começar, compartilhando, eu sei que é meio cedo que eu tive algumas conversas, umas quatro com o Brito, ontem eu conheci Bob, Caio, Rodrigo e tal, conversando com o pessoal, mas eu fiz uma leitura e aí eu falei, eu quero começar a compartilhar a minha leitura.
+00:15:05 Amin
+Porque, quanto antes você levanta a vidraça, antes as pessoas jogam pedras e você começa a enxergar melhor e tal.
+00:15:13 Speaker 5
+Cara, como sou autista de fato, eu funciono sempre melhor nesse lugar do.
+00:15:19 Speaker 3
+Real Deal.
+00:15:22 Amin
+E aí, eu vou fazer meu resumo rápido do que eu li, né? Então, conheci o Brito, bom, mais um founder, CEO, obviamente tem alguma coisa que deu certo aí, porque 300 milhões são 300 milhões. Assim, as coisas não acontecem por acidente, né? A única coisa que acontece naturalmente é a entropia. Todo o resto exige uma energia danada, existe inteligência, existe... Que lindo isso. Né?
+00:15:55 Amin
+Aí me, aproximei, mas aí as minhas primeiras constatações, elas foram mais ou menos assim, eu vou falar, eu fiz um resumo pro pessoal, deixa eu resumir assim, eu tenho a preocupação, que a gente se aproxima de fora, você começa a ver as falhas, mas então eu tenho a preocupação bem intencional de tentar entender, antes não ver a falha, antes tentar o que que deu mega certo aqui, porque senão você começa a adaptar que os seus pitacos cortam as coisas que deram meio mega certo, que você não se preocupou em ver isso. Eu vou falar meu resumo do que eu achei que, do que me pareceu mega certo, eu achei.
+00:16:26 Amin
+eu, as conversas me chamou atenção, nível de seriedade, compromisso com entrega eu achei bacana assim, eu não acho que isso é... Eu não acho que é assim, favas contadas, que tem em todo lugar sabe, e eu vi...
+00:16:41 Speaker 3
+Eu estou vendo a vida inteira, eu vou te dizer.
+00:16:43 Speaker 5
+que eu não tinha visto esse nível de commitment ainda, cara, e tecnologia você sabe como é foda, né, você é o cara da consultoria que promete... E o não entrega é parte de 90% dessas relações, entendeu? E a quality, cara, ela é totalmente invertida nessa pirâmide, entendeu? Aliás, eu ainda não encontrei um lugar onde alguém diga que ela não entregou.
+00:17:03 Amin
+Cara, e eu venho dessa escola que, assim, isso paga bom, isso paga excelentes juros compostos, sabe? Pode não pagar bem esse ano, porque você pode ter que arcar com uma coisa que era escapado, mas em termos de juros compostos, esse negócio paga bem pra caramba. Então, eu curti pra caramba. Exatamente. Não pensa transacional, não. Pensa lifetime value. Aí a segunda coisa, cara, que eu falei, pô, tem um lance empresarial aqui que vocês fizeram várias vezes, que ele é bom,
+00:17:33 Amin
+mas depois eu vou falar que eu acho que ele tem um lado B também, que não parece bom o que é. O jeito de vocês crescerem na companhia é vocês criam uma nova linha de negócio, aí se posiciona bem naquela linha de negócio, cresce ela até um só patamar, aparentemente até 60 milhões. Parece que é o ceiling que vocês estão batendo hoje em dia. Então, cria a ITO. A ITO é mais, né? Cento e poucos milhões. Mas depois, bom, aqui, VTEX, depois Growth, aqui, depois vamos pensando em outras. GRC que é mais alien, né? Mas tudo bem.
+00:18:04 Amin
+Me surpreendi, pô, 30 milhões em GRC e tal. E eu falei, bom, e aí eu vi uma dinâmica. Você estava naquela, reunião ontem de manhã lá de vendas. 
+00:18:15 Speaker 5
+Não. Ontem de manhã, sim, estava. Estava nessa reunião.
+00:18:20 Amin
+Eu vi. Ontem eu acabei.
+00:18:22 Speaker 5
+não apresentando.
+00:18:24 Amin
+Eu estava vendo lá a dinâmica também. Eu falei assim, uma coisa que eu percebi é que isso deu super certo, essa estrutura de fazer, só que eu não consigo enxergar, chegar no bilhão, replicando esse mesmo golpe.
+00:18:37 Speaker 5
+Cara, primeiro é zero-cost. Se ela fosse bom nisso, mas ela é zero-cost. Então, se alguém não te disse, isso é zero. Próximo a zero, se não for menos três, entendeu? A unidade que ela tem que construir, isso é zero.
+00:18:53 Amin
+Cara, estamos chegando lá. Eu falei, ó, porque, na real, tem sete unidades hoje, pra chegar no bilhão, se todas forem 660 milhões, são mais 12 unidades. Pensa na complexidade dessa organização, com mais 12 unidades. Absurdo. Agora, a coisa que me chama atenção é que vocês não me falaram quais são os principais clientes, o tamanho que eles têm, todas as conversas. Vocês não me falaram que vocês têm 10 clientes de 20 milhões, porque, eu confesso.
+00:19:23 Amin
+que, na natureza de negócio que a gente tem, me interessa menos saber quanto é que você faz de VTEX, e me interessa mais saber se você fez 200 milhões de VTEX, ou se você fez 200 milhões de ITO, e me interessa mais saber que você tem 10 clientes de 20 milhões. Porque 10 clientes de 20 milhões significa que você é capaz de ocupar um espaço. Quando você entra, você realmente é capaz de fazer expand. E esse negócio você ganha mesmo,
+00:19:53 Amin
+não é tendo mil clientes, é tendo um número menor de clientes e ocupando, exceto se você tivesse uma plataforma para mil clientes, mas a gente não tem plataforma, a gente é uma empresa de serviço e tal. Então essa é a minha crítica desse ponto. E o terceiro ponto que eu falei, aparentemente vocês mandam bem também, eu olho e falo, não consigo pôr meu dedo direito, mas eu acho que vocês fazem alguma coisa muito acertada na frente de negócios. Porque eu vejo que os negócios, eles não são tão contínuos, eles são menos contínuos do que eu estou acostumado, exceto a ITO. Mas eu vejo que vocês estão repondo.
+00:20:25 Amin
+o pipeline o tempo inteiro, assim. Eu consigo imaginar que é um trampo animal fazer isso, tem alguma coisa aí dando certo. O Brito chamou isso de relacionamento. Falei, pode ser que seja relacionamento. Eu acho que tem alguma coisa aí dando certo nesse negócio.
+00:20:39 Speaker 5
+Cara, não existe gestão de funil. Ou seja, nós estamos dando muito certo, mas sequer há um entendimento de funil. Do que que precisa entrar na boca do funil para entrar, para chegar no meio, para chegar na conversão. A empresa ainda não tem uma visão de funil. Então, assim, eu concordo com você que é espantoso a capacidade que ela tem de fazer negócio. Relacionamento é uma chave. Como diz o Brito, meu, já jantou com cliente essa semana. Quantos clientes você jantou essa semana? Quantos clientes você almoçou essa semana? Então, tipo assim,
+00:21:10 Speaker 5
+haja monjaro para a galera continuar magra.
+00:21:12 Speaker 3
+porque puta que pariu. Mas esse é o modelo de relacionamento da quality. E vou te dizer, funciona.
+00:21:19 Speaker 5
+É legal, funciona, mas tem muito a ver com essa coisa do relacionamento de algumas pessoas que sustentam essa relação. Por outro lado, uma coisa importante para você, que eu imagino que você já percebeu, mas... Aqui, o modelo cultural é tão forte em performance, que é uma das coisas que eu mais admiro da empresa, no sentido de, cara, a gente precisa performar como negócio. Existe um nível de competitividade que muito atrapalha essa coisa do... Cada BU é dono do seu mundo, é seu universo, sua ilha.
+00:21:51 Speaker 5
+Me lembra muito Tramontina. Cada um é dono da sua fábrica e ele é praticamente um presidente da fábrica. Ele conseguiu quebrar isso, garantindo que a operação seja interna. Então, são diretores fictícios, que ninguém é dono da sua operação. Então, ele adquire essas empresas, esses diretores têm força, mas, especialmente, os adquiridos ficam ali numa camada de relacionamento, metodologia, pré-venda, que não são donos da operação. Então, o time não responde para mim, responde para um gestor de operações.
+00:22:23 Speaker 5
+Apesar de ele vir me buscar tecnicamente, vir me buscar em trocas, do ponto de vista, tipo assim, esse cara precisa resolver uma coisa como... Qual a posição dele na carreira? Qual o job description? Eu tenho zero interferência nisso. Para você ter uma ideia, eu não participo nem da avaliação do cara, do PDI. Zero. Então, tem essa coisa que, na minha opinião, cria esse relativismo que vira uma ferramenta de controle dele. Ele garante que ele não perde o controle porque a operação está debaixo dele, o que é fabuloso.
+00:22:53 Speaker 5
+Eu super admiro como construção. Eu achei o modelo... Eu que já fiz várias fusões e comprei várias empresas. Pô, amei a ideia, o insight, que ele consegue rapidamente capturar o entendimento da entrega, ou seja, ele assume o controle da entrega, ele assume capacidade metodológica e de relacionamento com o time, porque eu que te pago, eu que te alimento, eu que te dou upgrade. Ele consegue criar essa dinâmica. E, do outro lado, ele deixa o cara focado no burnout, em fazer comercial e fazer relacionamento. É tudo muito bonito.
+00:23:24 Speaker 5
+Do ponto de vista prático, ele não... Ele... Eu estou aqui há um ano e eu fui o último a entrar. Então, sou a última aquisição da Driggs. Não sei se você sabe disso. Cara, acho que eu fui apresentado para dois ou três vezes nesse período. E você sabe como é. Você acabou de falar da mágica da consultoria. Se alguém te indicar, sentarás na mesa. Se você chegar para dizer, cara, deixa eu cagar uma regra aqui porque eu sou muito inteligente, você será.
+00:23:55 Speaker 5
+espirrado com igual velocidade. Chama-se eject. Não faz sentido nenhum. Então, claro que tem aí um certo desconhecimento da dinâmica, um desejo de fazer sem saber muito o que precisa. Mas aí, de novo, como tem uma dinâmica tão fechada de eu já sei como fazer, tipo, isso eu já sei. Então, você entra nessa máquina e tem dificuldade de fazer esse rodar. Como a estrutura comercial, ela é... E o objetivo dele como gestor ou deles como gestores.
+00:24:28 Speaker 5
+é garantir o faturamento macro da companhia versus margem, que são esses dois indicadores principais da empresa. Então, ela tem que chegar a 300 milhões, mantendo a margem de contribuição a 18%, idealmente chegando a 20%. Então, essas são as únicas coisas que empurram a empresa. Você vê que aquela reunião é baseada, ela nem discute margem. Aquela reunião é baseada em, cara, o que está abrindo de oportunidade comercial, o que o dinheiro está ficando de fora, tem algum problema crítico que eu preciso ver. Mas você viu que não tem nenhuma meta, nada é dito em relação.
+00:24:59 Speaker 5
+a essas metas específicas. Cara, o que você tem de deal real, o que você tem de pipeline, como é que está o funil de strategy, como é que está o funil de growth, como é que está o funil. Então, não tem metas, individualizadas para a área comercial. Então, a área comercial vende o que quiser, do jeito que der, e aí é meio que uma tiradora de pedido. Então, onde eles têm mais relacionamento, zona de conforto, eles vendem. Depois que eles descobrem que o negócio engata, que eles acertam o pitch, pô, é uma máquina, vai embora. Mas, ao mesmo tempo... Não tem esses territórios claros,
+00:25:29 Speaker 5
+que é um desafio bastante grande. Os SDMs, que são os guardiões da relação das contas, essencialmente eram POs até pouco tempo. Agora, desde que eu entrei, eu venho provocando muito. Fizemos até um projeto inicial que eu falei, cara, se o cliente está reclamando continuamente que a gente é estratégico quando entra e depois não consegue ser estratégico, é porque o cliente gosta da gente fazendo assessment, arquitetura, entendendo o projeto. Mas quando a gente... pô, entendi, vou começar a executar, a gente vira meramente executor e nunca mais volta.
+00:26:01 Speaker 5
+para entender se a gente não se apropria disso como resultado gerado, se o negócio funcionou de fato ou não, mas eu entreguei tudo o que eu me comprometi. Então, essa entrega também como um DNA de entregar o que eu me comprometi. Então, o que está aqui no job eu entreguei. Você não só vai me dizer que eu não entreguei, porque eu sei que eu sou assim e eu entrego o que eu me comprometo. Mas eu produzi tudo isso para chegar em que resultado? Ah, não, mas o resultado a gente não, eu não sou responsável, mas...
+00:26:31 Amin
+Excelente o seu, excelente seu ponto, eu tinha captado, mas acho que você deu cores diferentes no ponto do... Eu chamei assim, falei, pô, não é uma empresa vai aparecer platitude, mas não é uma empresa que ela pensa o cliente como um lugar onde eu faço dinheiro mesmo, ela pensa as BUs como um lugar que eu faço dinheiro. Então, a empresa ela é centrada em BU's e aí você falou que tem os feios eu percebo assim, não é uma empresa.
+00:27:01 Speaker 5
+BU's e jobs. BU e cliente, porque parece que o cliente é da BU, ele não é. Se a BU tivesse a cultura do cliente, mas nem a BU tem. Então é BU e jobs. BU e projeto.
+00:27:13 Amin
+Aí as coisas que me chamaram de maneira organizada esses eram os pontos positivos. Eu peguei o comercial, eu peguei que assim, vou chamar bem ad hoc eu achei, mas eu achei que mais forte. Imagina se melhorar um pouco porque o potencial dele natural é forte.
+00:27:34 Speaker 5
+Eu sei que você está olhando agora, mas se você pensar, eles só precisam de um pouco de método e uma jornada um pouco mais estruturada, porque os caras são bons, são capazes, a empresa tem tração, quando ela é indicada, ela caminha, os caras têm malícia para conseguir fazer o deal e amarrar suas entranhas da relação para fazer grandes fechamentos, que é difícil, concordo? Nesse tamanho de deal, se o cara não tiver muita malícia para costurar, amarrar, no background, não vai.
+00:28:07 Speaker 5
+Os interesses, os outros interesses. Não me parece um negócio gigante, difícil de fazer, mas precisa dessa dinâmica, porque tem uma nuance aqui, desculpa insistir em falar isso, mas para mim tem uma nuance que é assim, as BUs, não têm força. Então você olha, parece que as BUs têm força, mas as BUs não têm força nenhuma. Porque quem vende, vende o que conseguir, o que quiser, é o comercial. Então, está todas as pessoas tentando convencer o comercial a olhar para mim.
+00:28:38 Speaker 5
+Então, eu quero que você olhe para mim, por favor. O marketing é central também. E aí, tipo assim, para eu conseguir convencer que precisava mudar o marketing, foi difícil, trouxemos a Bruna, que é incrível, extraordinária. Para eu convencer de que já que nós vamos fazer, só temos um tiro para dar e estamos reduzindo o dinheiro. Vamos focar em AI, porque se a gente estiver fora dessa onda, nós não vamos estar em onda nenhuma nos próximos três anos. Então, pelo amor de Deus, se a gente vai ter um tiro desse, tiro em cima disso, para a gente, pelo menos, se apropriar como alguém que está dentro dessa briga, mesmo que a gente não tenha. Eu preciso.
+00:29:08 Speaker 5
+parecer que eu estou, pelo menos, nesse assunto, com a intensidade correta. Mas, de novo, é uma, disputa por essas visões, entendeu? E há um, discurso bonito, cara, mas eu estou sempre aqui disponível. Eu estou aqui para o que você precisar, mas se você levar qualquer tema... A resposta de volta é mas o que você fez? Mas o que você está fazendo para isso? Mas eu tinha explicativo que você resolvesse isso. Então, é uma... Por isso que eu estou dizendo, as BUs... Elas não são, de fato, autônomas.
+00:29:41 Speaker 5
+No sentido de, cara, você tem um projeto e você tem uma empresa para te ajudar a acelerar. Então, você está ali com a tua área e tem que desenvolver uma meta, uma história de mercado e tudo mais, mas você não tem as ferramentas à sua disposição. Então, o marketing não está lá, de certa maneira, por uma questão de dimensão. Acho até que está havendo um esforço grande. O comercial está lá, de novo, fazendo essa meta que é gigante. Imagina uma máquina de venda bonsca que vai te vender 100 milhões por ano, no mínimo. Então, cara, é uma pressão desgraçada.
+00:30:11 Speaker 5
+Não dá tempo dele também se organizar diferente, fazer planejamento. Então, assim, e a empresa operando com margens, porque é uma das coisas que eu mais admiro, que eu estou aprendendo muito aqui dentro, e governança de margem, assim, cara, para garantir que a empresa esteja saudável e ainda assim competitiva, porque ele se preocupa muito se é competitiva. Ao contrário de qualquer uma que você deve ter vivido. que eu sei que tem a pressão de preço, se você pegar a forma como ela precifica e o que ela coloca de margem em homem, uma vez que ela é essencialmente outsourcing e body shop,
+00:30:42 Speaker 5
+em termos de grande receita, você percebe que ela é muito competitiva. Então, tudo isso trouxe competências muito boas. Mas, por outro lado, ela está travada nesse modelo. Ela está travada de um jeito onde mesmo as BUs têm dificuldade de tracionar. Porque como é que eu vendo dentro da empresa uma nova unidade que é mais complexa de vender, que é mais difícil de entender, que precisa de uma venda construtiva, porque é consultoria,
+00:31:13 Speaker 5
+então precisa de uma abordagem mais chique. Como é que você cria essa dinâmica de entendimento? Especialmente com essa resistência de não me traz mais um problema, estou sobrecarregado, estou precisando de time, estou desesperado, estou precisando vender.
+00:31:25 Amin
+Eu fiz uma proposta já... Inicial para o... E eu queria compartilhar ela contigo. E acho que ela fala no cordo de tudo que você está me falando. Eu fiz para o, Brito e falei, pensa nisso. E eu queria testar, isso, ver se faz sentido para mais gente. E a proposta era basicamente o seguinte, Fabrício. Eu falei, pô, Brito, uma coisa que me chama a atenção é assim, eu não consigo ouvir de ninguém de vocês no que a quality é foda. Eu consigo ouvir que é.
+00:31:56 Amin
+boa de ver textos, mas me fala de um, atributo que não é portfólio. Eu consigo ouvir falar que a ITO, a gente faz... Esse é portfólio. Mas me diz uma coisa assim, o time é foda? Porque o cross-sell ocorre... É por características que permeiam na empresa. Se alguém que compra ITO fala, o time é foda, o cara que vai comprar outro serviço sabe, todo mundo lá, o time é foda. Se o cara fala assim, o método é foda, o método.
+00:32:28 Amin
+é foda, o método permeia a empresa. Se o cara fala, eles são foda em AI, em ITO, alguém vai concluir, será que eles são foda também em desenvolvimento de software com AI, porque eu também tô penando. Falta uma narrativa. Não precisa, gastar um tempão pra fazer um draft da narrativa, porque assim, você põe time foda, vocês são sérios, vai ter que pôr AI nessa equação, porque se não pôr, talvez tenha que falar um pouco de método, e talvez precisa falar um pouco de estratégia.
+00:32:59 Amin
+Já é um excelente combo, tem isso. Eles têm método, eles são capazes. Porque se tiver isso, cara, eu acho que assim, o experimento que vale a pena fazer aqui, agora, que assim, tem potencial, que é concreto, que não é só moeção de água, não é só conversa. Vamos escolher alguns clientes, e vamos fazer um raciocínio por cliente de lugares onde tinha que ter a ambição de testar esse caminho de crescer para 20 milhões.
+00:33:30 Speaker 5
+Nossa, brother, foi exatamente o que eu falei antes. Eu falei, cara, você está desesperado porque o cara não te vê consultivo. Você acabou de adquirir uma consultoria. Se você não quer colocar aqui porque você está com medo de que essa receita venha para mim por causa do nosso ornáutico combinado, eu falei, deixa eu montar um time de atendimento das contas que seja estratégico consultivo. Ou seja, cara, você precisa ter cabeças de chave, são consultores. Esse cara precisa ter... A relação do cliente precisa permear a visão de consultoria. Ou seja, a camada de consultoria precisa estar em tudo.
+00:34:00 Speaker 5
+Por quê? Porque é essa visão de conexão, que inclusive a gente começou falando, né, pô, onde é que você entendeu que era a conexão? Cara, é esse middle. Se o cara, se eu não entro no cliente de negócio, que eu entendo as dores de negócio, consigo traduzir dores de negócio num projeto de tecnologia, que eu consigo, inclusive, ir me apropriando, ou seja, eu venho fazendo essa tradução durante todo o projeto, para que isso, possa cada vez ser, o projeto ficar mais aderente à, percepção do cliente, ao entendimento, inclusive vou fazendo o letramento no cliente, porque ele vai realmente tirar em quanto tempo, em quanto.
+00:34:32 Speaker 5
+a fase, para não criar aquela lógica, né, descolada de, pô, montei, implementei agora Salesforce, amanhã eu sou a empresa de lógico, CRM do caralho, mudei o mundo. Não, brother, você vai usar 11%, 10% dessa solução, você vai fazer umas primeiras jornadas, mas essa rampa de crescimento é essa, o ciclo de adoção ideal é essa aqui, cara, eu vou te acompanhar em todo esse processo de adoção ideal, porque eu vou te criar esse entendimento, eu vou, enfim, e vou me apropriando, fase a fase, desse valor gerado, porque daí eu trago, a tradução é executiva. Então, toda a lógica que eu sugeri para ele foi, cara, aí primeira coisa, falei, vamos pegar os contratos grandes, certeza tem margem, certeza você tem oportunidade de crescimento, pega um, dois contratos, cara, e vamos fazer esse processo.
+00:35:17 Speaker 5
+Bruno, eu espero que você consiga. Porque assim, aí vem o lance do tipo assim, pô, mas não vou fazer isso sem ver o cliente. Ah, mas não vou colocar isso aqui. Ah, mas se eu te colocar aqui, como é que eu vou te remunerar? Não, mas aí você vai fazer sem remuneração. Então, começa uma discussão que ela é, na minha opinião, devia estar lá longe, entendeu, cara? Pô, vamos fazer... Qual o tamanho de 300 milhões para você fazer um investimento de, sei lá, 300 mil... Que seja 30 mil reais, entendeu? Para você conseguir construir esse entendimento, né?
+00:35:50 Speaker 5
+Tipo assim, essa aposta de construção de valor junto a essas carteiras. Porque daí, se você tem esse elemento, concorda que, cara, eu conheço minha caixa de ferramentas. Consultor, o cara sênior, você viveu isso. Você conhece a caixa de ferramentas, você conhece o mercado, você conhece o seu ecossistema. Você, inclusive, consegue dar para a empresa de volta outras oportunidades de crescimento. É igual ficar vivendo de VTEX, brother. O mercado não vende mais VTEX, cara. VTEX acabou. Não tem mais como vender VTEX. O mercado está todo inserido. Eu falei... caralho, velho, quantas reuniões eu tive que dizer.
+00:36:21 Speaker 5
+meu, nós precisamos de outros fornecedores e outras soluções pra fazer a evolução, da stack do cara, entendeu? então, tipo assim, cara, é hiperpersonalização é ferramenta de inteligência de CRO é atendimento ao cliente, é conversational são coisas que a gente vai empacotar, consultivamente e chegar no cliente agora não pode ser indo lá esperando que a Detex para me levar, eu preciso ir lá construir esse entendimento, esse valor.
+00:36:43 Amin
+entendeu? E eu ia te falar mais, cara eu ia te falar que assim, se o cara se convencer de alguns atributos horizontais do tipo, porra o jeito que eu gosto de escrever estratégia é, estratégia é quando o cara conversa com você e não quer parar a conversa porque agora ele tá com mais clareza e mais confiança, magicamente ele tá com mais clareza e mais confiança do que ele precisa fazer na segunda-feira e de onde é que ele vai chegar.
+00:37:11 Speaker 5
+e tal. Cara, eu uso muito a palavra fazer sentido, você ajuda a fazer a jornada dele fazer sentido, ativo, É isso. O cara fica com tesão, fica empolgado, ele quer fazer porque daí o cara fez esse barulho.
+00:37:24 Amin
+É isso. Deixa de ser um ruído e passa a ser uma convicção. E aí, cara, te ouvindo, eu falo tem outras complicações aqui. Tem Ernaut, tem, umas paradas que não é trivial nessa história. Mas eu vou deixando isso pra derivada segunda. Eu falo, na primeira, o que a gente precisava era vamos escolher três contas pra escolher com inteligência. Onde a gente já pôs o pé na porta,
+00:37:55 Amin
+que a gente tem um acesso bom, porque eu percebi que alguns contratos de ITO, eles são até grandes, mas o contato não é bom. A gente tá lá no almoxarifado. O nosso contato é o almoxarifado. Mas se a gente escolher contratos bons e que, assim, aqui a gente precisava ter uma ação coordenada, quem é que vai mergulhar? Sei lá, vai mergulhar, vamos ver quem é que... Cara, vai precisar falar de estratégia. Fabrício vai ter que mergulhar nesse negócio. A agenda do comercial, quem é do comercial.
+00:38:26 Amin
+vai ajudar aqui? Não sei quem faz sentido. Faz sentido o Brito mergulhar pessoalmente, porque ele pode ter caminhos e contatos. É quase como se você estivesse pensando numa squad executiva, que é um plano, só que agora não é o plano de criar uma BU de 20 milhões. O plano de transformar um cliente em 20 milhões. Sabendo que isso não acontece da noite para o dia também, que você não faz um plano na terça-feira e daqui quatro meses o cliente confessou que precisa te dar 20 milhões, né? Exato, mas pô, você consegue, ninguém aqui começou ontem,
+00:38:57 Amin
+você consegue saber quando você viu evidências de que a coisa está apontando numa direção bacana, que é promissor isso. E era meio por isso, cara. Eu falei, cara, minha sensação, para ser bem objetivo, é que tem a discussão da narrativa. Eu recebi o deck de vocês, né? Eu falo, pô, o deck, ele... O deck, cara, ele evidencia de novo que vocês são centrados em portfólio, porque, assim, a sensação que eu tenho é do tipo...
+00:39:30 Speaker 5
+É só pensar que até cinco minutos atrás ela nunca falou de vertical, que ela nunca tinha distribuído clientes em vertical, cara. Ela nunca sequer tinha montado uma visão de vertical. Como é que você vai ser especialista em alguma coisa se você sequer mostra a tua visão por indústria, né? Por vertical? Ela não tinha, cara. Quem fez isso na mão, na unha, conversando e desenhando... Fui eu num slide há, sei lá, dez meses atrás. Não tinha, acredite em mim. Por quê? Porque eles só têm a visão da mandala. Eles amam a mandala. Eles têm um portfólio de produto para tudo. Para tudo o que, brother? Para tudo o que, cara pálida?
+00:40:03 Speaker 5
+O que você vai gerar de valor com isso? Porque eu tenho essas BU todas, então agora você se você precisar de uma dessas coisas, olha só, cara, eu tenho tudo isso aqui. Tipo, meu, olha, você entrou na feira aqui, está vendo essas bancadinhas? Eu tenho maçã, eu tenho... Ah, tá, mas então, cara, a minha zona de conforto aqui é laranja. Pois não seja por isso. Aqui está laranja para você, cara.
+00:40:20 Amin
+O doido parece que a Quali está tentando provar uma coisa que eu não sei se os clientes têm mais dúvida, porque quem contrata a CI&T não pergunta para a CI&T se ela faz A, B ou C. Assume que faz tudo, cara.
+00:40:34 Speaker 5
+É isso, é isso.
+00:40:35 Amin
+Assim, assumindo, tipo, então eu não preciso apresentar um portfólio.
+00:40:39 Speaker 5
+Meu parceiro de tecnologia que vai acelerar meu negócio, vai se dar a acelerar meu negócio de tecnologia, assim, aí.
+00:40:44 Amin
+Assim, bem discutido. Então, quem fala com Accenture, não tem dúvida. Se a Accenture faz uma... Assim, provavelmente faz, certo? Deixa eu conversar com o cara. Provavelmente faz. Mas deixa eu ver. Como é que vocês fariam isso? O cara está mais interessado no como. É, mais interessado no como de apresentar um desafio. Suponha que ele fala, talvez você esteja mostrando. competências que, assim, você já sabe, talvez mais isso. Talvez você tenha tamanho suficiente para falar, né? Então, passa um pouco por isso, Fabrício.
+00:41:14 Amin
+Passa um pouco de uma coisa...
+00:41:15 Speaker 5
+A responsabilidade do BU, entendeu? A minha, desculpa te interromper. Deu uma picotada aqui. Eu acho que passa um pouco por isso. Se o cara só conhece a BU, se ele entrou para resolver um serviço, então, cara, seu problema é minha solução. E eu sou especialista nisso. Apresento o meu diretor, a minha BU. Vendo uma equipe que sequer é acompanhada por esse gestor porque ela está na operação, entende? O cara estratégico que entende metodologia não se relaciona com o cliente, porque quem se relaciona é o cara da operação porque de novo vem a esquizofrenia, entendeu? Eu não estou lá. Pensa o seguinte, eu tinha um cara.
+00:41:47 Speaker 5
+alocado agora de dados em, Electrolux, cliente de, 22 milhões, brother. O cliente mais importante da casa. O cara foi soltado, jogado de paraquedas lá. Não, porque o cliente compra isso, nem precisava. Alguém achou que não precisava. Colocaram o cara lá sem nenhum, nem ter acesso. Não sei quem colocou, por que colocou, o que ele tinha que fazer, porque os caras pediram um cara com esse perfil, mandou para o RH, contratou, mandou. Ninguém ficou sabendo, mano. Então, acontecem umas coisas aqui. e eu estou te dizendo isso aproveitando a visão de consultor aqui,
+00:42:20 Speaker 5
+porque se tem uma coisa que tem me ajudado a crescer de entendimento é a visão de gestão do Brito. É do caralho. E eu não estou falando isso puxando o saco. Eu tenho um milhão de dificuldades como todo gestor e todo líder, né? Tipo, a bola é minha. Não, né? Mas, cara, ele é brilhante como gestor de negócio. É brilhante, não tem uma porra de uma conversa que eu não saia aprendendo com ele. Mas, cara, alguém precisa ter coragem de olhar para o que está acontecendo, num nível mais, para o projeto dele. Eu estou fazendo minha meta, cara. Ano passado.
+00:42:51 Speaker 5
+era para eu crescer 20%, a gente cresceu, 38%. Esse ano a meta é crescer 67%. E eu tenho certeza que a gente vai passar disso, porque a gente é pequenininho e eu sei o que a gente é capaz de fazer. Mas me é frustrante porque, cara, eu estou vendo... E tem uma outra coisa que eu preciso falar, menino. Cara, você, com certeza está olhando para o que está acontecendo no mercado. As únicas duas coisas que já estão em movimento de cancelamento de uso de AI são, atendimento e desenvolvimento, porra. A Quadro está apoiando 75%
+00:43:24 Speaker 5
+da receita dela em cima desses dois pilares. 75%. O que caralho nós estamos fazendo para que a gente não fique fora do game? E aí, tipo, tem uma área de IA que, pô, o cara é incrível, brilhante, filósofo, interessante, tá fazendo umas soluções interessantes ali com o time, ele consegue estimular o time. Ele não é um cara de negócio, ele não entende exatamente da dor de negócio, mas entende de tecnologia, entende de desenvolvimento, entende de venda, de SaaS e tal. Então, ele foi primeiro a desenvolver soluções de SaaS.
+00:43:55 Speaker 5
+Aí, pô, beleza. Agora, talvez esse ano, fature 3 milhões e pouco, 4 milhões a área. Velho, a empresa precisa pivotar, ela precisa ter um motor de IA dentro dela, nesse momento, desenvolvendo pra ela. 24 barra 7, ela tinha que ter sala de guerra. Nós, gestores, tínhamos que ser a squad de transformacional da empresa. 24 barra 7, sentado no escritório 7, dias por semana e não sigo. Porque, senão, a empresa não vai fazer a transformação que precisa. E, se quiser, tudo. Eu ainda acho que ela vai ter uma barrigada, uma barriga, um vale.
+00:44:25 Speaker 5
+importante se ela não pôr dinheiro aqui. E eu não vejo isso acontecer em lugar nenhum. E agora, no planejamento, é, cara, cada um faz o seu, cada um desenha o seu, pô, não se misturem, não se contaminem, cada um traz a sua história, traz o seu processo, ou seja, de novo o DNA de protege sua BU, resolve sua BU, cara, porque é pra isso que eu tô te pagando, é isso que tá seu, processo. Então, esse problema pra mim, pra mim, que é um problema, é uma oportunidade fodida, né? Porque quem conseguir fazer isso também vai ser, cara, tem 10 anos de... e não é uma.
+00:44:56 Speaker 5
+ondinha, né? Nazaré, a maior onda que já aconteceu, está agora aqui, então, porra, você, eu não preciso ser nem o cara, só que essa é uma que se você não entrar primeiro, não vai sobrar espaço na onda, porque ela serve pra todo mundo. O pitch mais genérico da história do mundo de tecnologia, todo mundo vai ser especialista em ela. Então, se você não conseguir pegar esse espaço, cara, e manter esse nível de sonoridade, pô, saiu hoje, né, a matéria ali da, OpenAI amarrando com, Capgemini, McKinsey e, Accenture, se não me.
+00:45:26 Speaker 5
+engano, pra... ajudarem as empresas nos seus desenhos de workflow, desenvolvimento, caralho, porque vai ser na consultoria, e aí não é pro meu lado, que vai acontecer essa mágica. Porque o cara precisa, de novo, agora, a autoridade vai fazer toda a diferença, porque os caras começaram a fazenda de casa, deu merda pra caralho, não tá gerando resultado nenhum, agora o bicho traz alguém que me ajuda a fazer essa porra. Só que do outro lado, o cara vai estar sendo, nós vamos estar sendo pressionados, sentar nessa cadeira pra dizer, cara, reduz a quantidade de hora homem que eu tenho aqui, inclusive esses, 200 caras que você colocaram de atendimento aqui na Boticário, entendeu?
+00:45:57 Speaker 5
+E não adianta você me dizer, pô, ontem você viu na reunião, ah, Torres, faz aquela mágica lá com o cara do cliente pra ver se a gente consegue mostrar que o cara vai perder dinheiro se ele internalizar o time. Não vai funcionar esse rolê nos próximos dois anos, três anos, e talvez ele aguente até o final do ano com alguma coisa dessa, talvez até o final do ano que vem, mas bicho... Os gigantes que a gente atende estão entendendo isso numa velocidade absurda. Nós vamos perder gente numa velocidade, assim, gente que eu digo de alocação, né, dessa time alocado.
+00:46:27 Speaker 5
+E não faz sentido. E se a gente estiver dizendo o contrário, a gente está destruindo a nossa reputação no sentido contrário, com uma força absurda. Porque, cara, eu sou o cara que devia estar te dizendo que você devia estar fazendo essas coisas para reduzir essas coisas, mas eu te vendo isso aqui. Então, cara, é um dilema de que eu estou desfundido.
+00:46:43 Amin
+Não, não. Eu nem vou adicionar nada. Nada. E eu assinei embaixo. Eu até tenho vontade de adicionar, mas por causa do nosso tempo aqui. Eu vou te falar. E estratégia. Eu concordo contigo, que assim, eu vou adicionar um pouquinho só, só para mostrar o quanto eu concordo. Eu concordo que, assim, é um desserviço você, não estar nos seus maiores clientes fazendo alguma história.
+00:47:13 Amin
+Não importa o pé que você tem lá, mas que não criar a reputação lá de alguma história pra que os caras contarem que a Qualy tá fazendo um golaço com a AI. É um desserviço. Porque certamente tem dois ou três fornecedores que estão gastando dinheiro pra fazer isso lá. E é esses caras que tem chance de sair com 20 milhões nesses clientes daqui a um tempo. Mas aí deixa eu te fazer uma, deixa eu aproveitar o nosso tempo aqui. E estratégia? Eu acho estranho estratégia ser uma BU, essa é a minha provocação. Eu acho estranho estratégia.
+00:47:43 Amin
+ser uma BU e não ser do tipo AI. É uma competência que precisa ter em todas as frentes. Ter conversas que simplifica. Eu pessoalmente não acredito muito em consultorias que tenham mais insights de negócio do que o próprio pessoal que tá contratando a gente. Eles vivem de fazer isso, eles são inteligentes, mas eles têm muito pouco insight sobre como é que desdobra isso na prática. Eles têm uma ideia, eles têm uma dificuldade tremenda, que é naquele gap que você falou ali, entre.
+00:48:15 Amin
+uma visão e uma execução. Cara, como é que eu faço? Como é que eu penso? Fala um pouquinho como é que você pensa e do lugar onde você tá. Como é que você pensa a respeito. 
+00:48:25 Speaker 5
+Eu tô desenhando o planejamento pra apresentar na semana que vem, o primeiro desenho. A primeira coisa, que eu digo, repito de novo, é que a nossa aposta e daí, claro, todo mundo pensa que é um time, uma squad multidisciplinar, então tá lá o cara de pré-venda, o líder de pré-venda, a gestora de marketing, a head de marketing, a Bruna, tá no meu time, nessa squad montada pela Tizana. Eles me colocaram algumas pessoas...
+00:48:49 Amin
+Que dia que você vai apresentar? Dia 5 ou 6. 
+00:48:52 Speaker 5
+Dia 5, tá. 5 às 3 e meia. E, cara, a primeira coisa é, bicho, todo mundo concorda, se a gente não for uma camada... que qualifica a entrada e qualifica o fechamento, ou seja, que permeia o projeto, participando dessa qualificação, não faz sentido. Por quê? Porque a gente é justamente a camada conectiva que traduz necessidade de negócio em entregas de tecnologia e garante que isso, de fato, entregue valor para o negócio.
+00:49:24 Amin
+E dá conteúdo para o relacionamento. É isso. Porque relacionamento sem conteúdo estratégico é bom. Mas relacionamento com conteúdo estratégico, às vezes, o cara te liga. Você não precisa ligar para o cara. É isso. Exatamente.
+00:49:42 Speaker 5
+E aí essa relação fica, você entrar no lugar onde você tem essa posição de autoridade, da referência, quando o cara está com, preciso pensar como é que eu resolvo isso, o que eu acho daquilo, você cria outro tipo de, valor no relacionamento. Então, a minha visão de estratégia está aqui. Então, a gente deveria, inclusive, uma das outras coisas que eu proponho é que a gente ajude a, metodificar, ou seja, revisar a metodologia da companhia. Ou seja, consultivamente, eu entrar na 7BUS e garantir que pelo menos.
+00:50:13 Speaker 5
+essa conectividade, esse ciclo metodológico, esse roteiro metodológico das áreas tenha um pedaço de ciclo com a consultoria, o que significa garantir que eu tenha um trabalho de revisar essas metodologias, não no sentido de deixá-las mais pesadas ou mais caras, ao contrário, de repente até garantindo que eu as otimize para sobrar espaço para ter no mesmo composição de custo que a gente vai entregar para o cliente, essa capacidade consultiva e, inerente. Então, que a gente também faça.
+00:50:44 Speaker 5
+esse trabalho interno. Lembrando que eu sou, estrategi-dados, não sei se você sabe, mas quando eu entrei, eu herdei a área de dados. Então, a gente é estrategian-data, mas não aparece o data porque eles não acham bonitinho ter duas palavras, porque cada uma tem um. Mas é estrategi-dados, ou seja, quem implementa o Databricks, Snowflake, AWS, todas as stacks de CRM, os caras, que esse é o conflito, quem devia estar teoricamente, implementando, combinado, inclusive dentro de casa, era quem ia fazer os projetos.
+00:51:14 Speaker 5
+de consultoria. DEI, porque evidentemente é do de negócio, né, cara? A generativa precisa resolver do de negócio, ela vai conversar com o cara de negócio, ela precisa entender isso no nível crucial. Não é sobre colocar um modelinho, né, de, LLM pra encontrar um, revisar contrato, ou revisar, né, ou fazer o mapeamento de quantidade de morro de areia ou de sal que tem ali, que são coisas incríveis e necessárias, mas que são super técnicas e pontuais. A generativa tá sendo usada, né, com.
+00:51:45 Speaker 5
+conceito de data mesh AI, vou colocar o agente na ponta, fazendo essas conversas. Então, essa área de dados toda tá aqui dentro, tá? Então a gente vende, aqui dentro tem o CRM, loyalty, dados, governança de dados, implementação das plataformas de orquestração, qualificação, então toda essa estrutura, inclusive projetos de modelagem de, machine learning, tá? Os de AI nós estamos em discussão, porque o, Cássio teve dificuldade de vender os produtos, ele já tá entrando numa de vender, tanto que os recursos que ele tem no time dele, ele veio pegando do meu, levou pra lá.
+00:52:15 Speaker 5
+O que não tem problema, mas cria-se de novo um problema de conceito na estrutura. Então, no meu entendimento, qual que é a oportunidade? Qual que é a estratégia? A gente precisa ter, claro, produtinhos fáceis, acoplados às necessidades de cada BU. Então, produtinhos de... Por exemplo, nós temos uma área de RPA. Você acredita que não tem nenhum consultor de material de processo? Uma área de RPA com faturamento relevante. Não tem ninguém com visão de processo. Quem é a pessoa que mais tem de processo.
+00:52:47 Speaker 5
+dentro da área de estratégia? Vou vender um processo de RPA. Ninguém chama a área de RPA. Vou fazer um processo... Ninguém chama. Desde a conversa 1, o cara que está contratando, a menos que ele saiba exatamente o que ele quer fazer de RPA, ele espera conversar com alguém que entenda de processo, de workflow, de desenho, de detalhamento e documentação disso. Não tem essa pessoa na conversa. Então, a minha visão é de que a gente cria esses mini produtos, porque a qualidade... Só entende mini-produto. Então, assim, eu tenho muita dificuldade.
+00:53:17 Speaker 5
+em entender isso da camada, tá? Porque daí é igual ela faz com os SDMs. Essa camada de SDMs, gestor de conta, que na minha empresa era uma camada super lucrativa, porque eu vendia justamente esse cara de visão de estratégia. Era um diretor de estratégia. Não era service delivery management. Era um diretor... O SD era um strategy director. E esse cara era o cara que cuidava dessa conta de relacionamento. Então, era um cara super importante, tanto caro, um dos caras mais importantes e dedicados a posturar valor nessa construção de relacionamento.
+00:53:49 Speaker 5
+Aqui, não é. Então, esses caras só conseguem pensar o quê? Alguma coisa que eu acople ao produto que seja uma dor que apareceu no cliente. Então, eu montei uma série de micro-serviços e micro-entradas, porque daí, com o cavalo de Troia, se eu conseguir entrar no cliente, o resto do novelo eu puxo, e daí eu entrego o valor a partir de outras coisas. Então, eu estou tentando numa estratégia de... Deixa eu dar um jeito de entrar do jeito que é possível aqui na Quality com microprodutos. E, do outro lado, propondo essa visão de mentoria estratégica, onde eu entro como uma camada no processo todo.
+00:54:22 Speaker 5
+Inclusive, como eu entendi que... Eu comecei nisso. Aí eu percebi que não adianta. Os caras só vendem tecnologia. Tem que vender VTEX. Ele não vende implementação de coisa. Ele vende VTEX. Ele não vende. projetos de governança. Ele vende, Diligent. Ele não vende... Entende? Cara, ele só consegue vender software. E pior, as parcerias de software, por uma visão de, cara, se eu pego um cara pequeno, eu assumo tudo. Isso é um takeover. Então, Diligent, eu represento inteiro no Brasil e eu sou o dono dessa bola.
+00:54:52 Speaker 5
+Esse dinheiro é meu. Se eu faço isso com o Jitterbit, nossa, essa bola é minha. Eu faço isso. Só que, cara, esses caras não te trazem carteira, não te trazem reputação e o tamanho de cliente que a gente está, não ser parceiro de uma SAP, de uma Salesforce, de uma... De um Google, cara, entendeu? Tipo, de uma AWS é uma coisa muito ruim, né? E, por outro lado, essa construção é igualmente longa, concorda? Tipo assim, você não vira um parceiro super relevante numa AWS num projeto de no final do ano eu vou ser o cara mais relevante do mundo. Você faz com a Jitterbit, com a Disney. Com a AWS vai demorar três anos para fazer isso.
+00:55:23 Speaker 5
+É um projeto de long run, que eu entendo que ajudaria, né? Porque a gente poderia virar esse professional service para o mundo desses caras, e esses caras puxarem a venda também de consultoria, tá? Mas hoje, como não consegue, o que eu fiz? Bom, se eles entendem disso, a Databricks era um parceiro. Como a gente nunca subiu, nunca fez formação, nunca investiu em desenvolvimento, a gente sequer tinha alguém formado em Databricks. Os caras nem atendem o nosso telefone. Não aceitam fazer uma reunião, porque a gente é tão pequeno, mesmo sendo do tamanho da AWS. Aí fui lá abrir Snowflake.
+00:55:53 Speaker 5
+Pô, Snowflake, então, é um parceiro, vamos fazer. E a Mastercard agora, abri e trouxe a Mastercard para ver se a gente consegue vender pela personalização para tracionar um pedaço dessa receita de e-commerce. Cara, a gente faturou 48 milhões no ano passado de uma meta de 60. Ou seja, a gente está. encolhendo o e-commerce. E vai encolher muito mais se a gente não tiver outros produtos para vender nessa jornada. Entendeu? Muito mais. E aí, pô, abri Mastercard para tentar fazer esse rolê de novo. Cara, tudo a força. Eu mesmo, eu fazendo, eu forçando reunião, caralho.
+00:56:25 Speaker 5
+Detalhe, os caras têm dinheiro para pagar nossos eventos. Porque também não tem dinheiro para marketing, porque é super acelerada. Pô, traz o dinheiro, faz o evento. Entendeu? Vamos tracionar o negócio. Então, hoje, a estratégia é... Mentoria, produtos, parceiros que eu consigo implementar, ajudar e participar da implantação, porque parceiro eles entendem, então vender o produtinho. Microssoluçõezinhas de aceleração de uma outra coisa que eu sei que ao longo desse um ano, percebi que tem pain points, então dorezinhas. Ah, cara, vou fazer configuração de.
+00:56:55 Speaker 5
+VTEX. Ah, mas por que isso não está lá na de e-commerce? Porque ninguém entende, não tem nenhum gestor de e-commerce. Isso aqui eu tenho, então a gente faz a configuração. Pô, assim eu entrei em TCL, agora estou quase vendendo uma cogestão, a priori está vendido, para fazer cogestão virar um gestor paralelo do e-commerce da TCL. Pô, vamos cavando oportunidade. Então, esses três são as camadas. E a quarta, que eu entendo que não é um serviço, porque eu não vou ganhar dinheiro com isso, mas que eu acho importante, é a forma como eu adentro a quality, que seria fazer esse serviço de consultoria para dentro, tanto do lado, porque por que eu citei dado? Porque na hora que eu estava.
+00:57:27 Speaker 5
+te falando isso da gente fazer dentro, eu também gostaria de fazer algumas modelagens preditivas dentro da quality, para entender que tipo de produto vende mais com esse, qual o momento do ano que os clientes mais compram, em que... Tem um pouco de inteligência para dentro da base. A Qualis tem uma base histórica, cacete. Eu tenho engenheiro de dados aqui louco para fazer modelos de predição. Vamos rodar uns modelinhos preditivos aqui para ver se a gente começa a trazer um pouco de inteligência para a estrutura e mostra para a empresa o valor disso. Eventualmente, até a princípio que eu tentei convencer ali,
+00:57:58 Speaker 5
+mas não deu, é criar agentes, ajudar a empresa a criar agentes dentro das áreas. Pô, cara, vou criar ali uma squad de agentes em cima do meu time para ser apoio desses caras. Então, tipo assim, pô, eu tenho uma squad de desenvolvimento, então vou criar uma squad paralela de desenvolvimento, nem que seja para ser apoio intelectual, né? Na linha mais prosaica e simples do EA. Pô, eu vou colocar uns agentezinhos aqui que vão começar a ter essa troca e conversar com esse time para virar um apoio de aceleração. Então, que essa seria essa última camada, que é a gente atuando para dentro,
+00:58:29 Speaker 5
+inclusive criando relacionamento, letramento, entendimento do valor que a gente tem para entregar para a empresa. Se a gente, de dentro, mostrar esse valor, daqui a um ano, esses caras estão me recomendando, pô, traz os caras aqui, traz os caras para lá. Então, estou tentando fazer isso dentro da base. Mas, de novo, tudo isso com uma resistência grande, de todos os lados. E depois desse lance do Fábio, que é importante você entender, o Fábio foi um trauma para o Brito especialmente, porque era o cara que ele estava acreditando de uma aquisição, que ele estava acreditando.
+00:59:00 Speaker 5
+que ia virar sócio, que ia ficar, e que ele queria que ficasse. Então, bem na hora que eu estou criando um relacionamento, ele se desaponta com uma coisa que ele nunca tinha aberto a porta para fazer. E aí, tipo assim, cara, eu já percebi que essa estratégia, o número um, já sempre tem o X nas costas, porque não vai ficar. Então, ele vai ficar pro Nautilus. Ele é um mal necessário, não um bem estratégico, entendeu? Então, tipo assim, eu tô aqui naquelas de cara, pô, ele gosta, eu vou fazendo negócio até o final do earn out, mas não é uma construção de relacionamento onde, né, de fato.
+00:59:31 Speaker 5
+se permeia. Tanto que antes o Fábio participava do conselho, quando eu fechei o dia, eu ia participar dessa reunião de conselho, eu nunca fui envolvido. Então, eu tô um ano e pouco aqui, nunca fui envolvido, nada disso. E detalhe, eu sou o cara que é o head de estratégia da companhia. Esse projeto da Artisan, cara, de planejamento estratégico, a gente faz isso, cara, entendeu? Tipo assim, em nenhum momento nem pra discutir, óbvio, não faria sentido a gente fazer dentro de casa, né? É importante trazer de fora, de fora, não adianta, eu estaria miúdo. Mas participar disso de alguma maneira, conceitualmente, não, também não tem. Então,
+01:00:02 Speaker 5
+esse é o rolê, que eu acho que passa um pouco, talvez, pelo problema. Talvez o problema seja achar uma peça mais confiável, que ele tenha coragem ou uma relação que não tenha essa relação do earn out, que ele possa se costurar pra, de fato, É puxar essa relação com os clientes, entendeu? E com a lógica estratégica, porque é óbvio que eu adoraria ser essa peça, entendo que eu tenho tudo para ser essa peça, tenho todo o interesse. Mas, cara, se eu não posso, se ele não vê por N conflitos que estejam na cabeça dele...
+01:00:34 Speaker 5
+Ele não pode se abster da necessidade, entendeu? E fazer esse movimento de alguma maneira, porque a empresa precisa se movimentar nesse lugar. Então, a gente começou a desenhar o projeto, o que era o mapa, político, a gente desenhou uma, metodologia, né? Tipo assim, cara, a gente já tinha. Então, cara, como é que você faz o mapa político pro SDM? Como é que a gente treina o SDM pra fazer isso? Aí eu comecei a me aproximar do processo, mas aí começam os conflitos políticos. Pô, por que você tá gastando essa energia com o Topper? Ah, por que você tá nessa reunião, não sei o que? Você responde, pô, fulano. Mas o Topper tá entrando aqui, mas o que que é? Pô, por que.
+01:01:06 Speaker 5
+que não ligou pro cara comercial? E o diretor comercial me liga, pô, mas isso aqui você tinha que ter envolvido e falado cara, eu tô começando a construir nacionalmente, posso trazer um diretor comercial pra essa hora? Porque eu tô construindo valor estratégico. Se eu trouxer um diretor comercial, o cara sabe que eu vou tentar vender alguma coisa, não é a hora de fazer isso. Então, bicho, cada uma dos entraves, entendeu? Enormes, por quê? Porque não há consciência desse movimento que nós estamos falando, entendeu. 
+01:01:26 Amin
+Acho que não tem, cacuete, cara, nem, além da consciência, assim, é do tipo o, Criar um modelo de operação, de organização, onde ele criou um modelo de alta accountability, o que é ótimo. Mas ele não criou um modelo onde tem colaboração cross. A organização não sabe, e quando ela não tem colaboração cross, ela não vai conseguir capturar algumas oportunidades. Ela não vai conseguir, por exemplo, crescer cliente. Então, assim, você precisa arrumar uma maneira de fazer.
+01:01:58 Amin
+Eu acho que ele não desenvolveu pessoalmente essa manha, vou chamar assim, esse cacuete. Esse instinto de como fazer isso. Não existe reunião.
+01:02:09 Speaker 5
+diretor de BU Não existe. Ela não existe na companhia. Mas uma coisa. 
+01:02:13 Amin
+talvez tenha uma oportunidade aqui, porque a oportunidade aqui, e ele captou com profundidade, com gosto. É que a oportunidade aqui, tipo assim, ela não é, eu vou chamar, ela não é cultural. A oportunidade aqui é de grana. Ele captou assim, cara, realmente, precisava realmente era focar nos clientes de certo tamanho e não ficar.
+01:02:43 Amin
+óbvio que assim, tem uma coisa do tipo, não sai destruindo nada, etc, assim, precisa testar ideias, etc. Mas ele captou com vontade, eu falei quando você faz isso, cara, você precisa conversar do tipo, se você já chegou você chegou pela ponta A, então quem lidera a ponta A tem que estar no grupo que conversa sobre isso, mas se você acha que a grana tá na ponta B, a ponta B tem que estar no grupo mas se você, se não é uma coisa que você faz sozinho, alguém pode liderar mas assim, se você não colocar a história da entropia lá.
+01:03:15 Amin
+né, entropia não joga a favor de colaboração não, se você não colocar energia, pra fazer isso acontecer, peraí pessoal, tem uma squad aqui, executiva de fazer, então eu acho que isto talvez é, A vida real é sempre mais complexa, mas tem alguma coisa concreta no sentido de um ambiente, onde não seja cada um no seu quadrado, sabe? Porque não é assim que parece que a grana vem, cada um no seu quadrado.
+01:03:43 Speaker 5
+Pelo menos não tem o aproveitamento que é o grande ativo dele. Ele tem uma carteira de clientes alucinante, ele tem uma reputação de entrega, ele tem custo-benefício interessante. Se ele conseguir construir mais valor de autoridade, tanto para mercado quanto dentro dos clientes, e isso tem a ver com a entrada de solução estratégica, que ele adquiriu o Agribank por causa disso, ele me trouxe por causa disso. Mas ele precisa ter coragem de dar esse espaço, de fazer esse movimento e de fazer esse investimento, porque isso é um investimento de energia dele.
+01:04:13 Speaker 5
+e é um investimento da companhia. E só para fechar o Clay's Clause, do que são as BU, são fechadas, até cinco minutos, que deve fazer uns dois meses, era impossível você fazer a locação de um profissional, de uma BU. No projeto da outra BU. Era impossível. Inclusive, a discussão era, mas por que você vai usar o recurso dele? Contrata dentro da tua área. Mas, caraca, a empresa tem uma chapter inteira de arquiteto de sistema. Por que eu vou ter um arquiteto de sistema dentro da instituição de estratégia? Pelo amor de Deus, não faz sentido. Não, pô, mas, cara, não, não.
+01:04:45 Speaker 5
+Então, esse se emprestar sistemicamente, contabilmente, financeiramente, era impossível. Então, não existia nem essa possibilidade. Então, é só para você entender o tamanho, do que é isso. Então, ela, cinco minutos, ele está abrindo. Mas, claro, cara, eu estou aqui um ano e pouco, eu vou ocupando esses espaços com calma, vou fazendo isso com a construção. Ah, e tem uma versão interessante. Coitado do cara que me trouxe para cá, que saiu, antes de sair, ele entregou para a empresa uma visão. Ele fez o laudo a meu convite,
+01:05:16 Speaker 5
+porque ele é meu amigo pessoal. Falei, cara, você está descrito em relação às relações profissionais. Falei, cara, com certeza é neurodivergente. Vai fazer uma porra de uma verificação. Vai conversar com o cara. Ele fez um laudo. E ele trouxe o laudo para a companhia. Aí, tipo, a empresa tinha certeza absoluta. Então, agora é certo e reto, né? E ainda achou que ele estava fazendo isso para tentar manter ele, ou sei lá o que eles acharam. Pois eu tenho o mesmo bendito laudo. Eu tenho as mesmas neurodivergências. Então, eu fico pensando se isso não fica passando na cabeça da galera. Sabe, tipo, o cara é autista,
+01:05:48 Speaker 5
+tem de agarrar altas habilidades, né? Essa apresentação, né? Só que, pô, eu sou muito mais macaco velho, né? Eu aprendi a lidar com, sei lá, 70% dessas mazelas de forma que eu seja funcional. Aquele tio lá não sabia há 40 e poucos anos. Não viu nada. Estava só destruindo, né? Empatia zero. Super agressivo e tal. É uma dificuldade. Mas só para você entender essas outras nuances e histórias, porque eu percebi que você tem uma sensibilidade diferente. Só porque isso viram componentes.
+01:06:17 Speaker 3
+para você ir mafiando os arquétipos.
+01:06:19 Amin
+Boa, cara. Boa, boa. Essa é uma... Eu falei hoje com... Essa é uma outra dimensão que eu nem parei de pensar muito ainda, que é a dimensão do time coeso.
+01:06:33 Speaker 5
+É, e o meu papel de qualquer líder, né, é exaltar ele e exaltar eles como time, né. E existe entre ele e essa empresa, existem duas pessoas. O Torres, que é um cara brilhante, absolutamente brilhante. O Bob também é brilhante, mas o Torres é um executivo clássico, né, de empresa. Então, ele pensa em estratégia, mas está lá no financeiro, então longe. Ele é o entrante dessa relação entre eles, né. E você tem, do outro lado, o Bob, que é um cara que está voando de novo. Quando eu entrei, ele estava completamente.
+01:07:04 Speaker 5
+tipo, morando em Búzios, ausente da existência. E ele veio voltando para o negócio, está super empolgado com o IA, mas também está achando que... consultoria, rodar um prompt de A antes de entrar no cliente, para o comercial saber o que tem que dizer, já chega na reunião, está dando regra analítica para caramba, achando que aquilo é muito relevante, porque olha só quantos insights que a Yami trouxe, quantas visões claras, ou seja, tem valor, claro, você entrar sabendo, contextualizado, um super valor, mas, bicho, isso não é,
+01:07:34 Speaker 5
+está longe de ser a melhor forma de aproveitar o rolê, porque isso, o cara, ele mesmo, primeiro ele está dentro do negócio dele, segundo, se você fizer isso sem, profundidade, sem dimensão, a chance de você parecer, tosco infantil, para um cara desse tamanho, é enorme, sem falar do ego dele, ele não quer que, se você for brilhante, é pior ainda, porque se você fizer um negócio que ele não estava preparado para ouvir do jeito errado, ele vai falar, esse tipo aqui, é você para me dar esse pitaco, então, cara, tem uma, construção ali, e essa camada, e tinha mais um, que era o Cássio,
+01:08:05 Speaker 5
+o Caio Seródio. está super escanteado, que é um cara que começou lá no rolê. Quando eu entrei, ele era uma figura igualmente, digo, dono da operação da qualidade inteira. Então, essa camada que são os guardiões, os cães de guarda ali que ficam em volta do, grito, também impedem que essa outra camada mais executiva, mais mercado, ganhe expressão, entendeu? Porque ele fica ali só dentro dessa camadinha. O Torres entra quando precisa, mas o Torres também sabe não gastar energia demais, até porque ele tem um certo conflito ali de interesse, porque ele representa o.
+01:08:36 Speaker 5
+conselho e ele é um executivo, o cara é bom, entendeu? E todos eles são bons. Eu acho que o Seródio é que está um pouco desgastado na linha de tempo. Ele é um bom para aquilo que ele nasceu ali como fiel estudeiro. Mas essa camada também é uma camada que, de alguma forma, criou aquela cultura bárbara do Charlie Brown Jr., sabe? Tudo que você gosta de escutar, deve ser por isso que você veio me procurar. Então, fica ali criando uma camada protetiva, né? O Torres até tenta entrar, fazer uns comentários mais duros, mas, no geral, ele fica ali nessa...
+01:09:08 Amin
+Gera muito pensamento de grupo, né. 
+01:09:11 Speaker 5
+Isso. E daí, de novo, não cria essa visão de grupo, entendeu? De grupo mesmo, no sentido de caráter dos outros, para quem gosta.
+01:09:19 Amin
+É. Sabe o que foi das primeiras impressões? Acho que eu falei isso para o Brito, assim que eu encontrei. Eu falei, cara, a coisa mais marcante é que eu te acho... A sensação que dá é que, parece que você está bem sozinho. É isso. Você está cercado de gente, mas você está bem sozinho, assim. Você precisa pensar como orquestrar isso, de um jeito diferente, né? Estou mais animado agora. Estou achando que... Que está faltando uns cacuetes e talvez um jeito de sacar que isso não é, uma convicção filosófica. Isso é uma decisão.
+01:09:50 Amin
+inteligente para capturar a grande e oportunidades. É isso, cara.
+01:09:55 Speaker 5
+A minha crença é entregar valor para capturar valor. E eu acho que o que ele está com a dificuldade dele entender é que a entrega de valor da quality, precisa ser mais estratégica. Então essa entrega de valor vai trazer mais captura de valor.
+01:10:10 Amin
+Eu estou, tem sido muito, óbvio que tem muito a vantagem de ser sendo de fora, né? Mas tem sido. cara, tem sido muito liso com o Brito. No sentido, eu acredito quando ele tá do lado dele realmente mostrando entusiasmo, que o entusiasmo é verdadeiro. Fica meio claro quando ele tá pensando ainda, ele tá falando ah, tá bacana, mas ele tá pensando ainda. Mas quando ele mostra, e eu falo, pô, cara, acho que é um cara.
+01:10:41 Amin
+que, pra fazer mudanças, sérias, o seu senso ou de perigo, ou de oportunidade, tem que tá muito ligado. Pra querer saltar e não dar uma caminhada, eu acho que ele tá com vontade, eu acho que é um senso de perigo, talvez mais do que o de oportunidade. E é ótimo, o senso de perigo é mais forte do que o senso de oportunidade. Então eu falo, cara, acho que o momento é esse. Vamos tentar pôr alguma coisa pra rodar diferente também, porque muita trocação de ideia, ideia é um bicho.
+01:11:12 Amin
+que morre muito rápido, né. 
+01:11:17 Speaker 5
+Eu me criei muito no interior. A água tende a ir para o mesmo lugar. A água desce a montanha e ela vai encontrando uns veios. Mudar esses veios é muito difícil. Se você se distraiu na próxima chuva, ela volta para aquele veio e faz erosão no mesmo lugar. Essas canalizações são um exercício de insistência, de fazer, de falar.
+01:11:38 Speaker 1
+Você falou uma coisa que tem um...
+01:12:37 Speaker 1
+Então, essas construções não são...
+01:13:10 Speaker 1
+Peraí, deixa eu mudar.
+01:13:12 Amin
+isso. Acho que agora está certo. É mudar o som aqui, a configuração do som. Cara, ótimo te conhecer, viu. 
+01:13:21 Speaker 5
+O prazer foi meu, cara. Obrigado. Desculpa o entusiasmo da oportunidade, mas é que você é tão.
+01:13:27 Speaker 4
+cênico e tem uma experiência tão, absurda. Obrigado por dar contexto que eu preciso... Obrigado. Cut the crack, vou te dizer o que eu estou enxergando.
+01:13:36 Speaker 5
+aqui sobre todas as óticas. De novo, cara, a empresa é uma potência, ela é a entrega que é o mais difícil, ela tem um time coeso, ela é rentável, ela tem lastro, econômico, lastro, inclusive. 
+01:13:50 Speaker 4
+de confiança desses CTOs que são a grande chave de relacionamento 95% das relações do mercado são CTOs, que tem também uma natureza de relacionamento que a gente precisa ser considerada na forma como a gente vende, escala, por outro lado, é... Por outro lado, ela tem esses dilemas.
+01:14:10 Speaker 5
+Ela está, de fato, em um ponto de inflexão onde ela está desafiada, claramente por uma mudança do mercado e claramente ela bateu no teto do modelo dela. Se ela continuar nesse modelo, ela consegue subir mais talvez duas, três casinhas, mas não sei se vai ser suficiente para o projeto que ela quer. Quanto mais internacionalização, nós nem falamos disso, mas como é que ela vai internacionalizar se não tem, uma lógica de, esse tipo. Bem o básico, o que é garantir que os gestores falem o idioma, quanto mais uma visão de investir.
+01:14:40 Speaker 5
+nisso. Nessa construção de relacionamento. E aí passa bem pelo personagem. O NRF no início do ano, o evento mais importante da VTEX fora do Brasil. Está lá o Mariano, que é o único. O Mariano não veio para o Brasil na maioria das vezes.
+01:14:54 Speaker 4
+Está lá no evento principal. A empresa VTEX desafiada. Pega um gol, fica lá dois dias e fala com o cara.
+01:15:04 Speaker 5
+Então, apesar de achar que relacionamento é chato, tem uma certa negligência por algum tipo de entendimento dessa coisa muito prática. Eu só vou se tiver alguma conversão para fazer. Se não tiver conversão, não vou. A relação também fica só no próximo a venda, e não nessa construção de valor efetivo. O que passa é que vivem pelas relações com o parceiro. Então, é uma relação essencialmente voltada para o cara. O que eu ganho com isso? A matemática da parte é que eu ganho com isso. Agora, amanhã, qualquer coisa que tenha dificuldade de conceber,
+01:15:37 Speaker 5
+seja na amarração de relações, desse LTV que você colocou ali, com o cara que eu construí agora para ganhar ali na frente, seja na visão de parceiro, como é que eu costuro essa relação estratégica para me tornar igualmente estratégico, não é porque eu tenho mais dinheiro dele, ou porque eu tenho mais dores dele, que é a única forma de ser estratégico, como é que eu sou um parceiro relevante na construção, divisão de mercado do cara. Então essa, e a mesma coisa no cliente, como é que eu faço parte do projeto de futuro, como é que ele continua olhando para o futuro, entendendo que eu estou sempre parte desse futuro,
+01:16:07 Speaker 5
+e não só de um momento agora, por exemplo, que eu estou vivendo só agora. Então acho que tem um ponto-chave de mindset, que se mudar, a história vai para um potencial, um dos mais incríveis que eu já vi. Tanto que eu topei vender para ela com 14 propostas de venda. Eu tinha entendido que aqui eu não ia ser esmagado, eu não ia desaparecer como se fosse qualquer uma das grandes. Eu ia virar um cocôzinho no cavalo bandido. Tudo perdido nos conflitos políticos. Por outro lado, é mais ou menos como eu estou aqui, no sentido de espaço e voz.
+01:16:38 Speaker 4
+Exatamente aí que eu acabei caindo. Pelo menos é o que eu sinto. Aliás...
+01:16:42 Amin
+O processo de aquisição é foda. É uma parada dolorida. Mas é isso, Lindão. Cara, valeu. Foi ótimo, cara. Obrigado. E a gente vai se falar de novo. Está pegando a figura inicial. Deu para sacar, viu? Nada do que você fala soa, estrangeiro. Obviamente que quem está de fora não consegue nem sentir a dor que você sente. Mas...
+01:17:13 Amin
+A coisa que eu realmente não achei extraordinário foi... Eu não falei isso com essas palavras para o. Brito. Mas ele sacou que a quality envelheceu. Ele sacou que não é uma questão filoafica isso e que não tem esse tempo inteiro e ele, me transmite ser um cara pragmático em agir nas coisas que ele já sacou.
+01:17:43 Speaker 5
+Ele é inacreditável. Se ele colocar ninguém no mundo é mais, perspectivo. Eu não conheci um executivo eu não tenho a carreira que você tem, o tamanho dos caras que vocês teve. Foram mais de 1.500 projetos nesses 15 anos aí de mercado. Eu nunca.
+01:17:58 Speaker 4
+isso que eu estou falando é da minha consultoria. Eu nunca vi um cara com tamanha capacidade, de reação, de execução de ser exemplo do cara que põe a mão na massa que vai até o micro, do macro ao micro ele é eu admiro pra caralho mas ele é, gestor. Minha percepção é que ele não é um interpretador. Ele é um gestor, por isso que ele é tão bom.
+01:18:29 Speaker 4
+Ele conseguiu pegar o empreendimento do pai. 
+01:18:31 Speaker 5
+tirar o romance, tirar a paixão e transformar isso num negócio foda de uma maneira de crescimento, fazer dinheiro. É um pragmatismo de quem olha o negócio. Então ele é um... Ele tem uma vez o empreendedor criado pelo pai, ele tem esse senso de responsabilidade, mas ele é, 80% gestor. Então esses 20% do empreendedor mantém ele afiado, porque ele tem uma merda de chegar no primeiro, porque o empreendedor é o que pensa no primeiro. Mas ele tem esse pragmatismo da gestão, ele é o cara que faz. Mas ele, por outro lado, tem essa coisa de IP, o jeito que eu faço.
+01:19:00 Speaker 4
+funciona, eu sou muito inteligente, então tipo, cara, tô te ouvindo, mas... Tem algumas coisas ali.
+01:19:12 Speaker 5
+e aí talvez esse seja o ponto mais difícil. Como ele é muito solitário, ele não sente a vontade para colocar isso tudo para fora e fazer essa terapia interna de forma que isso vá fazendo as transformações que o negócio precisa, a partir.
+01:19:24 Speaker 4
+da própria provocação dele. Muito, né? Esse menu eu acho que falta. Mas, porra, obrigado pela terapia também. Valeu.
+01:19:37 Amin
+Valeu, velhão. Até mais.
+01:19:40 Speaker 1
+Obrigado.

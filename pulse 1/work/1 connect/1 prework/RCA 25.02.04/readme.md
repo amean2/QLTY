@@ -1,0 +1,1 @@
+Amin, encaminho em confidencialidade o material da RCA onde vc encontrará os resultados da Cia de 2025 e orçamento de 2026 . Além disso tem tb um detalhamento do planejamento estratégico que estamos fazendo e que precisamos de sua ajuda. Foi aprovado a contratação de seu apoio! Welcome aboard!

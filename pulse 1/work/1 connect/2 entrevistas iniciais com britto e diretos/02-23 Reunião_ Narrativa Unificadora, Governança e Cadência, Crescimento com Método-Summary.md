@@ -1,0 +1,61 @@
+# Summary
+
+# Diagnóstico Estratégico da Quality: Análise Externa e Validação Interna
+
+## Análise Externa da Trajetória e Desempenho da Quality
+Amin, consultor externo com histórico executivo robusto (foi o colaborador número 13 da CIT, primeiro a tornar-se sócio, liderou RH, inovação, estratégia e negócios na América Latina; deixou a CIT há três anos, fundou uma empresa de estratégia para CEOs, e hoje atua como conselheiro em empresas de tecnologia como Numen e Radix), apresenta uma leitura inicial da Quality pautada por reconhecimento de méritos e identificação de lacunas críticas.
+
+- Crescimento e mérito: Amin destaca que a Quality não chegou “onde chegou” por acaso. A leitura inicial indica um salto de receita de “10” para “300 milhões” e uma trajetória impulsionada por um DNA de entrega muito forte: a empresa honra compromissos, não “saca contrato à toa” nem “pula fora de coisas difíceis”. Esse DNA tem “valor pra caralho” para o cliente e sustenta a reputação de entrega.
+- Autoridade e máquina comercial: Quando a Quality acerta um nicho (ex.: ITO), consegue posicionar autoridade conectando plataformas e tecnologia. Amin percebe “alguma coisa acertada” na força de vendas e na “química comercial”: há elementos que funcionam no jeito de vender e entregar, e isso já “rodou mais liso” — embora recentemente tenha perdido fluidez.
+- Modelo de portfólio e incoerências: Amin observa um padrão de crescimento por “repetição do golpe”, comprando ou desenvolvendo novas capacidades onde a empresa pode ter autoridade (ex.: VTECs por cima de ITO, Growth). Nesse contexto, a unidade de GRC aparece “super estranha” e acidental, destoando do restante; mesmo assim, a fala interna registra que “GRC dá dinheiro” e fatura 30 milhões, ainda que seja essencialmente uma revenda de software e não se conecte ao core.
+- Lacuna de narrativa e cross-sell: Falta uma narrativa unificada que explique “o que a Quality faz que a coloca fora do pacote”. Sem isso, o processo de cross-sell fica “muito desconectado”. Amin sustenta que a missão deveria ser orientada por cliente (“ter X clientes com mais de Y milhões de receita”), reposicionando a venda para conversas executivas centradas em problemas, outcomes e transformação — e menos em “decks de ofertas”.
+- Sustentabilidade do crescimento: O modelo atual de adicionar “mais um assunto/empresa/capability” que traz “mais 40 milhões” funciona até certo ponto, mas se torna insuficiente à medida que a base cresce (em 300 milhões, “40 milhões cada vez significa menos”). Para atingir o patamar de “bilhão”, Amin enxerga dois caminhos: possuir uma plataforma exclusiva que o mundo quer comprar ou cultivar clientes de 20–30 milhões, que demandam conversas estratégicas amplas (transformação, AI, outcomes, metodologia).
+- Pragmatismo operacional: Amin reforça uma filosofia de testar rapidamente hipóteses na prática (“entre o PPT e a segunda-feira há um abismo”), defendendo que a empresa não precisa “fazer chover”, apenas “ficar mais úmida” progressivamente, aprendendo com ciclos reais de execução e transformando essa aprendizagem em mensagem interna e prova para o mercado.
+
+## Contexto Histórico e Validação da Análise
+Rodrigo, diretor interno, valida e aprofunda a análise externa com um panorama histórico da companhia desde 2018, evidenciando o contraste entre crescimento e desorganização estrutural.
+
+- Situação crítica e reestruturação (2018–2019): A empresa vivia uma “situação de guerra”: necessidade de caixa gigantesca, alavancagem de “17 vezes”, EBITDA de “4 milhões” versus “quase 40 milhões” de dívida. Houve renegociação de aquisições, rebalanceamento financeiro e um trabalho de eficiência operacional (liderado por Caio em 2019). Em 2018, organizou-se a estrutura das diferentes empresas do grupo. Na época, havia “900–1000” colaboradores e sinais de perda de informação.
+- Crescimento e silos: Após o choque inicial, a empresa “cresce quase 50%” com a compra de uma “conta da companhia”, mas a gestão torna-se “zoneada” com “vários silos”. O GRC é reconhecido internamente como “acidente” — dá dinheiro, mas “não se conecta com nada”.
+- Aquisições e choque cultural (2020–2023): A Quality realiza aquisição de uma agência (SCP), com referências temporais a “2020” e “início de 22” na fala; integra a linha de e-commerce de uma empresa que faturava “1 milhão” em 2019, depois “7”, “20”; na compra estava em “40” e “hoje está com 55”. Em 2022, o crescimento foi acelerado: “22%” orgânico e “50%” total (inorgânico + orgânico). O período de 2022–2023 foi marcado por integrações, soluções e vendedores — “choque de cultura pra caceta”. Fundadores adquiridos, ao serem incorporados, podem tornar-se “rebeldes” pela mudança de papel de “dono” para “vendedor”.
+- Crescimento desestruturado: De 2022 em diante, a empresa “cresceu, mas não se estruturou” — nem vendas, nem back-office. O conselho pressiona por “cresce, cresce”, com mentalidade espartana orientada a resultado, margem e baixo custo (influência natural dos fundos). O crescimento inorgânico realavanca e desorganiza culturalmente.
+- Potencial humano e desorganização: Há forte “senso de dono” em parte do time, paixão pelo trabalho e capacidade de “fazer acontecer”, porém sem estrutura e sem sequência. Reuniões alinham em tese, mas “cada um volta e faz do seu jeito”. Apesar disso, Rodrigo vê “potencial gigante” na Quality e desejo de “criar do zero” o que falta.
+
+## Desafios Estruturais e Inconsistência Estratégica
+A conversa mergulha nos problemas centrais: lacunas de liderança e governança, decisões orientadas pelo curto prazo e iniciativas descontinuadas.
+
+- Lacunas críticas de liderança: Para uma empresa com “2 mil” pessoas, “não tem diretor de RH”. Também “não tem um cara de tecnologia”. A liderança de níveis 2 e 3 não se estruturou. Gestores como Caio ampliaram escopo de “800” pessoas para “1.400”, de “10” gestores para “20”, sem que os ritos e processos acompanhassem.
+- Pressão por faturamento e curto prazo: A orientação de investidores é “crescimento e pouco custo”. Surge o dilema: “como vou botar mais vendedor, reestruturar minha venda, fazer cross-sell sem gastar dinheiro?” O foco no número (crescer “20% ao ano”) suprime constância de propósito: começa-se o ano com uma estratégia (ex.: top 20 clientes, canvas de cliente) e, no meio, muda-se para outras prioridades (ex.: marketing), perdendo tração e sequência.
+- Perda de clientes e qualidade de serviço: “Perdemos muito ITO ano passado.” Frustrações com nível de serviço geram perdas na base, multas e insatisfação. “Rotina come estratégia no café da manhã” vira mantra de alerta interno.
+- Liderança brilhante, porém caótica: Júlio é descrito como “foda, brilhante”, porém com “mente caótica”. Ideias fortes (land and expand, governança de expansão) são discutidas “várias vezes”, mas não entram em prática — por falta de pessoas adequadas e por desvio constante de foco. O resultado é uma empresa com “viés de crescimento” e decisões reativas de curto prazo, sem um “bumbo” estratégico contínuo.
+
+## A Lacuna de Pessoas, Cultura e Processos de RH
+A dimensão humana concentra desafios de competência, renovação e sistemas de performance.
+
+- Promoção interna e teto de competência: O padrão recorrente é promover “quem começou como estagiário há 10–15 anos” e ascendeu até gerência. Sem formação complementar e sem experiências de mercado, muitos “batem o topo” em faixas gerenciais mais baixas. Há “gap grande entre diretores e gerência”. Existem “excelentes remadores” que não estão prontos para papéis executivos ao lado do conselho.
+- Falta de renovação externa: A empresa tende a replicar o “jeito Quality” ao promover internos e contrata poucos “caras bons pra caralho” de fora. Rodrigo defende trazer pessoas melhores do que ele em suas categorias, capazes de “trazer algo que não sabemos”.
+- RH: de operacional a estratégico incompleto: Até 2022, o RH funcionava como “suprimentos” (contratar para atender demandas), sem visão estratégica. Após a aquisição da CCT, formou-se um RH “focado em soft skills”, sem foco suficiente em performance. Rodrigo insiste em migrar para um RH de desempenho: metas claras (até para estagiário), avaliação de performance, e um plano de carreira que deixe explícito “como eu cresço por aqui”. A ambição deve ser possível e transparente: quem lidera “40 milhões” precisa ter status executivo — e isso deve estar refletido em regras do jogo.
+- Tecnologia como função ausente: “Não tem ninguém de tecnologia aqui dentro.” A falta de um líder de tecnologia impede orquestrar ofertas, conectar linhas de negócio e dizer “o que liga pra cá e o que esquecer”.
+
+## Implicações Futuras e a Necessidade de Renovação Estratégica
+A visão de futuro exige reposicionamento estratégico e reforço de liderança, sob pena de estagnação.
+
+- Limites do modelo atual: Adicionar “mais 40 milhões” via nova oferta/capability tem efeito decrescente em uma base de “300 milhões”. Para chegar ao “bilhão”, será necessário: ter uma plataforma exclusiva desejada pelo mercado global ou cultivar poucas contas de “20–30 milhões”, em relações de transformação — conversas estilo Accenture, com foco em AI, outcomes, metodologia e estratégia.
+- Pressão da AI e mudança de proposta de valor: O mercado tende a “derrubar pela metade o preço de tudo” e rejeitar modelos baseados só em headcount. Sem propostas orientadas a tecnologia e outcomes, a relevância da Quality cai. Rodrigo reconhece: “somos muito mais serviço do que tecnologia; isso é um problema; o valor é menor.” A urgência é clara: “se demorar mais um pouco, vamos ficar muito pra trás; não tem volta.”
+- Governança e ciclo do investidor: Há entendimento sobre o papel do private equity: após “10 anos” é natural buscar saída/realização. Mesmo com “Maurício (presidente do conselho) e BNDES” tendo “feito grana pra cacete”, o ciclo exige resultados e preparação para desinvestimento. Isso reforça a necessidade de constância de propósito e execução confiável.
+- Renovação de pessoas e orquestração tecnológica: Para transformar portfólio em proposta de alto valor (tecnologia + outcomes), Rodrigo defende “um cara de tecnologia” olhando transversalmente para todas as linhas, conectando e despriorizando o que não gera resultado. Ele também afirma que “estamos vivenciando um ciclo que precisa de novas pessoas, com experiências diferentes, que digam ‘isso aqui não funciona’”, reorientando cultura, processos e execução.
+
+## Itens de Ação
+- @Bob
+  - [ ] Selecionar e preparar “três contas” para testar uma dinâmica de vendas diferente e mais estratégica (conversa executiva centrada em problema/outcomes, menos deck de oferta), conforme pedido de Amin - [TBD]
+
+- @Rodrigo
+  - [ ] Contratar um líder de tecnologia com experiência de empresa grande, perfil de alto impacto (“punch”), capaz de orquestrar portfólio e conectar linhas de negócio - [TBD]
+  - [ ] Estruturar um RH orientado a performance: implantar metas claras para todos (inclusive estagiários), avaliação de desempenho objetiva e plano de carreira que reconheça liderança de grandes contas (ex.: patamar de 40 milhões) - [TBD]
+  - [ ] Recrutar talentos externos sêniores (“caras bons pra caralho”) para renovar competência no Tier 2/Tier 3 e reduzir o teto por promoção interna - [TBD]
+  - [ ] Revisar a governança de prioridades para garantir constância de propósito (ex.: manter o programa de top 20 clientes e land and expand sem trocas de foco no meio do ciclo) - [TBD]
+
+- @Quality (Companhia)
+  - [ ] Elaborar orçamento com prioridades explícitas para funções críticas: advogado externo (básico), vendedores, diretor de RH, planejamento e líder de tecnologia — reconhecendo o “cobertor curto” e assumindo renúncias necessárias - [TBD]
+  - [ ] Construir uma narrativa unificada de proposta de valor (método, tecnologia/AI, estratégia, outcomes) que facilite cross-sell e conversas executivas com clientes de grande porte - [TBD]
+  - [ ] Testar rapidamente hipóteses em AI e ofertas orientadas a outcomes (“ficar mais úmido”) e institucionalizar aprendizados como prova interna/externa de competência - [TBD]

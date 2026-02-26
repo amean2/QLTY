@@ -1,0 +1,1 @@
+Para alinhar a comunicação, centralizamos todas as informações da Quality em um único arquivo afim de gerar autonomia aos colaboradores na seleção das telas pertinentes ao contexto/parceiro/cliente. --Bruna, Marketing

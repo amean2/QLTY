@@ -1,0 +1,306 @@
+00:00:17 Speaker 1
+Boa tarde, Amin, tudo bem. 
+00:00:19 Amin
+Tudo bom, Vinícius. 
+00:00:21 Speaker 1
+Tudo, e você. 
+00:00:22 Amin
+Tudo tranquilo. E aí, meu caro, o que foi o briefing que o pessoal te deu nesse nosso papo. 
+00:00:32 Speaker 1
+Não, cara, o Brito mandou mensagem falando que você está chegando aí para apoiar ele numa camada mais de entendimento das áreas, auxiliar ele principalmente, na visão de como essas BUs estão operando, estão estruturadas, falou que você já é um consultor muito experiente, né? E foi bem breve, ele não deu tanto contexto, foi um áudio que ele mandou geral para todos os diretores, mas, cara, eu estou completamente à disposição aí, o que você quiser saber, que eu puder te ajudar para você se interar do que eu faço aqui, fica à disposição, conta comigo aí.
+00:01:11 Amin
+Boa, boa. Cara, faz o seguinte, então, me fala um pouquinho aonde é que você está e qual é a sua missão no momento, aí depois eu retribuo a cortesia contando um pouco da minha história para você.
+00:01:24 Speaker 1
+Tá bom, cara, beleza. Bom, deixa eu contar um pouco do contexto, tá? Eu vim da Drivin, foi uma empresa recém-adquirida pela Quality, final de 2024, e toda a minha carreira foi guiada por estratégias de Growth Marketing, né, Marketing Digital. Eu vim do universo de agências, né, eu comecei em 2007 numa agência chamada iCherry, que hoje é do grupo WPP. É, comecei como analista de SEO na época, então muito focado ali em busca orgânica, né, em otimização dos sites ali para Google, para Bing, na época até o Yahoo era um site de busca reconhecido, e na iCherry eu fui galgando aí alguns degraus, cara, e cheguei a uma camada de gerência da unidade de Growth Marketing, onde eu geria a unidade de SEO, a unidade de dados, que na época ainda era bastante embrionária,
+00:02:22 Speaker 1
+olhando ali para Data Web Analytics, principalmente, né, coletando dados de GA4 e colocando isso em planilha, né, na época a gente nem tinha muito esses frameworks de criação de dashboards, então a gente olhava tudo via Excel mesmo, e também gerenciei a camada de PPC, né, que é o Pay Per Click, o Google AdWords, o Meta de hoje em dia, né, toda essa camada de gestão de tráfego pago. E eu fiquei nessa jornada de 2007 a 2012, e aí eu decidi empreender, fui convidado por uns amigos que eram ex-iCherry também,
+00:03:03 Speaker 1
+abriu uma agência de marketing digital que se chamava Bluefoot na época, e aí de 2012 a 2018, eu fui num plano muito de rampagem da própria Bluefoot, nós éramos uma agência de marketing digital, depois nós nos tornamos parceiros Vitex e viramos um implantador Vitex, foi aí que a gente com a parceria junto da Vitex começou a... A ter uma visibilidade maior no mercado,
+00:03:34 Speaker 1
+a ter contato com clientes mais tier 1, né? E aí fomos, né, em 2018 ou 17, eu não me lembro muito bem, foi logo no início do quadrante mágico VTECs ali, dos principais implantadores, a gente foi o primeiro colocado desse quadrante como Bluefoot. E aí, cara, virou um hype, né? Pô, a Bluefoot e tal, e a gente já vinha ganhando aquele prêmio da Becom, de maior agência de performance.
+00:04:00 Amin
+Em quanto tempo, cara, vocês foram parar nisso aí. 
+00:04:04 Speaker 1
+Cara, de 2012 a 2018. Não muito tempo ali, né. 
+00:04:11 Amin
+Quantas pessoas vocês estavam na época. 
+00:04:14 Speaker 1
+60, cara. A gente pegou 60 pessoas.
+00:04:16 Amin
+Que massa, cara. Parabéns.
+00:04:18 Speaker 1
+Valeu, cara. Foi uma rampada boa, assim. Então a gente virou top 1 do VTECs Partner ali. E aí, cara, o mercado começou a olhar para a gente e foi aí que a gente conheceu o Pablo, a gente, né, eu e meus antigos sócios, porque hoje dessa estrutura Bluefoot só sobrou eu, né, eram quatro sócios e cada um já seguiu o seu caminho, eu que mantive aí o pacing até aqui. E aí o Pablo e o Topper, que eu não sei se você já teve a oportunidade de conversar com o Fabrício ou não.
+00:04:47 Amin
+Ah, o Topper é o Fabrício. 
+00:04:51 Speaker 1
+É o Fabrício, é. Ah. Eu não sei se você já falou. Falei, falei. É, então ele era o CEO da TopperMinds, que era uma consultoria de transformação digital, e o Pablo Canano, CEO da Profite, né, que era uma empresa de implantação Vitex também, e era a empresa que estava do lado da Bluefoot como o tier top 1 do Vitex ali, do parceiro Vitex. E aí, cara, o Pablo iniciou uma conversa com a gente, Bluefoot, para a gente fazer uma M&A, uma fusão.
+00:05:25 Speaker 1
+Falou, pô, vamos fazer uma fusão, a gente é os top one do quadrante, se a gente se juntar, pô, ninguém vai bater a gente, então virou aquela vontade de dominar o mercado ali em Vitex, foi quando o Fabrício apareceu na jogada, assim, aos 40 do tempo, querendo fazer parte desse merge também. E aí ele falou, pô, cara, eu quero entrar, cara, porque se eu entro como consultor, a gente vai ser uma empresa one stop shop, onde a gente vai ter desde a transformação digital, e naquele período ainda estava no hype de contratar consultoria para começar o movimento de transformação,
+00:06:05 Speaker 1
+a gente ia ter toda a skill de implantação do ecossistema, que no caso e-commerce, Vitex, a gente dominava. E o know-how de growth, que era o que a Bluefoot tinha como nativo, né? E aí, cara, a gente fez essa fusão em 2019.
+00:06:21 Amin
+Vocês fizeram a fusão da tríplice fronteira, cara? Coisa que eu nunca ouvi falar, cara. Primeira vez na história.
+00:06:30 Speaker 1
+Foi aquele negócio assim, cara, maluco assim.
+00:06:35 Amin
+Esse negócio de fusão é um negócio arriscado. Vocês não viram? Vamos, experimentar ele com salto mortal, carpado.
+00:06:42 Speaker 1
+Você não imagina, cara. Um dia eu te conto as histórias. Mas foi aquela assim, e a galera avisando cara, vocês tem que cuidar com a cultura quando faz fusão, porque é três empresas diferentes, mano, e aí virou uma, loucura, cara. A gente fez a inauguração no VTEX Day de 2019, a gente levou 150 pessoas, cara, pro VTEX Day. Acho que a gente gastou uns 500 paus de convite pra fazer aquele hype de mercado e tal. E, cara, por alguns anos foi muito bom, assim, né? A gente era.
+00:07:13 Speaker 1
+a principal empresa, a mais procurada. A Qualy, nesse momento...
+00:07:19 Amin
+Era Driven, né. 
+00:07:21 Speaker 1
+Aí já era a Driven, né. 
+00:07:22 Amin
+E aí, quando vocês começaram, tinha quantas pessoas. 
+00:07:25 Speaker 1
+150? Daí, pós-fusão, a gente tinha de 150 a 180 pessoas, cara. Eram 60 da Bluefoot, umas 80 da Profit e umas 30, 40 da Topper Minds ali. E aí a gente se perdeu um pouco no meio do caminho, cara, porque era um custo fixo muito alto, né? E a gente era empreendedor, assim, que não estava acostumado com algo... Maior do que um faturamento de 5 milhões. Porque as empresas isoladas.
+00:07:55 Speaker 1
+Elas faturavam 5. Era 5, 5, 5. Pô, 15. Aí muda demais o patamar de gestão. Quando você sai de um faturamento de 5. E vai para um faturamento de 15, cara. Aí começamos a ter bastante problema. Assim, financeiro, de gestão.
+00:08:10 Amin
+De hierarquia. E vocês deram um salto. Vocês não cresceram para 8. Vocês meio que pularam direto para 15.
+00:08:16 Speaker 1
+Foi um negócio, um salto de barra.
+00:08:19 Amin
+E eu imagino ter uma dificuldade também de vários projetos de curto prazo.
+00:08:27 Speaker 1
+Muita coisa, cara.
+00:08:28 Amin
+E aí você tem que gerir capacidade, tem gente sobrando, não tem gente sobrando, porra.
+00:08:33 Speaker 1
+A gente teve época que a gente teve que fazer demissão em massa de 30, 40, assim, porque, porra, bati o olho de um mês pro outro, caiu um monte de projeto em plantação, que tinha receita, até então, receita bucada e de repente despencava. E aí, porra, mas o comercial não fechou contrato novo, vai cair tudo isso de receita, aí faz aquele rombo de fluxo de caixa. Cara, foi assim, foi um aprendizado, obviamente, mas a gente era bastante... Que ano foi.
+00:08:59 Amin
+que vocês fizeram a fusão, cara? 2019, cara. 2019. E aí vocês foram até 2024.
+00:09:06 Speaker 1
+Isso. A gente pegou o hype da pandemia, onde a gente também foi muito demandado ali com implantação de projeto de e-commerce. Em 24 deu certo da gente fechar com a Qualy, cara. O Brito já vinha sondando a gente desde 2022, não deu certo de 1 na época e em 2024 deu. E aí, desde então, eu assumi a unidade de Growth Marketing como diretor aqui na Qualy. Eu trouxe muitos dos clientes que eram Driven para cá e ano passado a gente teve alguns fechamentos já via Qualy.
+00:09:37 Speaker 1
+Então, é uma BU pequena, mas que cresceu bastante. A gente dobrou de tamanho ano passado em faturamento.
+00:09:45 Amin
+Vocês estão de que tamanho agora. 
+00:09:46 Speaker 1
+Agora a gente está com 5,5. A gente fechou 25 com 5,5, 5 milhões e meio de faturamento e a gente tem uma meta de 9 esse ano.
+00:09:55 Amin
+Tá. Show, cara. Deixa eu te contar um pouquinho da minha história aqui, então. Que história massa a sua? A minha é mais aborrecida. Vamos lá, quero ouvir. Cara, a minha história é de que... A minha história é de uma única empresa, o colaborador número 13 de uma empresa chamada C&T. Não sei se você conhece.
+00:10:21 Speaker 1
+Claro, conheço.
+00:10:23 Amin
+Aí virei, virei, virei, foi o primeiro colaborador não fundador a virar sócio depois, e aí 26 anos na C&T, até o IPO, até dois, três anos depois do IPO, quando numa crise da minha idade, eu falei, bicho, agora, pô, 26 anos, eu preciso fazer outra coisa, eu não sei muito bem o que é não, mas eu sei que a primeira coisa que eu preciso fazer é andar de moto. Que massa.
+00:10:50 Speaker 1
+Bem ao contrário da minha, né, carreira consolidada, que você falou, porra, vou fazer outra coisa. O meu foi sempre aquele, caramba, tudo isso de uma vez tá acontecendo.
+00:11:00 Amin
+É, o seu é diferente. O C&T tem uma parada massa, que assim, esse negócio de tecnologia é foda, especialmente, o C&T sempre, o nível de ambição sempre foi no talo, e o nível de tentar liderar o jogo sempre foi no talo. Então, assim, nenhuma receita que funcionou dois anos atrás está funcionando. Você está sempre, perdendo o ponto, tendo que reinventar de novo, se você quer estar na frente. Mas. empreender é uma parada diferente, porque, porra,
+00:11:32 Amin
+demitir 30 pessoas da sua própria empresa, que você acabou de contratar, que você estava liderando, etc. Imagino, demitir nunca é, mas assim, o nível dá para sacar, você contando o nível de... Um pequeno estresse. De incerteza, né, cara? De instabilidade. E é você...
+00:11:53 Speaker 1
+Você não sabe o dia de amanhã.
+00:11:55 Amin
+Exatamente, é você, no seu CPF, é foda. E aí, cara, a minha história ali na C&T, ela foi de que eu... Eu historicamente assumi, a primeira responsabilidade ampla que eu assumi foi de delivery global junto com tecnologia, então eu cuidava de inovação e delivery, aí avança um pouco no tempo eu assumi RH e estratégia também, então assumia essas coisas aí.
+00:12:25 Amin
+Aí avança um pouco no tempo, na época que transformação digital começou a bombar e etc, e alguns clientes bateram na nossa porta fazendo propostas indecorosas pra gente ajudar eles, tipo Itaú, eu fui pra uma frente de estratégia, que era uma competência que a C&T não tinha, eu fui pra desbravar uma frente de estratégia pra trabalhar com esses clientes aí vivo, Itaú e etc. E mais recentemente eu tocava o business da C&T, eu era o...
+00:12:56 Amin
+O cara responsável pelo business da C&T no Brasil, a gente chama de Latam, mas tem muito pouco negócio fora do Brasil, era um business de mais ou menos 1.2 bilhões. Umas 3 mil pessoas, e, sei lá, é isso, né? Umas 14 diretorias e tal, de negócio e tal. E foi nesse momento aí que eu te falei, pô, eu tô aqui há 26 anos, etc, eu tô, precisando fazer uma parada diferente. Em particular, a parte que mais me divertia, nesse período, você sabe como é que funciona, tem sempre assim, você.
+00:13:26 Amin
+carrega bastante piano pra poder tocar ele de vez em quando, né? Pra fazer a parte que você realmente gosta, só de vez em quando. E eu tava num momento, pô, eu queria fazer a parte que eu, de tocar piano mais e carregar menos piano, e pra mim carregar menos piano e tocar mais piano era estratégia. Me diverte pra caralho esse assunto de, desembarcar e refletir sobre estratégia. Montei uma empresa de estratégia, uma consultoria de estratégia, isso há um ano atrás. Mas não era focado em empresas com perfil da quality, não. Era focado em empresas de...
+00:13:58 Amin
+2, 5 bilhões, não para o contexto de tecnologia, então clientes nossos são, nesse período aí a R-HEP, a AASH, farmacêutica, algumas empresas que eu achava que não tinha cara da gente, porque no final das contas deu fit, é Rodonaves em logística, é o Grupo Zampi, é o Grupo Zampi que tem um fundo, soberano da Arábia que investe no Brasil para montar o monopólio aí de.
+00:14:29 Amin
+fast food, com Burger King.
+00:14:35 Speaker 1
+Você falou de 2 a 5 bilhões os faturamentos dessas empresas, né. 
+00:14:39 Amin
+É, só a Zampi que é 8, nesse momento, mas o resto é sempre nesse patamar aí de 2 a 5. E é o tipo de trabalho que em geral eu trabalho com o CEO e os diretos dele e tal. E é uma visão particular que a gente tem de estratégia, de gente, acho que tem um espaço no mercado que assim... Não é McKinsey, não é também, a CIT da onde a gente vem. Então, eu acho que é um espaço que a gente acha que sobra e que tem tudo a ver com essa história de AI e o momento e a velocidade das coisas.
+00:15:10 Amin
+Então, é mais ou menos isso. Mas aí, do meu histórico em particular, algumas empresas de consultoria de tecnologia começaram a bater na minha porta por caminhos. Não é só a Quality, tem mais duas. Então, tem uma aqui do Rio também chamada Radix, que por um outro caminho também o CEO veio me procurar. Tem uma outra de São Paulo chamada Numen, também que por um outro caminho o CEO veio me procurar. Aqui foi através do pessoal do conselho ali, pelos investidores ali, o Márcio, que é da.
+00:15:41 Amin
+Rencan, ele foi, conselheiro na CIT também um período atrás, muito tempo atrás, por pouco tempo, mas ele percebeu no LinkedIn que, pô, você saiu da CIT? Deixa eu te contar aqui. E o que ele contou é basicamente assim, cara, eu acho que a gente tá precisando assim, acho que deu uma travada em termos de, tá precisando se descobrir de novo, assim, tem uma tem alguma coisa aqui e tal e é isso, e a gente tá aqui faz um tempo e tal, foram super transparentes ali no pensamento deles.
+00:16:14 Amin
+E aí você acha que consegue ajudar? Falei, não sei, preciso falar com o Brito, né, porque você não ajuda, a velhinha a cruzar de rua se ela não quer cruzar a rua, não é assim que funciona. Claro. É, vamos ver se eu santo cruza, né, vamos ver se vamos ver se, porra, faz sentido pra ele se a conversa é boa, vamos ver se faz sentido pra mim também, porque eu não eu não gosto de, num todo momento da minha carreira que eu topo fazer coisas que as pessoas, que eu preciso convencer as pessoas demais. Ou as pessoas veem que aquilo lá tem valor e querem fazer.
+00:16:46 Amin
+ou, bora pra outra, porque tem gente que sempre querendo né, querendo fazer as coisas acontecerem. O papo com o Brito foi, bom pra caramba, assim, cara. Eu não conhecia o Brito, não conhecia a Quality, conhecia só de nome. Sabia que tinha uma empresa no Rio de Janeiro chamada Quality, só isso. Mas, assim, achei o Brito, surpreendentemente aberto, assim, pra um primeiro papo, surpreendentemente direto, porque, pô, mostrou.
+00:17:19 Amin
+mostrou dores, né? E não necessariamente é fácil pra um CEO e pra um founder, mostrar que tá sentindo incômodos com a coisa que ele mesmo construiu e tal. E aí deu liga, viu? Eu sempre vou pra esses papos do tipo, cara, pode ser que dê certo, pode ser que não dê, mas vou tentar ajudar o cara aqui, que a melhor maneira da gente ver se tem chance de dar é tentar ter um papo em que a gente já tá tentando fazer alguma coisa. E não só e não só vendendo. E deu liga.
+00:17:51 Amin
+Aí continuou o papo, então tá bom, a gente combinou, foi o seu sugerir, vamos fazer seis meses, aí eu participo de uma certa disponibilidade mensal, muito colado ali no Brito, mas aí obviamente eu propus também, mas pô, vai ser chave conhecer quem trabalha contigo, porque não é só sobre ter ideias, é sobre sacar que ideias nesse momento, nesse grupo de pessoas tem potencial, assim, porque ideia é um bicho que morre fácil. Se você não sacar o terreno onde você vai plantar, se é o momento é esse, se você não discutir com as pessoas, não pega.
+00:18:25 Speaker 1
+Materializa, né, cara. 
+00:18:26 Amin
+É, não pega, porque a segunda-feira todo mundo é brava, né, cara? Se o cara não tiver com muita vontade da coisa que a gente tá conversando, não dá liga, não. Só instante, cara, vou atender uma ligação rapidinha. Com vontade, cara, tá bom, tranquilo. Oi, filha. Eu tô em reunião, e deu liga, cara, então eu conversei já com o Brito umas cinco vezes, eu acho, eu voltei a conversar lá com o pessoal da Ren, que eu falei, ó, deu liga, minha leitura é essa, etc, etc, vocês, por favor, continuem se conversando aí, porque eu sou garoto de entrega, eu não sou garoto de recado, não vou ficar levando recado de um lado pro outro, não, mas eu acho que vai dar liga, sim, acho que ele tá afim,
+00:19:24 Amin
+e tal, e, porra, gostei da conversa, pra mim é importante também, não quero gastar meu tempo onde... E aí, aproveitei esse período, ontem conheci o Bob, ontem conheci o Caio, conheci o Rodrigo, hoje conversei mais com a galera, conversei com o Fabrizio, conversei com a Bruna, conversei com a... Franciele, etc. Conversei com o... Acabei de falar com o Rogério, falei com o Felipe Pinheiro. E aí, cara,
+00:19:54 Amin
+eu até mesmo antes de começar hoje, eu já tinha formado, na minha opinião, minha primeira visão. Eu tô começando esses papos agora, aqui hoje, até ele compartilhando um pouquinho, assim, do tipo... Deixa eu compartilhar a minha leitura, deixa eu compartilhar as coisas que eu percebo assim, que me deixam... que meu instinto fala, caraca, a gente precisava falar sobre isso. Porque, quando você desembarca, né, você desembarca assim...
+00:20:24 Amin
+Bom, tem chance de você estar fazendo uma leitura rasa. Você fica animado com a leitura rasa e é bom você compartilhar logo com as pessoas que elas vão te dar mais coisa pra você pensar, mais coisa pra processar e tal. E se a sua leitura é boa também, é bom também porque as pessoas começam a pensar também e tal. Então, é sempre positivo nesse sentido, né? Vou te dar a minha leitura rapidinho aqui. Eu vou fazer meu TED Talk, tá. 
+00:20:44 Speaker 1
+Tá, manda lá.
+00:20:47 Amin
+Minha preocupação é sempre de começar, tentando entender o que tem de muito positivo num lugar, porque ver problema é fácil. Ver o que tem positivo não é. Às vezes você vai dar pitaco que destrói coisa positiva. E eu saí resumindo que tem três coisas que me marcaram, assim, positivamente. Que é uma que eu fiquei impressionado com a cultura de compromisso, de entrega. E é uma coisa que eu valorizo porque é uma coisa da minha experiência pessoal, assim, do tipo, cara, quando a gente fala as coisas por aí.
+00:21:20 Amin
+que a gente vai tentar fazer, a gente tá sempre esticando a corda. A gente não sabe se é exatamente possível aquilo, mas... Mas machuca pra caramba a sensação de orgulho ser confundido com gente incompetente, ser confundido com gente malandra, etc. E a minha experiência pessoal é que isso se paga com juros compostos e se paga. Nem sempre se paga no ano. Às vezes no ano era melhor ser mais oportunista e sair fora do negócio que foi um mal entendido,
+00:21:50 Amin
+boi na linha. Mas se você paga e fala, não, você tem razão. Acho que a gente não conseguiu fazer, vamos fazer direito, etc. A reputação dos juros compostos se paga no lifetime velho, não se paga na transação, mas se paga de maneira estendida. A outra coisa que eu falei, porra, é marcante na história de vocês é o jeito que vocês cresceram, porque vocês cresceram de um jeito diferente, vocês cresceram, e aí eu tô falando da da Quality, cresceu com uma estratégia de B.U.s, né?
+00:22:21 Amin
+Não é tão comum, assim, que você cria um negócio, aí você estabelece ele, você amadurece ele, e depois, quando você precisa crescer o negócio de novo, você cria outra BU, você pensa o que é aqui na fronteira. Então, tem a ITO, aí tem o Digital Commerce, aí tem o Growth, aí por um caminho mais alienígena tem GRC, e aí, né...
+00:22:45 Speaker 1
+É uma anomalia, uma coisa completamente distinta, mas que vai compondo tudo, mas que não se conecta.
+00:22:52 Amin
+É, o Brito, ele conta, ele tenta mexer as mãos na hora que ele conta, pra você achar que faz sentido, mas depois que ele abaixa as mãos, você fica pensando, não entendi ainda não, mas tudo bem. Segue a valsa. Mas, assim, tem... e o meu instinto fala, pô, tem um lado A e tem um lado B, o lado A é que, assim, pô... Isso deu mega certo, mas o lado B talvez seja a principal trava, olhando pra frente, é esse modelo baseado em.
+00:23:23 Amin
+BUs. E eu já te falo daqui a pouquinho o que eu penso disso. O lado A é que, cara, vocês saíram de 10 milhões e trouxeram pra 300. Quando você saltou de 5 pra 15, você viu que é foda, você sai de 10 pra 300 e você deve imaginar que, pô, não é fácil, né? Um negócio desse não acontece por acidente, né? E a terceira, cara, que me surpreende, que eu falei, pô, marcante também, assim, eu fui lá na reunião que tava rolando ontem, de oportunidades, etc, e depois falei com o Bob.
+00:23:54 Amin
+e ele se auto-penetriciando lá e é claro que tem muita coisa pra melhorar nesse processo comercial, mas tem alguma coisa que vocês mandam bem na parte comercial, na minha opinião. Assim, eu olhando de longe, não tenho o vocabulário ainda pra te falar, mas meu instinto fala que tem alguma coisa, talvez seja volume de jogo. Aí depois o Brito falou que, pô, manda bem de relacionamento. Eu falei, cara, tem impressão que talvez seja isso. Talvez vocês não sejam bons de tática, vocês não sejam bons de estratégia, mas o volume de jogo é bom e o relacionamento é bom. Então, eu não sei o que é, mas,
+00:24:25 Amin
+porque a sensação que eu tenho é que os negócios não são tão contínuos assim, exceto o ITO. E vocês estão, continuamente repondo um pipeline, fodido. E repôr o pipeline, que era o que a gente tava falando lá no caso da Driven, no começo, né? E pôr o pipeline, bicho, todo mundo sabe que é brutal, assim, é... E ele repôr o pipeline nesse tamanho, tem que ter uma máquina que tá fazendo alguma coisa, interessante aí, né? Essa era a minha leitura positiva, tá? Aí eu vou te falar.
+00:24:55 Amin
+das minhas lacunas. Eu falei, cara, mas eu acho que tem uma... assim, tá meio claro que tem uma crise de identidade e de posicionamento. Assim, do tipo, eu converso com vocês, vocês me mandaram material de marketing de vocês e, tipo, eu não consigo sacar o que é que vocês estão falando que vocês são foda. Vocês falam que vocês fazem ITO, vocês falam o que vocês fazem, mas vocês não falam aquilo que é marcadamente, de vocês, que assim, que nós.
+00:25:27 Amin
+somos foda nisso. Então, aí, os slides defendem as verticais, assim, então é, essa vertical faz isso, faz isso, mas não fala o que eu faço pelo cliente, não fala, pô, eu tenho as melhores pessoas, eu resolvo os problemas mais, fodas, não tem um, assim, quando o cliente ele não, ele não te entende com adjetivos, ele te entende como uma lista de serviços. Você não oferece adjetivos, você oferece.
+00:26:00 Amin
+Então, você é um prestador de serviços com catálogo, é a sensação que dá. Mas você não é um transformador.
+00:26:07 Speaker 1
+É uma caixinha de ferramenta com bastante ferramenta, mas, não necessariamente algo...
+00:26:12 Amin
+E um bom preço e ferramentas duráveis. Mas você não é um transformador. Por que isso faz tanta falta? Porque eu olho e falo, cara, a estrutura de vocês hoje em dia está centrada em biu e tinha que ser centrada em cliente, não em biu. O que eu quero dizer com isso? Você não devia ter o sonho de estar com 7 bius agora. Você não devia ter o sonho de ter 15 bius de 60 milhões. Você devia ter o sonho de ter 30 clientes.
+00:26:44 Amin
+de 20 milhões. Você devia ter o sonho de o cliente que você entra, você vira um dos maiores players. Porque eu estou vendo aqui que você está com 168, clientes. E eu suspeito, eu não vi nenhuma curva de o que acontece no Xpand no ano, mas eu estou achando que o Xpand no ano não é o que ele tinha que ser, ele tinha que ser porrada, todo cliente que você entra, você tinha que ter uma expectativa que no ano que vem vai ser três vezes maior, e que nos dois anos seguintes talvez seja cinco, seis vezes o que foi no primeiro ano,
+00:27:16 Amin
+onde vai atingir a maturidade. E depois você tem que tomar cuidado para que não caia ao longo do tempo, porque tem chance de cair. Porque, cara, para chegar em bilhão, se você for pelo modelo de Ibiu, você precisa de mais 12, que fatura 60 milhões cada um. A complexidade geria essa empresa. Com 20 biu's, mas eu não vejo aqui, eu participei de um ritual de vendas, eu não vejo aqui um ritual, eu não vejo no ritual alguém falando, cara, porra, a gente faturava 5 milhões nesse cliente, a gente caiu para 3 milhões, por que que isso aconteceu? Vamos conversar, a gente precisa voltar, porque o objetivo era faturar 8.
+00:27:55 Amin
+A dinâmica é diferente, a dinâmica é de, a minha biu vendeu isso, a minha biu vendeu aquilo, a minha...
+00:28:01 Speaker 1
+Só um parênteses aqui, meu, ainda bem que você está aqui, viu, porque essa visão é algo que a gente que está no dia a dia enxerga, o tal do customer centricity, né, cara, não existe na quality, cara, é muito individualista mesmo, a gente tem esse desafio da biu como indivíduo dentro do organismo, né, é uma célula dentro de organismo que tem que, cara, correr atrás. O comercial, ele é muito focado em vender.
+00:28:34 Speaker 1
+O que quer que seja. Mas é vender. E aí o cliente não tem vez, cara. Não importa o cliente. Importa vender. Se eu tiver um produtinho lá da biu, do Growth, que eu consigo vender na Electrolux, mas a Electrolux caiu 2 milhões year over year em receita, e eu vendi 50 mil ali, cara, mensal, tá bom. O cara do comercial tá comemorando, mas ninguém tá olhando pro cliente com ticket, com lifetime. Não existe um CX, sabe? Isso é uma coisa que você pegou.
+00:29:05 Speaker 1
+muito bem, cara.
+00:29:06 Amin
+E o efeito, cara, porque às vezes você fala, pô, vamos focar no cliente, parece assim, ah, saquei esse papo. Mas o efeito é assim, mano, aonde a grana tá, vamos ser objetivo, aonde a grana tá, porque, tem um exercício aqui, um exercício mental. Você prefere que 3 bius que hoje em dia faturam 5 milhões, faturam 10, você vai ganhar 15 milhões. Você prefere fazer um plano agora.
+00:29:38 Amin
+para um cliente que fatura 5 faturar 20 e ele faturar 20. 15 milhões do mesmo jeito. Eu acho que você tinha que optar o segundo. O primeiro, que é crescer biu de 15 para 20, de 10 para 20, você já sabe o que você sabe fazer. Mas você não sabe conquistar clientes. Você não sabe dominar clientes. A grana é a mesma. Eu peguei um exemplo aqui. Eu vi que a Raia Drogazil está no portfólio de vocês. Não sei qual é a receita.
+00:30:10 Amin
+Mas eu tenho a impressão que ela não é mais de 3 milhões. Ela está no portfólio também de duas empresas que eu conheço com profundidade. No portfólio das duas empresas que eu conheço é mais de 20 milhões. A Raia Drogazil. E na de vocês eu sei pelo número aqui que não é mais do que... Não é mais do que 10. Talvez seja mais do que 3. Eu estava falando com a Bruna ainda há pouco. E aí, mas como é que você domina ela? Porque você não vai dominar ela com um monte de conversas paralelas,
+00:30:40 Amin
+uma de ai ti ou, uma outra. Você vai ter que chegar lá e ter uma conversa com alguém, pode ser com o Varela, que é o cara de tecnologia, e falar, pô, Varela, mas espera aí, nós já estamos aqui há tanto tempo, cara. Você sabe que a nossa equipe é foda? Você sabe que a gente está investindo em AI? Você sabe, pô, o que é que falta para... Então, assim, é uma outra conversa que não é uma conversa de portfólio, né? Pô, Varela, você sabe que a gente tem isso, que a gente tem isso, que a gente tem aquilo, tipo... Não é... Deu liga para o... Deu liga, assim...
+00:31:12 Amin
+Vou chamar assim, deu... Eu acho que para o Brito, deu mais do que deu liga, assim, do tipo... Foi mais profundo do que isso, do tipo, cara... Eu falei para ele, meu jeito é assim, do tipo, a gente precisa descobrir uma coisa meio... Que anime a gente no longo prazo, sendo muito de longo prazo, a gente precisa ver se a gente testar umas coisas no curto prazo. Tem cara de bola de neve, né? Tem cara de que se a gente continuar girando, vai ganhar volume, vai ganhar velocidade. Eu falei, cara, o que eu enxergo aqui na boa, assim,
+00:31:44 Amin
+deveria pegar, listar umas contas. Mas o que muda na dinâmica quando você coloca essa história de cliente no centro? Como assim, cara, a principal fonte de receita nossa não são bius. Olha o que muda de racional. A principal fonte de receita nossa, são clientes. A nossa, obsessão não é só entrar em clientes, a gente é obcecado por expandir. Em todos? Não, nos que tem potencial. Não vai expandir também, onde não tem tanta expansão pra fazer.
+00:32:14 Amin
+Mas a gente precisava pensar, pô, sei lá, eu vou pegar com a Bruna aqui, vou falar de ainda há pouco. Energiza, ronda, claro, fast, boticário. Tipo, a gente está com o que nesse negócio? Ah, em vários eu estou com o ai ti ou, cara. Será que tem espaço para digital? Será que aqui o nosso contato que a gente tem em ai ti ou é um bom contato? Será que a gente tem uma história boa para contar? Ou quem comprou a gente foi o pessoal do almoxarifado?
+00:32:46 Amin
+Se quem comprou a gente foi o pessoal do almoxarifado, não importa se é 5 milhões. Não significa muita coisa. Mas quem comprou a gente não é? Se a gente, em algum lugar em ai ti ou, a gente vai ter muito rápido que fazer uma história ferrada, na minha opinião, de AI reduzindo brutalmente. Mas o lugar que a gente fizer, se for no lugar certo, não é só nós que vamos sair bem na foto. O cara que comprou da gente vai poder voltar dentro da organização dele e falar que ele está usando AI para reduzir custos.
+00:33:23 Amin
+Esse cara vai sair bem na foto lá. Tem chance de mais gente naquela empresa falar, mas quem é que tá te ajudando pra fazer isso? Pô, é a Quality. Pô, mas ele também faz desenvolvimento de software, porque eu preciso de desenvolvimento de software. Então, assim, é essa...
+00:33:36 Speaker 1
+Uma coisa leva a outra, né? Uma coisa leva a outra.
+00:33:38 Amin
+Você precisa saber que história você quer contar, onde você tem contato. Pô, mas, onde é que começa essa conversa? Começa analisando os clientes que tem potencial, será que tem relacionamento. Falei uma coisa também, pra mim era importante falar pro Brito, ontem eu falei assim, Brito, na real, mas também não é só pensar conta, pensar dominação, de clientes, você faz, com mais dois componentes chaves, além da narrativa e além de pensar as contas. Você precisa ter mais três. Você precisa ter história foda pra contar.
+00:34:09 Amin
+e ele foi, eu acho que ele foi, responder o debate pronto com mais. franquisa do que eu esperava, porque ele falou, cara, pode ser que a gente não tenha. Essas histórias fodas. Mas, então, a gente vai ter que comprar as histórias, vai ter que falar pro cliente que topa investir, alguma coisa do tipo, e pau. E eu falei que, bom, pra fazer essas histórias fodas, adivinha só, é gente foda que faz histórias fodas, você precisa pensar se tem também, porque.
+00:34:40 Amin
+você quer fazer uma história de AI foda em IT, mas, você trouxe uns builderers fodas de fora? Não tô falando que o pessoal que tá aqui não é o pessoal faca na caveira, mas... Você já tem gente aqui que apavora você, que assim, você fala um negócio pra ele, ele volta amanhã porque ele deixou rolando no Cloud Code a noite e você... Não é possível? Porque se você não viu nada desse tipo ainda, tem chance que você não tenha, né? Então, você precisa, pensar de verdade. Mas é um pouco disso, cara. A gente tá meio aqui, a gente tá meio assim, do tipo, acho que ele tá meio comprado com a ideia do...
+00:35:13 Amin
+de que, caraca, que ponto, que ponto... Esses dois pontos aí, dois pontos cegos, a gente precisa mesmo de uma, mensagem... Mais cross do que a gente é foda, do que a gente acha que a gente quer ser foda. Que não precisa ser tão sofisticado também. Pode ser esse basicão de nós somos gente foda, com muito AI, com, estratégia. E essa outra de cliente também, cara. Vamos ter umas conversas sobre cliente aí, vamos ver. Coisa que muda muito chave, Vinícius. Não é uma coisa que uma business unit faz sozinha.
+00:35:44 Amin
+Não sei se você, conectou os pontos aí, mas sim.
+00:35:48 Speaker 1
+Eu tenho completa convicção disso, Amin. E na Driven a gente tinha esse movimento de fazer o que a gente chamava de One Driven, que era uma junção do que a gente chamava de business unit, porque lá também era business unit, em prol do cliente. Como é que a gente se adapta em uma estrutura, que o cliente é, beneficiado, independente da gente ser organizado por business unit, por Chapter, por Silos, enfim. Qualquer coisa, por squad. E na Quali, cara, eu vejo assim,
+00:36:19 Speaker 1
+por exemplo, pegando a unidade de AI, que é uma unidade de faturamento baixo hoje. É uma das unidades que menos faturam, cara. Mas, em contrapartida, é a unidade com maior potencial de gerar, disrupção na companhia, cara. Não só para os clientes, mas para as próprias business units da empresa. Você acabou de falar do IT. Por que a gente não está olhando via unidade de AI para dentro do IT e aportando, inteligência para o IT.
+00:36:51 Speaker 1
+reduzir custos, já que a business unit que mais gera receita para a empresa? E assim para as outras, né? Todas vão ter que ser guiadas pelo movimento de AI, mas se a gente tem um mecanismo de aceleração disso dentro de casa, isso aí tinha que ser, patrimônio da empresa, para a empresa.
+00:37:12 Amin
+crescer. Não tem cara de business unit, cara, na real. Não tem cara de builder, tem cara de competência. A gente tem um grupo foda, a gente devia estar alocando esse grupo foda nos clientes nas oportunidades de maior potencial alongado. Vou supor assim, nem precisa ser do tipo vamos alocar eles em IT. Vamos alocar eles nessas três contas de IT, não é IT inteiro. Faz mágica em três contas,
+00:37:43 Amin
+você sabe que faz mágica no resto.
+00:37:46 Speaker 1
+Sim, cara. Encheu nas três, geralmente é um pareto.
+00:37:49 Amin
+as coisas, né? Não é, é isso aí. Você mexeu em três, cara, você mexeu em vinte, provavelmente. Pega essa mesma coisa e aplica em vinte. É mais forte do que isso, né? E agora você tem, não é só relacionamento, é relacionamento com conteúdo. Agora você tem conteúdo de verdade, porque conteúdo de verdade não é chegar falando blá de LLM, né? Conteúdo de verdade é mostrar coisas hoje em dia, né. 
+00:38:15 Speaker 1
+Soluções, né, cara? Prontas. Não só que a gente é AI first, né? Como já, passou há muito tempo essa.
+00:38:22 Amin
+fase. E que o ganho de produtividade é de 20%. Cara. 
+00:38:26 Speaker 1
+mostra coisa, porque assim... A gente tá atrasado, cara. Isso eu concordo 100%. E, cara, gosto muito da ideia de cross-business unit ou de uma business unit, a Quali que olha pro cliente. Eu sinto que esse modelo, ele gera uma competição interna, gera uma vontade dos diretores de crescimento, de aparecer. Mas pra companhia, ela, dilui energia, cara. A gente não tá focando, o que você falou, as melhores mentes num ponto único. A gente tá com essas mentes olhando pra lados distintos, correndo.
+00:38:58 Speaker 1
+em direções diferentes, que são direções interessantes, mas sem o total de energia possível. É igual a gente pega os carros à bateria, né? As baterias têm 50 km de autonomia quando podia ter 350, cara. E uma... direção só. E a gente se perde sem força de tração porque não tá com todo o back office, o background possível que a companhia tem pra oferecer, entendeu? Porra, seria muito legal ter experimentos desse jeito, cara, de uma forma mais enfática.
+00:39:27 Amin
+Um jeito, um jeito, assim, simplificar, né, pra também não... O jeito que eu gosto de pensar de começar é assim, no tipo, tem coisas complicadas na empresa, né, porque tem turnout, tem incentivos. 
+00:39:41 Speaker 1
+tem... Tem os interesses, né, de cada um. Não é, tem, tem. 
+00:39:45 Amin
+mas assim, a gente faz a primeira derivada, depois a gente faz a segunda, que é essa parte aí, né, mas a primeira derivada é, você precisa pensar meio que conta as chaves, a gente queria tentar fazer algo diferente, e quem é a squad, executiva disso? A squad executiva pode ter um líder, inclusive, um owner. Mas quem é esse quadro executivo? Porque, ah, eu vou dar um exemplo aqui, vou pegar um da, listinha da Bruna aqui. Cara,
+00:40:16 Amin
+a gente vai tentar apavorar na Fast, na Energiza e na Honda. Show! Mas o que que a gente já tem na Fast? Tem digital lá na Fast? Deve ter, né. 
+00:40:31 Speaker 1
+Eu acho que não, cara, eu acho que só tem e-commerce na Fast.
+00:40:34 Amin
+Então tem e-commerce na Fast. Puta, mas não tinha que ter digital também? Eu acho que tinha que ter. Vamos supor, rola isso. Caraca, então quem é que tem que estar aqui? Bom, então o Rogério tem que estar aqui. Mas, cara, se a gente não, se chegar aqui esse papo sem AI lá, porra, então talvez o Cássio precisa estar aqui. Mas lá tem a oportunidade de growth também. Então, porque é meio puxado, a squad não é puxado por quem a gente gostaria. Mas quem comercial, mas nesse caso aqui, talvez acesso seja importante.
+00:41:05 Amin
+Então, talvez o próprio Brito tenha que estar também. É meio puxado por, como é que você acha que vai vencer. Eu vou vencer se eu contar essa história e tal, se eu...
+00:41:18 Speaker 1
+Mas aí eu te pergunto uma coisa, não sei se você tem já um caminho. Eu acho que para a gente conseguir pensar em um plano, de... A gente chamava lá na Drive isso de cavalo de Troia. Como é que a gente entra lá e mostra o que a gente faz e começa a crescer, fazer a expansão dentro do cliente. A gente tem que ter esse primeiro relacionamento e depois, ter ali de fato saber onde a gente vai aportar valor.
+00:41:48 Speaker 1
+Hoje, na minha visão, cara, a gente tem uma camada estruturante de atendimento que é formada ali pelos, diretores de estratégia e pelos POs, que são muito táticos e operacionais. Por isso que a Quali entrega tanto, porque eles, pô, que virou demanda do cliente, vira sprint e é entregue. Mas a nível de, relacionamento, de olhar para o Land and Expand, né, cara, como é que eu entro nessa conta, onde é que eu cresço, esse trabalho que uma pessoa de CX geralmente faz, de entender como é que está.
+00:42:19 Speaker 1
+a experiência do cliente, para onde a gente pode crescer, ele ainda não existe, né, na minha visão. Ou ele é muito, pontual e, muitas vezes, capitaneado por diretores que têm um interesse em fazer a sua BU expandir em determinada conta e vai lá e dá um jeito de entrar, muitas vezes com muita dificuldade, para poder ter contatos, e, muitas vezes, a iniciativa morre, cara, porque... É limitado aonde a gente consegue chegar, assim, o nível de relacionamento e hierarquia, ele vai até uma camada executora e nunca avançou além dali, né, e aí eu acho que além dali vai precisar, obviamente, de um salto a mais, né, que talvez, é o que você falou, tenha que entrar o brito, tenha que entrar alguma ideia inovadora muito foda, só trazendo esse contexto.
+00:43:08 Amin
+E eu pego, cara, não tem resposta não, não tem resposta assim do tipo, porra, é assim que se resolve, porque eu acho que não tem manual pra pergunta que você fez, mas o meu é mais ou menos assim, ó, conseguir acesso é uma merda, às vezes você consegue, às vezes não. A quality, ela é low profile, então não ajuda, mas o brito é um cara, ele é um cara safo de arrumar um jeito de arrumar os contatos, não pela reputação,
+00:43:39 Amin
+não da quality ou do brito no mercado, mas pelos caminhos dele, talvez seja o caminho. Vou falar o que que não, na minha opinião, não funciona muito. É você chegar lá e apresentar seu portfólio. Você precisa chegar e apresentar, histórias. Você precisa apresentar... O cara tem que ter vontade de continuar a conversa. E ninguém tem vontade de continuar a conversa quando você tá apresentando o portfólio, né? A gente tem vontade de continuar a conversa quando o cara tá mostrando um caso que aconteceu que a gente pensa putz, eu tenho um problema parecido. Queria ver como é que.
+00:44:10 Amin
+esse filho da mãe resolveu essa parada aí. Ou quando o cara mostra um negócio que assim, cara, a gente acabou de reduzir os custos. Eu vou te mostrar na prática o que é que faz. Você fala, caraca, o cara não tá só, de gogó, não. Acabei de ver. Então, assim, não adianta você montar a agenda, descolar a agenda, pra aí ter conversa de café, exceto se seu nível de relacionamento, sua habilidade de encantar executivo com vapor foi de outro patamar, né?
+00:44:41 Amin
+Você precisa ter história para contar, você precisa ter coisas para mostrar. Então, você precisa ter papo, você precisa ter papo de conteúdo também. Eu não sei se a gente tem, como é que a gente vai fazer, a gente precisa aprender, não é trivial. Mas, pô, a gente tem estratégia no portfólio. Porque o que você falou aqui, em geral, eu entendi do seu ponto de CX, é que você falou que, em geral, precisa de uma certa competência para, no meio do caminho, dar esse caldo. A minha experiência é que.
+00:45:12 Amin
+o principal elemento desse caldo aí é saber ter um papo mais estratégico. Que não é simples, leva tempo. Mas, cara, se você chegar apresentando casos bacanas ou experiências bacanas, já desperta conversas diferentes, sabe? Perfeito, cara.
+00:45:33 Speaker 1
+Concordo contigo. Muito bom, cara. E quais são os nossos próximos passos aí. 
+00:45:45 Amin
+Eu acho que a minha proposta vai ser de escolher umas três contas para fazer umas dinâmicas cercadas em três contas. Essa coisa bem prática, assim, menos filosófica do, vamos discutir três contas, vamos pensar, pô, mas tá bom, será que a gente tem acesso? O que é que a gente acha aqui? Vou dar um exemplo, banho de água fria. Se a gente discutir várias contas, nenhuma delas a gente se animar que a gente tem chance de dominar mesmo, então a estratégia não é.
+00:46:15 Amin
+essa. Entendi. Então tá bom, a gente precisa pensar, era uma boa ideia, mas, se a gente se animar com algumas contas... Será que a gente tem as histórias que a gente precisa pra contar? Será que a gente consegue criar? Será que a gente consegue financiar? Ou será que a gente vai lá e fala pro cara que tá disposto a investir? Porque eu acho, por exemplo, se você me der isso aqui, eu vou criar, eu vou, vou dar um exemplo, IT é mais simples, fazer sempre esses exemplos.
+00:46:48 Amin
+Eu vou instrumentar com um conjunto de agentes que reduz o custo em X pra você, se você me der a seguinte concessão e o seguinte espaço aqui, por exemplo, de reduzir o número de pessoas e etc. Eu acabei de... Não sei se a proposta é boa, mas...
+00:47:04 Speaker 1
+Mas eu entendi o que você falou. É uma coisa disruptiva, né. 
+00:47:08 Amin
+Mas propõe alguma coisa. Ou mostra ou propõe alguma coisa que o cara do outro lado fala, caralho, como é que eu vou recusar essa oferta que o cara tá nos fazendo, né? Será que eu vou ter coragem de contar pra alguém que eu recusei uma oferta de Sniper. 
+00:47:21 Speaker 1
+Vai exigir, vai exigir até do lado da Quali um... Um investimento, né, cara? Acho que a quality é uma coisa que eu valorizo muito e eu também sou novo aqui, eu tô há um ano, né, cara? É de sempre botar tudo na ponta do lápis, né, cara? Pô, isso aqui bate, isso aqui gera lucro, isso aqui gera receita. E muitas vezes investimentos em marketing, por exemplo, que é importante para a reputação, não são tão valorizados, né? Eu sei que de um ano para o outro foi reduzido o investimento de marketing da companhia num ano de AI bombando, onde a empresa tem que aparecer e... Então, assim, cara, é legal você trazer essa visão porque muitas vezes você tem que comprar a história, né?
+00:48:03 Speaker 1
+Isso que precisa acontecer aqui, cara, porque até agora não tá muito no discurso comprar nada, vamos construir a hora que tiver, a gente vai lá e oferece, mas tem que ter lucro, né? Então, tem esse paradigma aí.
+00:48:19 Amin
+É, precisa o... Obviamente que eu entendo o conservadorismo. Não sei se você percebeu, eu gosto sempre de fazer as coisas nunca fazendo num laboratório, eu gosto sempre fazendo num cliente e assumir que se você fez no cliente, é porque provavelmente dá pra reusar em outro. Porque você reduz um pouco desse risco que é coisa do laboratório na vida real é útil. Se você fez num cliente número um e lá já foi útil, a hipótese de utilidade, já foi checada, né?
+00:48:50 Amin
+Agora você precisa ver se é reusável e tal e tal. Mas você tem razão. E também não tenho noção. E dessa história dos investimentos na vida real, como é que vai ser? Vamos ver.
+00:49:02 Speaker 1
+E outra, eu não tô aqui pra dar banho de água fria em nada. Às vezes o meu papo pode parecer assim. Não parece, não. O cara é pessimista, o cara acha que não. Só tô te contando um pouco da realidade, já tentando te ajudar com o que eu tenho de dado pra te ajudar na sua missão aí, cara, que eu também tô interessado.
+00:49:23 Amin
+Fica sossegado, cara, não tá parecendo pessimista, não. Tinha uma piada, tá parecendo só a vida como ela é. E eu não tenho noção. Saquei como é que tá a dinâmica lá com o pessoal da Ri Happy também, do tipo, porra, o EBITDA e a bagaça toda. E a própria cultura de plataforma, de plataforma, de resultado. Acho que pro Brito também é, alguns níveis. Pra ele não é novidade comprar empresa, mas fazer, investimentos pra desenvolver internamente capacidades. Talvez seja novidade isso, né?
+00:49:53 Amin
+Mas vamos ver, cara. A gente faz a primeira derivada, vê se a conversa de clientes é boa. Ela provavelmente vai caminhar por isso. Eu vou tentar me aproximar para ver o que o planejamento estratégico ali. produziu, para ver como é que as coisas se somam. E a gente provavelmente depois vai falar sobre um número de clientes aí e puxar a partir daí.
+00:50:18 Speaker 1
+Eu vou estar lá apresentando semana que vem já o planejamento. Provavelmente você vai assistir.
+00:50:24 Amin
+Na quinta eu vou. Na sexta eu não consigo, mas na quinta eu vou.
+00:50:28 Speaker 1
+Eu acho que eu vou estar na quinta lá. Vai ficar mais claro para você também qual que é a BU, como é que ela está atuando. Estou completamente aberto ao que você sugeria aí a mim. Aproveitar a sua experiência. O meu interesse é o melhor para a companhia que vai gerar o melhor para qualquer um que está nela. A gente sabe que às vezes tem que abrir mão de um lado para o outro ser privilegiado porque é a área do momento, é a área do hype. Mas eu sei que isso, de certa forma,
+00:50:58 Speaker 1
+vai gerar uma cadeia de benefício para todo mundo. Que seja um movimento onde todos sejam, beneficiados. Porque eu vejo que, às vezes, você selecionar um não quer dizer que um vai, escalar e os outros não. É um que... Tá num potencial absurdo, cara, que vai escalar, obviamente, mas vai derramar isso pra todas as outras que vão beber da mesma fonte, né? Eu penso que eu tô falando muito porque eu penso de AI muito sobre isso.
+00:51:24 Amin
+É, cara, não, e no começo tem muito do... a minha tese é muito do tipo, assim, não pega o lugar que tem mais dinheiro pra ganhar, não. Pega o lugar que tem mais chance de fazer progresso. Porque progresso, aumenta a confiança, confiança dá mais vontade de investir. Então, assim, no começo as escolhas, elas vão, ser meio do tipo, pô, onde é que parece mais fácil da gente mostrar que essa tese move ela um pouco pra frente? Cara, se é aqui, se é nesse lugar.
+00:51:55 Amin
+contando, então tem um pouco disso, né? E é o que você falou, e às vezes você é chamado pra conversa ou se você não é, mas é uma reflexão de qual era o caminho mais fácil de fazer naquele momento progresso. a regra do pareto também. Eu sei que é dolorida essa parada, mas a regra do pareto, tipo, pô, se der certo naqueles três, é estratégia que vale pra todo mundo. Então, todo mundo vai estar no barco daqui a pouco, né? Perfeito.
+00:52:21 Speaker 1
+E se funcionou nos três maiores, já é um grande, pô, melhor investir nos três do que nos outros sete ali, né, cara? Que vai com certeza ser melhor. É isso.
+00:52:32 Amin
+Consolida a história, né, cara? Porque nada muda a DNA de empresa igual ao sucesso, cara. A empresa muda, a empresa evolui de verdade cultura, crenças, é quando marca gol, né? Marca gol, fala, bom, quero marcar mais disso, né? Cara, brigadão. 
+00:52:47 Speaker 1
+viu? Cara, obrigado você. Fico feliz pela conversa. Conta comigo aí, amigo, se você precisar, cara. Boa, cara.
+00:52:53 Amin
+Que bom. Valeu. Prazer, Vinícius. Valeu, abraço. Até mais.
+00:52:57 Speaker 1
+Tchau, tchau.

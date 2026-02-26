@@ -1,0 +1,374 @@
+00:00:11 Speaker 1
+Amém.
+00:00:12 Amin
+Opa, tudo bom, Francelin. 
+00:00:14 Speaker 1
+Oi, bom dia, tudo bem e você. 
+00:00:16 Amin
+Bom dia, tudo ótimo.
+00:00:19 Speaker 1
+Excelente. Bom, a gente já trocou várias mensagens, né? Agora finalmente nos vendo.
+00:00:26 Amin
+Prazer, finalmente.
+00:00:27 Speaker 1
+Prazer é meu.
+00:00:29 Amin
+Você está em São Paulo. 
+00:00:30 Speaker 1
+Eu estou em São Paulo, você fica onde. 
+00:00:33 Amin
+No Rio.
+00:00:34 Speaker 1
+É verdade, ontem você foi para o escritório, né? Estava no Aqua. 
+00:00:38 Amin
+Eu estava, eu estava. Eu estou no Rio, eu moro aqui, mas não moro há muito tempo aqui não. Eu era de Campinas, quer dizer, não era de Campinas, mas morei por mais de 20 anos em Campinas.
+00:00:49 Speaker 1
+Eu já ia dizer isso, você não tem sotaque de carioca. Não.
+00:00:55 Amin
+Não, eu já concluí que não vou conseguir ter nunca, não.
+00:00:59 Speaker 1
+Não, o paulista ele não consegue pegar o saco do carioca mesmo que a gente fique muito tempo ali junto com eles. Não, não tem.
+00:01:07 Amin
+Não funciona. Não, não tem, não. Fica muito falso. Eu tentei, tentei. Teve uma época que eu tentei que ia comprar, ia no BB aqui pertinho de casa comprar, comprar pastel e chegava e pedia eu pedia. ah, não sei, tipo assim eu ia pedir pastéis, né? Mas aí eu pedia, sei lá, tipo, três pastéis. Ele, três? Eu falei, pô, só acertei os pastéis. É verdade. Eu só mirei nos pastéis.
+00:01:39 Amin
+esqueci o três.
+00:01:42 Speaker 1
+Boa! Tá, é uma verdade. E os meninos cariocas sempre brincam comigo, eles falavam, Fran, você tem muito sotaque do paulista, da Faria Lai, gente, eu não tenho sotaque nenhum, vocês não se ouvem. É um jogando pro outro. 
+00:02:01 Amin
+né? Eu zoava, eu zoava também, que falavam, cara, meu sotaque é igual o do William Bonner, cara, assim, é neutro. É! A gente acha, né? A gente acha. Aí depois você observa um pouco o sotaque de paulista, ele é muito interessante. É muito interessante como ele varia, né? Como ele varia da quebrada pra Faria Lima, pro interior, pra boca. Tem. 
+00:02:25 Speaker 1
+Tem muitas variações. Muitas. A gente que fica negando, né? Dizendo que só o outro que tem. É, isso aí. E aí. 
+00:02:38 Amin
+Me conta um pouquinho o que que o... O que o Brito, compartilhou com vocês, aí eu conto um pouquinho da minha leitura das coisas e por que esse papo aqui é bacana pra mim, eu acho.
+00:02:54 Speaker 1
+Maravilha. Eu sei que o Brito, eu estava com o Brito tem umas três semanas atrás, presencialmente, ele estava aqui em São Paulo na convenção comercial, eu estava também, então, pessoalmente, eu sei que ele conversou comigo e com a Bruna Passos, que é a head do marketing, que você vai conhecer hoje à tarde, e o Brito deu um briefing para a gente sobre isso e com os demais líderes que você vai conhecer aí também ao longo do dia, eu sei que ele acabou trocando algumas mensagens, porque ele não conseguiu falar com todos eles, tá? O que ele trouxe para mim? Eu sei que a gente está tendo um movimento ali por parte do nosso conselho, não é à toa que a gente está trazendo alguns novos diretores, enfim, ontem mesmo começou o Gabriel Colonesi, eu estou participando desses processos também.
+00:03:46 Speaker 1
+E o Brito comentou comigo que você veio como uma indicação ali do conselho para uma atividade de consultoria. E que ele tinha feito um papo com você que tinha sido muito bacana. Que você é um profissional com bastante vivência e bagagem de mercado, principalmente em Big Techs, né? E que essa tua visão, ele tinha como expectativa de conseguir nos apoiar em várias tomadas de decisões estratégicas aqui dentro da companhia. Então, que a ideia dessas conversas que você teria com cada rede diária...
+00:04:21 Speaker 1
+Estaria aí muito nessa linha primeiro, para que você conheça um pouquinho do que nós fazemos hoje e para você também, obviamente, em dado momento aí, sugerir, melhorias, alterações em relação aos nossos processos. Até questionei o Brito. Brito, apresenta o que para mim? Me fala o que vocês combinaram. Ele falou, Fran, vai conversar com ele, vê o que ele quer, o que ele tem interesse de conhecer, o que na conversa vai ser relevante,
+00:04:51 Speaker 1
+apresenta tudo o que você puder e tiver para mostrar para ele e aí depois a gente vai, ajustando. Então, é isso que eu tenho de informação. Vim para bater papo, para te contar tudo e mais um pouco aqui do que eu puder compartilhar com você em termos de pessoas, tá bom? Tá ótimo, Fran.
+00:05:08 Amin
+Acho que é bem isso mesmo. Deixa eu me apresentar bem rapidinho, então... Descoberto, tu falou, eu, a minha carreira, ela foi basicamente construída em uma empresa que chama C&T, e entrei lá colaborador número 13, aí depois virei sócio ao longo do caminho, eu geria, no fim, pouco antes de decidir sair, eu geria a operação no Brasil,
+00:05:43 Amin
+que era uma operação de mais ou menos 1 bilhão e 200, com 3 mil e poucas pessoas, e um time de uns 14 diretores, a minha competência, eu sou um cara que vende operações, mas vende tecnologia também, então eu acumulei na C&T operações, tecnologia, eu acumulei também estratégia e inovação.
+00:06:16 Amin
+E aí eu assumi, no final, agora, eu tinha assumido esse negócio de latã inteiro aí, que eu tinha te falado. Aí tive uma crise da minha idade, falei, tá bom, já tô aqui há 26 anos, eu preciso fazer outras coisas, eu não sei bem o que é, mas eu preciso de um ano aqui pra andar de moto. E faz um ano e pouco que eu voltei, eu tinha um período obrigatório que eu precisava ficar sem, de garden leave,
+00:06:49 Amin
+e faz um ano e pouco que eu voltei, eu voltei trabalhando com uma coisa que me diverte muito, que é estratégia, e nem era estratégia focada em tecnologia ou tech companies, focada em business de outras naturezas, em geral com o time do CEO e o time direto deles. Mas começou a aparecer de maneira natural pelo meu histórico, oportunidades igual a esta com vocês, de uma tech company que o seu histórico,
+00:07:20 Amin
+sua história não aceitei, etc. E é mais ou menos isto.
+00:07:26 Speaker 1
+Perfeito. Ainda bem que você já me viu que eu não sou rosa, naturalmente, mas eu fiquei. E meu note está fazendo isso desde ontem e agora eu vou ficar rosa o resto da nossa conversa. Fica sossegada.
+00:07:41 Amin
+Aí, para te dar um pouquinho de contexto do que eu já peguei, e do que eu já... impressões que eu já fiquei para você improvisar comigo a partir daí.
+00:07:53 Speaker 1
+Perfeito.
+00:07:54 Amin
+Então, eu conheci primeiro o Márcio, depois... O Márcio tem lá a visão dele, tem lá, obviamente, eles têm a perspectiva deles. Ele falou, aí você acha que consegue ajudar? Falei, não sei, deixa eu falar com o Brito. Na realidade, só tem um jeito de funcionar é se o Santos der certo. É assim que as coisas funcionam. Aí conversei com o Brito, acho que deu liga. O papo foi um papo bom. Conheci o Maurício depois de novo.
+00:08:27 Amin
+Tá bom, eles têm lá a agenda deles. Meu papo é reto também, ele é... Tá bom, mas tem golpe mágico também, não sei o que vocês estão esperando. A gente precisa conversar, precisa entender. Precisa ver os movimentos. Eu sou um cara que gosta. de olhar de maneira assim, o que é que poderia ser, mas me preocupa muito o que é que dá pra fazer agora. Poderia ser isso daqui dois, três anos? Ah, ótimo. Então, nos próximos três meses, o que é que dá pra fazer? Porque...
+00:08:59 Amin
+Então, eu sugeri uma coisa, falei, vamos fazer seis meses disso, seis meses, a minha expectativa é que fosse tempo não só para a gente entender e conversar, etc., mas fosse tempo para vocês experimentarem umas coisas diferentes, quando essas coisas, elas mostram potencial suficiente para aumentar a confiança da gente, é isso que é sucesso, aumentar a confiança, dar aquela sensação clara de que o caminho que a gente está agora está melhor do que antes.
+00:09:35 Amin
+Conversei, já algumas vezes, acho que umas quatro vezes agora com o Brito, ontem eu conheci Bob, Caio, Rodrigo, conversei com eles também, e aí eu aproveitei, acho que os primeiros papos com o Brito, eles já foram excelentes para... Bem abertos os papos, pra formar uma primeira visão, vou compartilhar ela contigo, já da visão que eu formei, que me chamou atenção, assim.
+00:10:09 Amin
+Eu vou começar falando dos pontos que eu já achei marcadamente positivos, então, assim, e é sempre uma preocupação minha de não chegar dando pitaco nas coisas, coisas sem saber ainda o que as pessoas construíram até hoje, né, porque às vezes o pitaco é um pitaco que ignora os pilares que sustentam a casa, né. E o meu primeiro foi de que eu achei, eu achei, achei o nível de compromisso com as coisas de quem eu conversei, muita seriedade, assim, muito compromisso.
+00:10:51 Amin
+É uma coisa que eu gosto, que fala comigo, fala do jeito que eu enxergo serviços profissionais. Então, é gente que quando assume compromisso com o cliente, não está tentando escrever nas linhas pequenas coisas para se defender. Gente que está assumindo que vai tentar realmente entregar. Coisas, ruins acontecem, cagada todo mundo faz, mas assim, tem gente séria e tem gente que é mais oportunista, que enxerga de maneira mais oportunista a coisa. Achei que.
+00:11:22 Amin
+marcadamente. é gente que gosta de entregar. Compromisso é um negócio, sério. A segunda coisa que eu percebi é assim, tem um golpe, empresarial que vocês têm repetido com muito sucesso, que é o golpe de criar uma linha de negócio, Escalar ela até um certo tamanho. Cria uma outra linha de negócio que potencialmente é nos mesmos clientes que dá para desenvolver. Escala. Em geral,
+00:11:52 Amin
+de um lado, emplaca uma plataforma e do outro lado você fica meio autoridade daquilo. Você fica autoridade de ITIL, você fica autoridade de VTEX, você fica autoridade de Growth associada a VTEX. GRC é um negócio mais alienígena, mas você também ficou. autoridade em GRC e meio assim. E a última coisa que eu saquei, eu não estava conseguindo dar o nome exato para isso, mas o Brito ontem falou, ele falou uma palavra, talvez seja.
+00:12:23 Amin
+essa. Eu falei, eu saquei alguma coisa na linha de negócios que vocês fazem que é muito bom. Eu não consigo ainda pôr a mão, mas assim, dá para... Porque eu vejo que o modelo de negócio de vocês não é tão recorrente assim. Vocês estão sempre preenchendo o buraco do dente de novo. Parece recorrente, mas existe uma energia monstruosa pra encher o pipeline de novo, etc. E assim, tá bom que o problema talvez pudesse, pudesse pensar um jeito de evitar o problema, mas só o fato de você resolver.
+00:12:53 Amin
+esse problema mostra que você tem uma competência. Ele chamou isso de relacionamento. Ele falou, a gente é bom de relacionamento. Então eu falo, pô, tem uma coisa comercial boa, tô falando que não tem o que melhorar, não. Tem um jeito, empresarial de como é que eu cresço e vocês crescem por unidades de negócio. E eu agora vou saltar, pros insights e o que eu olho, eu falo, bom, tá, mas.
+00:13:25 Amin
+o que que eu vejo de oportunidade aqui? E a coisa fundamental, que eu vejo de oportunidade é assim, se vocês adicionarem a, Esse modelo empresarial de adicionar mais e mais linhas de negócio, ele começa a perder força conforme você vai ficando muito grande, exceto se uma linha de negócio dessa,
+00:13:56 Amin
+uma linha de negócio que você tem um posicionamento único e o mercado está comprando muito. Se você enxerga que nenhuma linha de negócio dessa você vai vender 200, 300 milhões, mas não é o que a história mostrou até agora. Elas chegam até 60 e elas... Você precisava deixar de focar tanto em linhas de negócio, você precisava focar em clientes. E assim, esse não é do tipo...
+00:14:29 Amin
+Não é um insight que eu acabei de ter, eu já vi isso em... Eu vi isso onde eu vim, eu vi isso em outras empresas, eu vejo isso nas earnings calls das empresas que eu acompanho, é um padrão, assim. Quer dizer, ao invés de você pensar, eu devia ter uma oitava linha de negócio de 50 milhões, você devia pensar, na realidade, eu queria ter 20 clientes de 20 milhões. Porque o que vocês fazem já é bem abrangente. Então, já é bem abrangente. Então, em tese,
+00:15:00 Amin
+se você chegar em um cliente, e ele falar, eu queria fazer tal coisa, a chance que vocês fazem, que a resposta é sim, é altíssima. O cara não deveria enxergar vocês como o cara de ITIL, ou como o cara de AI, ou como o cara, ele deveria enxergar vocês como o cara de, transformação, e com, um linguajar diferente, um linguajar, por que vocês são os caras de transformação? Porque vocês são, tem gente muito top. Porque vocês são muito sérios.
+00:15:30 Amin
+Porque tecnologia e AI, vocês, porra, estão investindo pesado. Porque metodologia... Enfim, tinha que ser uma empresa... Eu vi ontem um rito de, cheque de vendas de manhã e eu achei ela... E é positiva e trouxe até aqui. Mas ela é Be You orientada. Ela não é client orientada. Não tem ninguém discutindo se tem um cliente que dá pra sacar. Não teve na reunião esse cliente aqui, ele recuou de.
+00:16:02 Amin
+10 milhões para 7 milhões e tinha que fazer voltar 14. Na realidade, você abre a palavra e todo mundo fala. Na Be You aqui eu vendi isso, na outra eu vendi...
+00:16:11 Speaker 1
+Sim.
+00:16:11 Amin
+Eu falo, tem uma... Tem uma dinâmica aí que ela... Talvez ela é fundamental. Que assim... A gente precisava, se você notar, a gente precisava pensar a narrativa da empresa, que não é uma narrativa de Be You. Ah, eu tenho a Be You. Não, nós somos uma empresa de transformação. A gente tem ITIL, a gente tem aquilo, tudo, mas o que a gente faz de verdade, e a gente tem umas histórias aqui pra contar do que significa, transformação, mas o que a gente faz de verdade.
+00:16:42 Amin
+é que a gente é muito veloz, a gente tem muito método, a gente gera muito impacto. Mas eu vejo que não é uma narrativa eu converso, ninguém explica a empresa desse jeito. As pessoas explicam a empresa que é uma empresa de ITIL, que também faz VTEX, que aí tem GROWTH, que tem GRC, mas GRC é uma história meio assim então eu vejo essa narrativa. Aí o que que na perspectiva de RH, na perspectiva de gente, me chama a atenção? Obviamente.
+00:17:12 Amin
+que assim, será que tem algumas coisas? Será que o time de diretos do Brito, ele, eles, Trabalhar para atacar clientes exige mais colaboração. É menos cada um ter um feudinho, ser o Be You. Exige do tipo porque às vezes para vencer a Claro eu preciso de digital, de AI e não importa qual vai vender primeiro, porque o que vender primeiro vai pôr o pé na porta, que vai ajudar.
+00:17:43 Amin
+o segundo. Então, assim, exige muita habilidade de storytelling, exige uma certa habilidade de falar de estratégia porque vendas, de transformação você não vende oferecendo o seu portfólio, você vende ouvindo o cliente, e aí continuando a conversa de um jeito que ele não esperava, que ele falava, eu preciso continuar a conversa com você. Então, tem um pouco disso. Então, eu tenho uma certa curiosidade de entender o nível de diretos, mas aí depois eu tenho uma certa curiosidade de entender.
+00:18:13 Amin
+o nível que vem depois dos diretos em que eu não conversei e nem vou conversar nesse round que é. Como é que vocês enxergam, vou chamar a liderança nível 2, que já não é o nível que está direto com o Brito, e o nível 3? Existe uma consistência de jeito de fazer as coisas, existe uma consistência de senioridade, qual é o nível de engajamento desse pessoal com a companhia, é um pessoal.
+00:18:43 Amin
+que respira o ar do que está acontecendo lá fora, ou respira mais um ar das coisas que a gente faz por aqui há muito tempo, como é que a gente avalia, como é que... Então, um pouco isso. Talvez a nossa conversa aqui ela possa orbitar bastante na sua percepção sobre níveis 1, 2, 3.
+00:19:05 Speaker 1
+Eu vou te contar uma história, para... Embasar, de repente, minha percepção, mas eu preciso te contar um histórico quality para você entender onde nós estamos hoje. Eu acho que a leitura que você fez até agora está muito correta. Você não está lendo nada tão distante da realidade que a gente vivencia. O que eu quero te trazer é, de repente, um pouco mais de riqueza, de detalhes e desse.
+00:19:36 Speaker 1
+histórico que a gente tem. E aí, obviamente, quando você for conversando com as lideranças ao longo do dia, depois você me conta se vai fazer sentido ou não um pouco disso. Então, vamos lá. Para você me conhecer também, eu vim de uma das aquisições da Quality. Eu era, gestora da CCT, que era o braço de comércio da Quality. Então, o que acontece? A CCT era uma empresa.
+00:20:07 Speaker 1
+pequenininha. Eu entrei e existiam 80... pessoas, bem na época de pandemia, nós crescemos, quando a Palit comprou, éramos em quase 300 pessoas. Você já entrou.
+00:20:18 Amin
+para a People? Já. 
+00:20:20 Speaker 1
+sempre, eu estou há mais de 15 anos em RH, sempre trabalhei com, eu trabalhei em grandes empresas, Saraiva, Polishop, já trabalhei em alguns nichos, já trabalhei em empresa de tecnologia também, e quando eu entro na CCT, eu vim para a área, inicialmente, de recrutamento e seleção, que era o foco daquele momento pelo crescimento da companhia, e aí acabei assumindo toda a gestão de pessoas ao final ali de um ano.
+00:20:52 Speaker 1
+Em um ano de CCT, foi exatamente quando a Quality fez a compra. Quando a Quality compra a CCT, na época existia uma gerente de RH na Quality e nesse processo de compra, ela recebeu uma proposta, foi embora e aí eu recebi a proposta, então, de assumir o RH da compra e apoiar nessa transição, nessa unificação. Então, o que acontece? Quando eu chego na Quality, isso há cinco anos atrás, eu chego em uma empresa que não era bem estruturada em termos de pessoas. E aí, sendo bem gentil, isso o que a Quality entendia. 
+00:21:35 Amin
+Que ano de novo. 
+00:21:38 Speaker 1
+2019? 19 para 20.
+00:21:43 Speaker 3
+Tá.
+00:21:43 Speaker 1
+19 para 20. Desculpa, mentira, de 20 para 21, 19 foi quando eu entrei na CCT, então foi de 20 para 21. Já a Quality já era uma empresa grande, a Quality já tinha feito aquisição de outra empresa, que foi a Premier, a Premier foi esse braço de IT que a Quality comprou há anos atrás, ainda assim a Quality não tinha uma estrutura de pessoas.
+00:22:15 Speaker 1
+O que eles entendiam como recursos humanos? Exclusivamente o processo de recrutamento e seleção, porque precisava contratar para poder faturar.
+00:22:26 Amin
+Isso aí DP imagino, né. 
+00:22:28 Speaker 1
+Exato.
+00:22:28 Amin
+Recrutamento e DP.
+00:22:29 Speaker 1
+Mas veja que o DP não ficava sob a minha gestão, hoje fica, DP na época ficava sob a gestão do Torres, em financeiro, eles entendiam o departamento pessoal como financeiro.
+00:22:41 Amin
+Contas a pagar. É isso.
+00:22:44 Speaker 1
+Pura e simplesmente. Então, isso, para mim, já foi um choque cultural, até porque eu vim de uma outra estrutura e vim de outras grandes empresas onde também a estrutura era muito diferente. E eu passei a responder nesse momento diretamente para o Brito. Então, eu já estou com o Brito desde o início de todo esse processo. O meu primeiro desafio nesse primeiro ano foi reestruturar todo o processo de recrutamento e seleção.
+00:23:14 Speaker 1
+Ainda que eles entendessem talent como RH, na época era um processo que não funcionava. Então, não tinha, de fato, SLA, a operação e o RH eram uma briga constante, porque a operação queria pessoas, o RH não conseguia entregar as pessoas, o turnover era alto, enfim, todas aquelas discussões. E eu fui fazendo essa construção ao longo do primeiro ano. E junto disso, a gente veio trabalhando também a integração entre as companhias.
+00:23:47 Speaker 1
+e trazer a CCT naquele momento. Como um novo braço de serviços dentro da Quality, que é o braço de commerce que existe até hoje. E era um choque cultural também muito grande. Eu vinha de uma empresa que não entendia nada, eu vinha de uma empresa que entendia tudo sobre pessoas, entendia sobre esses processos, para uma empresa que aquilo tudo era balela e nada daquilo funcionava. Então, a gente passou por um momento muito complexo.
+00:24:18 Speaker 1
+Nesse processo, a gente teve o apoio do LIM, do Instituto LIM, que já vinha fazendo também um trabalho com a Quality, há pouco mais de um ano e meio. O LIM ficou conosco durante três anos, mas não deu resultado. Não deu o resultado que a gente gostaria.
+00:24:38 Amin
+Quem do LIM e Instituto? Só para ver se eu conheço.
+00:24:42 Speaker 1
+Quem ficava muito diretamente conosco, o consultor que atendia a gente, era o Erasto.
+00:24:47 Amin
+Ah, não conheço.
+00:24:49 Speaker 1
+O Erasto, ele acompanhou muito de perto aqui todo o nosso processo. E esse processo do Lean, nesse momento, também veio para uma nova definição de cultura. Foi redesenhado missão, visão, valores da companhia, como é que a gente comunicava isso para os nossos colaboradores, como é que a gente integrava a companhia, porque apareciam várias unidades de negócios dentro da mesma empresa. Esse é o sentimento. Desde a época do pessoal de Premiere, que veio lá de Premiere,
+00:25:22 Speaker 1
+você vai conhecer algumas pessoas, talvez nem tanto, porque não tem tanta gente da Premier nessa alta camada de gestão, mas eu ainda tenho muitos profissionais que vieram da Premier aqui na companhia. Então, desde Premier, então era Premier, tinha Quali, aí tinha CCT, então a gente tinha um misto de formas de pensar, de culturas, de entendimento de companhia, a gente começou a trabalhar, esse acompanhamento. E isso também não era claro para a diretoria, né? Então, assim, a diretoria teve que fazer esse exercício de definir missão, visão, valores, para que a gente pudesse cascatear essa informação.
+00:26:04 Speaker 1
+Mas esse é um processo complexo aqui dentro, né? Toda vez, acho que não é só aqui dentro, né? Em todas as empresas, toda vez que a gente fala sobre transformação cultural, a gente esbarra em vários aspectos. Vou dizer para você, chegamos no mundo ideal? Não, mas a gente melhorou drasticamente o cenário que nós tínhamos para o cenário que nós temos hoje, de longe. Nesse processo também, eu consegui começar a mostrar para a diretoria.
+00:26:35 Speaker 1
+o papel do RH e o valor do RH dentro da companhia, não só como recrutamento e seleção, mas como uma área estratégica que possa apoiar as tomadas de decisões dentro da empresa acerca de pessoas. Porque o entendimento principal era de que somos uma empresa de tecnologia, então, o que importa aqui dentro, o que vem primeiro, é a tecnologia, não as pessoas. E a gente veio desmistificando isso ao longo desse processo.
+00:27:09 Speaker 1
+e eu fui reestruturando todo o time de RH. Então, hoje a gente tem, obviamente, o time de talent, que funciona muito bem, eu tenho SLA. Hoje, para fechar... de vaga excelente se comparado a mercado, a gente tem um processo fluido, tem sistemas, enfim, então isso já funciona não é mais uma dor, uma questão que era lá atrás e aí a gente começou a olhar para outros pontos, então comunicação interna, a gente conseguiu montar uma área de DHO com business partner para poder apoiar e orientar.
+00:27:41 Speaker 1
+a operação uma área de não vou chamar de universidade corporativa porque ela não é tão sofisticada a esse ponto, mas para a gente falar também sobre formação de pessoas, sobre cultura enfim, e aí nesse processo também consegui convencer a diretoria de que o departamento pessoal também era um braço que deveria estar dentro da unidade de RH não dava para a gente trabalhar de forma apartada, ainda que o meu relacionamento com.
+00:28:13 Speaker 1
+DP fosse excelente e a gente já fazia ali várias tomadas de decisões em conjunto, Eu estava em diretorias distintas, eu respondia para o Brito e o DP respondia para o financeiro. Então, cada um recebia ali uma orientação distinta e isso também acabava impactando na nossa entrega, dificultava tudo que a gente estava fazendo. Então, tem mais ou menos dois anos e meio que o DP veio também para baixo do meu guarda-chuva e a gente tem essa unificação diária de pessoas.
+00:28:43 Speaker 1
+E com isso, durante todo esse processo, a gente também teve que começar a apontar para a alteração, para as lideranças, para a companhia, que o RH não era só departamento pessoal que fazia contratação, pagamento, benefício, desligamento e também que o RH não era só contratação de pessoas, que o nosso trabalho ia muito mais além disso. E também foi um trabalho muito complexo, porque ninguém estava familiarizado com esse discurso, com esse entendimento.
+00:29:16 Speaker 1
+A Palite tem uma característica que é ter profissionais que estão há muito tempo na companhia, principalmente em cargos de liderança. Você pode notar só pela diretoria. Os nossos diretores, Bob e Caio, por exemplo, cresceram aqui dentro da companhia, desde a época do pai do Brito. Não sei se eles te contaram esse histórico.
+00:29:41 Amin
+Os traumas familiares, a parada toda.
+00:29:46 Speaker 1
+O Toz, que é o mais jovem, também deve estar agora uns sete, oito anos já na companhia. Quando a gente desce para a linha de gerências, também é essa característica. São profissionais que estão na companhia há bastante tempo. Vou para a linha de coordenação, de SDMs, enfim, todas as outras camadas. Naturalmente, lá atrás, eram pessoas que cresceram dentro da quality. Então, essa sempre foi uma característica nossa.
+00:30:16 Amin
+Hoje em dia, a estrutura é diretores, gerentes, coordenadores.
+00:30:20 Speaker 1
+Eu tenho diretores, gerentes, SDMs, Service Delivery Managers, em todas as unidades de negócio, basicamente, tá? Quando a gente fala das operações. E aí eu vou para a coordenadora.
+00:30:38 Amin
+Tá. SDMs e aí coordenador. Service Delivery Managers, né. 
+00:30:43 Speaker 3
+Isso.
+00:30:44 Amin
+Service Delivery Managers. E aí você vai para a coordenadora. E aí eu vou para a coordenadora. O pessoal que eu vou conversar hoje, que estava na reunião de ontem, são diretores? Cássio, pessoal. 
+00:31:00 Speaker 1
+Deixa eu pegar aqui. A tua próxima conversa vai ser com o Felipe Pinheiro. O Felipe Pinheiro, hoje, ele é um gerente. Ele é um head de área. Ele começou como head de compliance e jurídico dentro da companhia. Assumiu a área de TI interna. É. E agora ele tá transacionando ali pra essa posição também de head de ITO, dividindo essa responsabilidade ali com o Caio, tá? Mas ele é um gerente e o Felipe se reporta.
+00:31:31 Speaker 1
+diretamente pro Brito. Desde sempre também. Tá bom. A sua outra conversa pela manhã vai ser com o Fabrício Topper. O Topper, ele hoje é um diretor de estratégia e ele veio da fusão da última aquisição da Quali, que foi a Driven. Então o Topper, ele é um dos sócios fundadores da Driven. Tá. Quando a gente fez a aquisição da Driven, a gente veio com quatro.
+00:32:02 Speaker 1
+linhas de diretoria, tá? Porque a Driven fez um movimento diferente também ali, até porque tava num momento bem complexo, eles acabavam promovendo e deixando alguns heads como diretores pra poder manter esses profissionais ali, motivados. O Topper e o Pablo eram os diretores fundadores, já atuavam, de fato, nessas posições, nessas cadeiras, e eles.
+00:32:32 Speaker 1
+continuam aqui dentro nessas posições. Então, o Topper, hoje ele tá como diretor de uma unidade que é o Strategy, que a gente não tinha até a chegada da Driven. Tá. E o Pablo, ele hoje está se reportando diretamente para o Bob, ainda que ele tenha uma função, um cargo de diretor, mas ele está vendendo. E tem um executivo comercial embaixo dele, mas ele não se reporta para o Brito, ele se reporta para o Bob.
+00:33:04 Speaker 1
+E outro que você vai conhecer que veio da Driven também é o Vinícius Teixeira. O Vinícius Teixeira veio nesse processo de fusão ali da Driven, de crescimento, ainda que ele tenha um cargo de diretor, ele não é, vou colocar que ele não é um diretor efetivamente, assim como o Pablo, tá? Ele está como um head da área de Growth. O Growth também é uma unidade de negócio que a gente não tinha até a chegada da Driven.
+00:33:34 Speaker 1
+Então, hoje ele é responsável, ele tem ali uma gerente, se me falam a memória, acho que dois ou três coordenadores, de Growth e o restante do time embaixo da estrutura dele. E eu tenho uma quarta figura que veio também da Drive, mas que não está nessa linha. Por quê? Era um diretor que era o Felipe Machado, também estava com cargo de diretor, mas hoje ele está embaixo da estrutura do Rogério Guimarães, que você vai conhecer. Tá. Tá bom. Por quê? Porque o Machado,
+00:34:05 Speaker 1
+a gente entendeu que a experiência dele estava muito atrelada à entrega, à delivery. Então, a gente acoplou ele na gestão do Rogério e ele não tem hoje uma função de diretor. Deixa eu ver o que mais. O Rogério, que você vai conhecer.
+00:34:20 Amin
+a Drive, foi adquirida quando. 
+00:34:23 Speaker 1
+Foi no ano passado. Tá. Entre 24, para 25.
+00:34:31 Amin
+Que tamanho a companhia, quando foi adquirida. 
+00:34:35 Speaker 1
+Quando nós compramos a folha, é que assim, a Drive, ela foi desmembrada, né? Tem uma parte que a Quality comprou e uma parte que ainda existe e está sob a gestão do Topper como Drive, tá? O que nós compramos, a gente trouxe, incorporou quase 40 profissionais.
+00:34:56 Speaker 3
+Tá, tá bom.
+00:34:57 Speaker 1
+Entre diretores, gestores e operação. Hoje, a gente deve ter mais ou menos umas 20 pessoas que vieram dessa fusão da Drive, tá? Ativos dentro da companhia.
+00:35:11 Amin
+Tá bom. Legal. Aí, à tarde, a Bruna que...
+00:35:16 Speaker 1
+Aí, à tarde, você vai conhecer a Bruna Passos. A Bruna é Red de Marketing, está com a gente. Ela é uma Red, é uma gerente. Responde diretamente para o Brito. E está conosco há pouco tempo. Ela tem sete meses de casa. E aí, o que acontece? O Marketing, antes, estava sob a gestão do Bob. Ficava dentro da estrutura do comercial.
+00:35:37 Speaker 3
+Tá.
+00:35:39 Speaker 1
+É, mas não era o marketing que a gente precisava, né, porque quando a gente, quando a Quality comprou a CCT, ela também não tinha uma área de marketing, do mesmo jeito que a Quality não tinha RH, não tinha marketing estruturado. A CCT tinha, só que também era um marketing muito mais voltado para eventos, ações internas, do que de fato ali um marketing estratégico, olhando para posicionamento de marca, falando sobre produtos. Esse marketing funcionou dentro da companhia por anos, né, então existia uma coordenadora que respondia diretamente para o Bob.
+00:36:17 Speaker 1
+Funcionou assim, entre aspas, o Brito entendeu há um ano atrás de que essa estrutura já não funcionava mais e que a gente precisava trazer um profissional de mercado com bagagem para poder estruturar a área. E nesse processo a gente traz então a Bruna e ela sai da gestão comercial e passa a se reportar diretamente para o Brito.
+00:36:41 Amin
+A Bruna, ela veio de onde? Gerente.
+00:36:45 Speaker 1
+Ela estava na, poxa, eu vou pegar aqui o nome. Tá bom, depois.
+00:36:52 Amin
+tranquilo.
+00:36:53 Speaker 1
+Eu te mando depois. Ela veio de uma empresa de tecnologia de bem menor porte, enfim, mas ela veio com essa vivência de tecnologia de mercado. O Rogério que você vai conhecer, ele é a CCT, ex-ACCT. Então, o Rogério, lá atrás, ele já vinha, ele começou na CCT como um Delivery Manager, um SDM na estrutura atual que nós temos. E o Rogério, ele tem uma visão muito estratégica,
+00:37:26 Speaker 1
+operacionalmente falando. Então, hoje, toda a unidade de Commerce e Business está sob a gestão dele. Ele é um Head, é um gerente de área, mas ele também se reporta diretamente para o Brito.
+00:37:41 Speaker 3
+Tá.
+00:37:42 Speaker 1
+Tá? Bom, Vinícius Teixeira eu já comentei com você, o Pablo também, e por fim a gente tem o Cássio Pantaleone, o Cássio é um diretor de IA, se reporta também diretamente para o Brito, e o Cássio está conosco há um ano, um ano e pouquinho agora, e veio com o desafio de estruturar e implementar a unidade de inteligência artificial que até então nós não tínhamos.
+00:38:13 Speaker 1
+Então o Cássio veio como uma referência de mercado, estruturou todo um time, toda uma equipe abaixo dele para entregas de IA, tá? Acho que mais ou menos, é muita coisa, tá, Minha, assim, é muito detalhe.
+00:38:32 Amin
+Tem o Pablo ainda também, né. 
+00:38:34 Speaker 1
+Tem, o Pablo veio da Drivin, que eu comentei com você, ele tá com cargo de diretor, mas ele hoje se reporta pro Bob, como um diretor comercial, o Bob hoje ele tem, vou colocar aqui, três heads embaixo dele, o Ellington, o Pablo e o Felipe, esqueci o sobrenome do outro Felipe, depois eu lembro pra você, que é de GRC, então ele tem esses três.
+00:39:10 Speaker 1
+heads, ainda que o Pablo e o Ellington tenham cadeiras de diretor dentro da companhia, como se fossem diretores comerciais, tá, mas atuam como heads e acabam tendo ali o time, o Pablo veio da Drivin, acho que basicamente isso.
+00:39:29 Amin
+Então, diretores Fabrício, Pablo e Cássio.
+00:39:33 Speaker 1
+Isso.
+00:39:34 Amin
+O que, junto com o Bob...
+00:39:38 Speaker 1
+Vinícius também tem... É que assim, Vinícius, Pablo, Cássio e o Topper, todos eles têm cargos de diretor, todos eles são PJs dentro da companhia. Quem hoje, de fato, se posiciona como diretor, Topper, Pablo, Cássio. O Vinícius, ele acaba sendo um head de área, de unidade de negócio ali, que é o Groff.
+00:40:07 Amin
+Bob, Cássio e Pablo. Não, Bob e Cássio. Quem se posiciona como diretor? Bob, Cássio e...
+00:40:17 Speaker 1
+O Bob é diretor mesmo. O Cássio é o diretor da unidade de inteligência artificial. Sim. O...
+00:40:29 Amin
+Fabrício. 
+00:40:30 Speaker 1
+Fabrício se posiciona como diretor de estratégia. Deixa eu ver quem mais que eu falei. O Pablo, ainda que seja um diretor comercial, ele está embaixo do Bob. O Vinícius Teixeira, ainda que seja um diretor, ele é um par do Rogério Guimarães, que é um red, um gerente. Mas o reporte dele, em teoria, do Vinícius, é direto para o Brito.
+00:41:01 Speaker 1
+E acho que é isso, de diretor dentro dessa salada. Aí, um ponto importante de tudo isso, historicamente também, a Quality veio dando promoções de diretoria, posições de diretoria, muitas vezes para profissionais que não tinham perfil ou não tinham uma entrega de diretor dentro da companhia. Um reflexo disso, por exemplo, é o Wellington, dentro do time comercial do Bob. O Wellington veio desde a época da Premiere.
+00:41:33 Speaker 1
+É um excelente vendedor, hoje ele é o head do time comercial, mas ele, de fato, não é um diretor comercial. A quem, inclusive, ele do Bob, em termos técnicos e comportamentais e tudo mais. E esse foi um erro que a Quality cometeu historicamente, inclusive não só no time comercial, mas em algumas lideranças. Hoje, esse reflexo é bem menor. A gente conseguiu ajustar muito, pois, inclusive, quando a Farid começou a entender o papel do RH e a gente começou a fazer.
+00:42:05 Speaker 1
+leitura de perfis, de entender qual era o perfil adequado versus a pessoa que ocupava aquela cadeira, aquela determinada posição. Então, a gente vem fazendo isso também com bastante frequência, não só para essa alta camada de gestão, mas também para toda a liderança da companhia. E aí, quando eu falo de toda a liderança da companhia, desde o cargo de coordenadora até o cargo de diretor, eu estou dizendo que nós temos hoje cerca de 140 líderes dentro da companhia.
+00:42:36 Speaker 1
+E hoje o RH faz o acompanhamento não tão próximo quanto a gente gostaria ou deveria, obviamente, pela volumetria, mas hoje a gente consegue ter uma leitura e um mapeamento muito mais claro de perfil versus entrega e quem são os profissionais que, de fato, são talentos e que a gente precisa investir e reter e quem são que nós chamamos aqui internamente de casos críticos, que são lideranças que ou não estão performando tecnicamente ou que também podem vir a ter alguma dificuldade comportamental.
+00:43:09 Speaker 1
+ou até mesmo aderência cultural da companhia. Então, a gente vem fazendo esse... Esse trabalho muito próximo das operações. Hoje o RH consegue sentar com o diretor, com o gerente, com o head da área e discutir junto com o gestor qual é a estratégia e quem que eu quero manter e quem que eu devo desligar dentro da companhia de acordo com tudo isso. Também é um trabalho de construção, não foi um trabalho fácil. A gente veio construindo esse entendimento e esse canal de confiança.
+00:43:41 Speaker 1
+junto com as lideranças para poder fazer esse trabalho.
+00:43:46 Amin
+Na equipe do Brito em particular, e aí eu estou considerando que essas pessoas todas aqui, mesmo se o repórter não é direto para o Brito, porque alguns aqui não são.
+00:43:56 Speaker 1
+Acaba saindo indiretamente.
+00:43:58 Amin
+E assim, o fato de eles estarem falando comigo hoje indica alguma coisa. Deixa eu tentar organizar aqui a pergunta. A pergunta é assim. Peraí, vai levar uns segundos, me dá um tempinho.
+00:44:18 Speaker 1
+Tranquilo.
+00:44:19 Speaker 3
+A pergunta, ela é... Eu imagino essa pergunta.
+00:44:48 Amin
+Se o Brito consegue, com essa equipe, refletir sistematicamente se ele está com a equipe que ele gostaria de estar, se ele está tendo a conversa com cada um que ele gostaria de estar. Em termos do que é que, em termos da contribuição que eles estão dando para o desdobramento do que a companhia precisa. Então, assim, será que eu estou com a equipe correta? Eu estou tendo a conversa.
+00:45:20 Amin
+correta com essas pessoas porque, só para ilustrar um pouquinho, ocorre muita bucha todo o tempo e essa não é necessariamente a conversa correta. A conversa correta é, assim, quem está, o primeiro nível que reporta para o, Brito, óbvio que tem uma agenda de dia a dia, mas tem uma agenda de mudar o jogo da companhia também. E eu queria te ouvir um pouquinho. Você acha que, existe essa dinâmica, assim, do tipo, ele está satisfeito.
+00:45:51 Amin
+com a própria equipe que ele montou? É uma reflexão que rola de vez em quando se a equipe está a equipe certa? A comunicação com essa galera é uma comunicação boa no sentido de... A gente não só está sobrevivendo, mas a gente está construindo a próxima casa. Deixa eu te ouvir um pouquinho.
+00:46:12 Speaker 1
+Vou ser bem transparente com você, tá, Amin. 
+00:46:15 Amin
+Por favor.
+00:46:16 Speaker 1
+Até porque é uma característica minha. E eu perguntei para o Brito se eu podia contar tudo em qualquer coisa. Então, eu vou contar tudo em qualquer coisa. Inclusive, porque eu vou partir do princípio de que, de fato, a ideia é que você consiga nos apoiar para sair do outro lado e melhorar os processos que a gente tem hoje. A resposta para todas as suas perguntas é não. Sendo bem objetiva, tá? Acho que, em algum momento, o Brito vai trazer isso para você de uma maneira ou de outra.
+00:46:46 Speaker 1
+Não é um segredo. Eu converso muito com ele sobre isso. O Brito passou por alguns momentos de lideranças aqui dentro da companhia. Teve um momento que eu acho que foi mais marcante, que foi a decisão de um diretor de operações de ITO. Hoje, o ITO é o maior braço da companhia. Vou colocar dessa maneira, tá? Tanto em termos de faturamento... que acaba sendo bem significativo versus em quantidade de pessoas.
+00:47:19 Speaker 1
+Foi feita uma decisão, uma escolha da companhia em promover, como eu comentei com você, essa sempre foi a cultura da Quality de promover internamente. Promoveu-se internamente a diretor de ITO, um profissional aqui dentro, e que não funcionou. Não funcionou em que sentido? O primeiro ponto que você trouxe como positivo da alta gestão que você conheceu ontem, da alta diretoria, desse nível de compromisso, de seriedade, de uma visão de vamos fazer tudo e qualquer coisa.
+00:47:51 Speaker 1
+em benefício da companhia, e que é uma característica, de fato, dessa camada de diretoria, essa diretoria em especial não tinha essa característica. Foi um processo muito duro. E foi um processo muito complexo, inclusive para o próprio Brito, de entender de que realmente aquela pessoa que estava com a gente há 10 anos, que cresceu dentro da companhia, não estava jogando o nosso jogo, ponto. E que isso acabou impactando negativamente a nossa operação, em termos de churning, de downgrade, de problemas que a gente tinha ali.
+00:48:33 Speaker 1
+Daí para frente, a postura do Brito mudou bastante. Historicamente, lá atrás, há cinco anos atrás, quando eu conheci o Brito e assumi o RH da Quality, nunca foi uma característica, e eu brinco muito com o Brito, que não é uma característica dele esse relacionamento interpessoal, esse desenvolvimento de pessoas, de lideranças. Até porque ele mesmo conta que nunca foi o sonho dele ser CEO de uma empresa. Ele falou, eu queria ser bancário, eu achava que era isso que dava grana, ponto.
+00:49:07 Speaker 1
+Quando eu chego, o Brito não era visto dentro da companhia como CEO. A figura dele não era presente dentro da companhia. As pessoas, os colaboradores, não sabiam que cara que o Brito tinha. Porque ele entrava em agenda sempre de câmera fechada, enfim. Ele não tinha essa interação com as pessoas. Hoje, ele faz isso muito bem. Mas eu sei que isso, obviamente, tem um custo emocional para ele também. Então, ele vem trabalhando essa característica ao longo desse período.
+00:49:42 Speaker 1
+E eu costumo dizer para ele, e eu digo para todo mundo, que toda vez que a gente está num cenário de crime, em situações complexas, e é o momento que a gente está vivendo enquanto companhia agora, é um cenário duro, a gente já teve momentos mais confortáveis, né? Vou colocar dessa maneira. Hoje o cenário não é esse, né? O clima não é esse dentro da companhia. Normalmente as pessoas voltam para os seus comportamentos de origem, né? Naquilo que te deixa mais confortável, naquilo que você conhece.
+00:50:13 Speaker 1
+E aí você sai daquele modo ali mais polido, mais rebruscado, você volta ali para os primórdios, né? Para a sobrevivência. E a cultura inicial da Quality, lembra que lá atrás a gente falou sobre mudar a cultura e o trabalho que o Linn fez. O trabalho que o Linn fez foi muito bacana porque o Linn conseguiu dizer para a diretoria que a cultura da Quality era uma cultura de comando e controle. Manda quem pode, obedece quem tem juízo. Entendi. Era, de fato, assim que funcionava.
+00:50:44 Speaker 1
+As pessoas tinham muito receio de falar qualquer coisa, não para o brito, só para toda a linha e para toda a camada de diretoria e de gerência, de gestão. Era assim que funcionava aqui dentro. A gente vem desmistificando e melhorando drasticamente isso. Mas, em dados momentos, a gente volta para lá. O que eu quero dizer com isso? Nesse cenário de crise, Estamos voltando para esse momento, né? Um momento onde os imediatos do Brito têm dificuldade de conversar com ele.
+00:51:18 Speaker 1
+Por quê? Não sei se você já viu e como é que estava o humor dele ontem. Eu falei com ele ontem no final do dia.
+00:51:24 Amin
+Parecia bom.
+00:51:26 Speaker 1
+Estava mais ou menos. O sexto estava melhor. A gente até brincou. Mas tem dia que, assim, esquece, né? Eu saí de uma agenda que ele tem duas semanas, ele falou que ele ia demitir todo mundo. Todos os diretores, todos os gerentes. Iam mandar a empresa inteira embora. Olha pra cadeira, eu respondo, só que psicóloga, né, por formação então de preto, eu tenho muita inteligência emocional, minha terapia tá em dia, então tudo bem, vai, Brito, bota pra fora, conta, né? Vou mandar todo mundo embora, ninguém tem.
+00:51:57 Speaker 1
+capacidade, e ele vai te trazer isso, e ele tem isso. Esses roupantes. Em partes ele tá certo, tá? Eu não tiro a razão dele em vários aspectos em relação às pessoas e os imediatos dele. Ele vem, construindo pontes, então tem pessoas que ele trabalha melhor. Vou te dar um exemplo, Rogério, Felipe Pinheiro, Bruna Passos,
+00:52:27 Speaker 1
+são hoje pessoas que conseguem ler melhor o Brito e entender como é que ele funciona e responder na expectativa.
+00:52:37 Amin
+que ele tem. E o Rodrigo. 
+00:52:41 Speaker 1
+É uma incógnita, depende do momento. Agora, minha leitura está péssimo. Já teve momentos excelentes e normalmente é o Rodrigo Torres que ele consegue dar uma acalmada na emoção do Brito e trazer um pouco mais de racionalidade. É o Torres que muitas vezes consegue falar sobre pessoas, sobre processos, mas existe também um movimento complexo agora. E aí, de novo, sendo transparente, a chegada de um novo diretor de FP&A.
+00:53:15 Speaker 1
+que é o Gabriel Polonesi. Vai mexer com o ego das pessoas, é indiscutível, porque a gente já sabia que isso aconteceria, ainda que o Brito tentou fazer isso da melhor maneira possível na minha leitura. Mas aí até entre o eu tento, eu consigo, o outro entende também.
+00:53:38 Amin
+Eu entendi que tem também aí uma dose de dedo dos investidores, do pessoal da Renkan.
+00:53:43 Speaker 1
+Foi completamente decisão deles. Pelo Brito isso não aconteceria. E aí, como isso teve que acontecer, a gente tentou encontrar a melhor pessoa dentro desse cenário. O Gabriel Colonese, inclusive, ainda que foi uma consultoria que trabalhou essa posição, eu pedi para o Brito. Falei, Brito, deixa eu conhecer a pessoa. Vamos tentar, de fato, trazer uma pessoa que culturalmente se adapte à nossa realidade. Mas que é isso, que também converse com Torres, que a gente consiga ter.
+00:54:13 Speaker 1
+essa troca para ganhar. Não é assim, não. Eu estou gastando dinheiro trazendo um diretor de, FP&A para agradar exclusivamente o conselho e a gente não tira proveito. Então, a gente fez esse movimento. Mas, de novo, não quer dizer que isso de fato esteja acontecendo na prática. Eu sei que está rolando ali um desconforto. Então, Amin, tem essa questão de... Até entra e casa.
+00:54:43 Speaker 1
+com o que você teve também de percepção, que é essa separação por Deus. Essa separação por Deus.
+00:54:51 Amin
+Lá o comecinho da sua história de que não era uma empresa só, ela ainda tem, né? Tem raiz ainda, né. 
+00:54:59 Speaker 1
+Tem, tem. E você vai enxergar isso, acho que em vários momentos. E você vai conversar também hoje com o pessoal da Driven, por exemplo. Você vai sentir isso deles também porque é uma reclamação recorrente. Eles não se sentem parte, pertencentes. Você vai ouvir isso, talvez, do Cássio também, né? Se eles forem ali 200% honestos e abrirem pra você, você vai ouvir isso deles também. Tudo que eu tô te contando não é uma novidade pro Brito, tá? Ele sabe sobre tudo isso. Inclusive, eu digo pra ele várias vezes.
+00:55:29 Speaker 1
+Eu falo, cara, você precisa aprender a falar com as pessoas. Você precisa aprender a trazer pras pessoas o teu racional. Só que o Brito, ele vai de um extremo pro outro muito fácil. Então, ele também tem uma expectativa de que as pessoas na cadeira de diretoria, e de novo, eu entendo a expectativa dele, que eles consigam performar e sair do outro lado sem que o Brito tenha que ficar ali o tempo inteiro direcionando. Pagiando, enfim.
+00:56:01 Speaker 1
+Mas é o que eu sempre falo pra ele. Eu falo, Brito, são pessoas, né? Então, assim, a gente precisa cuidar das pessoas. Não é porque você falou uma vez que a pessoa vai entender e ela vai sair do outro lado. É uma construção. Não adianta você gritar com todos eles dentro de uma sala e dizer que é essa orientação. Um talvez funcione com grito, o outro não vai funcionar. Você vai ter que encontrar esse caminho. Então, isso pra ele ainda é uma questão. Ele tem essa dificuldade de trazer essa clareza de comunicação,
+00:56:34 Speaker 1
+inclusive pra linha de diretoria. Como eu te trouxe esses gerentes, esses heads, eu fui fazendo uma construção com ele ao longo dos últimos anos. Por quê? A Bruna mesmo, que é a nossa contratação mais recente, eu entrevistei e falei essa menina aqui vai funcionar com você. Isso daqui vai dar certo. Ela tem o teu perfil. Tá adequado. A escolha, inclusive, Agora do Felipe Pinheiro. Para assumir a operação do White Show. A nossa construção foi muito nessa linha.
+00:57:05 Speaker 1
+Felipe Pinheiro é alguém que funciona com brito. Então ele confia. Acredita no trabalho. Gosta. Vai funcionar. O Rogério é a mesma coisa. Funciona. Tem as características ali que estão próximas.
+00:57:18 Amin
+Deixa eu aproveitar aqui o último minutinho. Não. Foi ótimo. Deixa eu aproveitar o último minutinho. Me dá o resumo do que você falou para mim. Não é uma dança fluida. É uma dança de muito pisão no pé. Não é uma dança cadenciada.
+00:57:50 Amin
+Que de vez em quando a gente erra. Na realidade pisão no pé é o formato da dança. Me diz uma coisa, no nível seguinte, nível 2, existe um certo modelo de liderar ou não. 
+00:58:05 Speaker 1
+Não, não. Existe dentro de cada torre.
+00:58:11 Amin
+O pessoal do Lean conseguiu deixar alguma semente de modelo de fazer as coisas. 
+00:58:19 Speaker 1
+Dentro do RH, sim, porque a gente acreditou e comprou toda a estrutura. Então, muito da estrutura que eu tenho hoje, de pessoas, de processos de pessoas, veio do Lean. O Lean conseguiu nos apoiar a vender as nossas ideias, a convencer a alta diretoria sobre isso. Por que isso não foi para o restante da operação? Porque as demais lideranças, as demais torres não contraram essa ideia. Faziam, porque tinham que fazer, porque tinham que apresentar.
+00:58:51 Speaker 1
+Mas não tinha cadência, então você não consegue enxergar um legado que o Legado deixou nas outras áreas. Isso é um fato.
+00:59:01 Amin
+Foi ótimo, viu. 
+00:59:03 Speaker 1
+Imagina.
+00:59:04 Amin
+Foi ótimo, Francia. A gente vai se falar em algum outro momento, novamente.
+00:59:08 Speaker 1
+Com certeza. Amin, se você precisar de apoio em alguma das agendas do dia, também pode ir me mandando, mensagem, que eu já confirmei com todos os líderes, mas se tiver alguma questão pontual você me sinaliza, tá bom. 
+00:59:19 Amin
+Tá ótimo, valeu, obrigadão, prazer.
+00:59:21 Speaker 1
+Obrigada, até mais, prazer foi meu.
