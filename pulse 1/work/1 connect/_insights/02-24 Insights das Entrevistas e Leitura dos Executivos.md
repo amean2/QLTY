@@ -67,7 +67,7 @@ Todos os 8 executivos concordaram com a leitura: a Quality tem crise de identida
 
 **Impressão:** Dependable, comprometida, vocabulário típico de RH. Senioridade média, tática que parece boa.
 
-**O que as transcrições confirmam:** Construiu o RH do zero — antes era "suprimentos" para R&S. Mapeou 140 líderes, integrou DP, trouxe Instituto LIM para cultura. Construtora de infraestrutura organizacional, não estrategista.
+**O que as transcrições confirmam:** Construiu o RH do zero — antes era "suprimentos" para R&S. Mapeou 140 líderes, integrou DP, trouxe Lean Institute para ajudar com a cultura. Construtora de infraestrutura organizacional, não estrategista.
 
 **Insight mais valioso:** Não é sobre RH — é sobre **Brito**. Descreveu com precisão a dinâmica do CEO: em crises, regride a comando e controle; alterna rompantes com expectativa de autonomia total. Mapeou quem "lê" melhor o Brito (Rogério, Felipe, Bruna) e quem é variável (Rodrigo). Inteligência política útil.
 
